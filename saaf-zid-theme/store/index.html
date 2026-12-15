@@ -1,0 +1,264 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>سَعَف | متجر تمور تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Badeen+Display&family=Readex+Pro:wght@400;600;700&display=swap"><style>:root{--font-family:'Readex Pro'}*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Readex Pro',system-ui,sans-serif;background:#FFF6E5;color:#1C1C1C;line-height:1.7}a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;display:block}button{font:inherit}
+.theme-container{max-width:1240px;margin-inline:auto;padding-inline:24px}
+.top{background:#FFF6E5;border-bottom:6px solid #2BA6A0;position:sticky;top:0;z-index:5}.top .theme-container{display:flex;align-items:center;gap:26px;height:78px}.top nav{display:flex;gap:20px;font-weight:600;flex:1}.top .logo img{height:58px;width:auto}.bag{background:#6B2D5C;color:#FFF6E5;border-radius:10px;padding:4px 14px;font-weight:700}
+.shop{padding-block:56px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:20px}.pc{position:relative;display:flex;flex-direction:column;gap:6px;background:#fff;padding:12px;border-radius:14px;box-shadow:3px 5px 0 rgba(28,28,28,.18)}.pc img{border-radius:10px}.pc h3{font-size:22px}.pc .saaf-btn{min-height:40px;font-size:14px;align-self:flex-start}
+.tag{position:absolute;top:18px;inset-inline-start:18px;background:#F7C948;border-radius:6px;padding:0 10px;font-weight:700;transform:rotate(-4deg);z-index:2}.tag--out{background:#fff}.sale{color:#B3261E}s{opacity:.6}
+footer{background:#6B2D5C;color:#FFF6E5;padding-block:40px}footer img{height:60px;width:auto;margin-bottom:8px}footer small{opacity:.75}
+.pp{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-block:44px}.pp__img img{border-radius:18px;box-shadow:0 0 0 8px #fff,6px 10px 0 rgba(28,28,28,.18)}.pp h1{font-size:44px;line-height:1.3}.pp__info{display:flex;flex-direction:column;gap:14px}.price{font-size:24px}.opt{display:flex;flex-direction:column;gap:6px;font-weight:700}.opt select{font:inherit;padding:10px;border-radius:10px;border:2px solid #1C1C1C;background:#fff}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.top nav{display:none}.pp{grid-template-columns:1fr}}</style><link rel="stylesheet" href="assets/css/saaf.css"></head><body><header class="top"><div class="theme-container"><a class="logo" href="index.html"><img src="assets/images/saaf/logo.svg" alt="سَعَف"></a><nav><a href="index.html#saaf-ripeness">النضج</a><a href="index.html#shop">المتجر</a><a href="index.html#saaf-box">كوّن علبتك</a></nav><span class="bag">السلة ٠</span></div></header>
+<section section-id="saaf-hero" class="saaf saaf-hero">
+  <div class="theme-container saaf-hero__in">
+    <div class="saaf-hero__text">
+      <img class="saaf-hero__logo" src="assets/images/saaf/logo.svg" alt="" width="200" height="100" />
+      
+      <h2 class="saaf-display saaf-hero__title">
+        <span>نخلتنا مقصوصة من ورق</span><span>وتمرنا من أطيب نخل</span>
+      </h2>
+      <p class="saaf-lead">خلال ورطب وتمر من القصيم والأحساء والمدينة. اعرف نضج تمرك، وكوّن علبتك بيدك.</p>
+      <div class="saaf-actions">
+        <a class="saaf-btn" href="#saaf-ripeness">اعرف نضج تمرك</a>
+        <a class="saaf-btn saaf-btn--light" href="#saaf-box">كوّن علبتك</a>
+      </div>
+    </div>
+    <div class="saaf-hero__art">
+      <img
+        src="assets/images/saaf/hero.svg"
+        alt="" width="640" height="640" fetchpriority="high"
+      />
+    </div>
+  </div>
+</section>
+
+
+<section section-id="saaf-ripeness" id="saaf-ripeness" class="saaf saaf-ripe">
+  <div class="theme-container">
+    <h2 class="saaf-display saaf-title">خلال، رطب، ولا تمر؟</h2>
+    <p class="saaf-lead">اختر المرحلة وشوف طعمها ووش يناسبها.</p>
+    <div class="saaf-ripe__tabs" role="tablist">
+      
+        <button type="button" role="tab" class="saaf-tab saaf-tab--khalal" aria-selected="true" aria-controls="ripe-saaf-ripeness-1" id="ripe-tab-saaf-ripeness-1">
+          <img src="assets/images/saaf/char-khalal.svg" alt="" width="70" height="70" />
+          <span class="saaf-display">خلال</span>
+        </button>
+      
+        <button type="button" role="tab" class="saaf-tab saaf-tab--rutab" aria-selected="false" aria-controls="ripe-saaf-ripeness-2" id="ripe-tab-saaf-ripeness-2">
+          <img src="assets/images/saaf/char-rutab.svg" alt="" width="70" height="70" />
+          <span class="saaf-display">رطب</span>
+        </button>
+      
+        <button type="button" role="tab" class="saaf-tab saaf-tab--tamr" aria-selected="false" aria-controls="ripe-saaf-ripeness-3" id="ripe-tab-saaf-ripeness-3">
+          <img src="assets/images/saaf/char-tamr.svg" alt="" width="70" height="70" />
+          <span class="saaf-display">تمر</span>
+        </button>
+      
+    </div>
+    
+      <div class="saaf-ripe__card saaf-ripe__card--khalal" role="tabpanel" id="ripe-saaf-ripeness-1" aria-labelledby="ripe-tab-saaf-ripeness-1" >
+        <img src="assets/images/saaf/char-khalal.svg" alt="" width="200" height="200" loading="lazy" />
+        <div>
+          <h3 class="saaf-display">خلال</h3>
+          <span class="saaf-pill">بداية الصيف</span>
+          <p><b>الطعم:</b> مقرمش وحلاوته خفيفة.</p>
+          <p><b>يناسب:</b> محبين القرمشة، بارد مع القهوة.</p>
+          <a class="saaf-btn" href="/products">تسوّق الخلال</a>
+        </div>
+      </div>
+    
+      <div class="saaf-ripe__card saaf-ripe__card--rutab" role="tabpanel" id="ripe-saaf-ripeness-2" aria-labelledby="ripe-tab-saaf-ripeness-2" hidden>
+        <img src="assets/images/saaf/char-rutab.svg" alt="" width="200" height="200" loading="lazy" />
+        <div>
+          <h3 class="saaf-display">رطب</h3>
+          <span class="saaf-pill">وسط الصيف</span>
+          <p><b>الطعم:</b> طري وعسلي يذوب.</p>
+          <p><b>يناسب:</b> الضيافة اليومية والهدايا السريعة.</p>
+          <a class="saaf-btn" href="/products">تسوّق الرطب</a>
+        </div>
+      </div>
+    
+      <div class="saaf-ripe__card saaf-ripe__card--tamr" role="tabpanel" id="ripe-saaf-ripeness-3" aria-labelledby="ripe-tab-saaf-ripeness-3" hidden>
+        <img src="assets/images/saaf/char-tamr.svg" alt="" width="200" height="200" loading="lazy" />
+        <div>
+          <h3 class="saaf-display">تمر</h3>
+          <span class="saaf-pill">طول السنة</span>
+          <p><b>الطعم:</b> حلاوة عميقة وقوام متماسك.</p>
+          <p><b>يناسب:</b> المجالس والعلب الفاخرة والطبخ.</p>
+          <a class="saaf-btn" href="/products">تسوّق التمر</a>
+        </div>
+      </div>
+    
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="saaf-ripeness"]');
+      if (!root) return;
+      var tabs = root.querySelectorAll('[role="tab"]');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute('aria-selected', on ? 'true' : 'false');
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+          });
+        });
+      });
+    })();
+  </script>
+</section><section class="shop" id="shop"><div class="theme-container"><h2 class="saaf-display saaf-title">وصل من النخل</h2><div class="grid"><a class="pc" href="product.html?p=0"><span class="tag">تخفيض</span><img src="products/01-sukkari.svg" alt="سكري القصيم المفتل" loading="lazy"><h3 class="saaf-display">سكري القصيم المفتل</h3><p><b class="sale">٥٥ ر.س</b> <s>٦٥ ر.س</s></p><span class="saaf-btn">أضف للسلة</span></a><a class="pc" href="product.html?p=1"><img src="products/02-ajwa.svg" alt="عجوة المدينة" loading="lazy"><h3 class="saaf-display">عجوة المدينة</h3><p><b>١٢٠ ر.س</b></p><span class="saaf-btn">أضف للسلة</span></a><a class="pc" href="product.html?p=2"><img src="products/03-khalas.svg" alt="خلاص الأحساء" loading="lazy"><h3 class="saaf-display">خلاص الأحساء</h3><p><b>٧٠ ر.س</b></p><span class="saaf-btn">أضف للسلة</span></a><a class="pc" href="product.html?p=3"><span class="tag tag--out">نفدت</span><img src="products/04-saqi.svg" alt="صقعي بلونين" loading="lazy"><h3 class="saaf-display">صقعي بلونين</h3><p><b>٦٠ ر.س</b></p><span class="saaf-btn">أعلمني</span></a><a class="pc" href="product.html?p=4"><span class="tag">تخفيض</span><img src="products/05-medjool.svg" alt="مجدول فاخر كبير" loading="lazy"><h3 class="saaf-display">مجدول فاخر كبير</h3><p><b class="sale">١٢٥ ر.س</b> <s>١٤٥ ر.س</s></p><span class="saaf-btn">أضف للسلة</span></a><a class="pc" href="product.html?p=5"><img src="products/06-barhi.svg" alt="برحي خلال طازج" loading="lazy"><h3 class="saaf-display">برحي خلال طازج</h3><p><b>٤٥ ر.س</b></p><span class="saaf-btn">أضف للسلة</span></a><a class="pc" href="product.html?p=6"><img src="products/07-box-9.svg" alt="علبة ٩ حبات" loading="lazy"><h3 class="saaf-display">علبة ٩ حبات</h3><p><b>٥٩ ر.س</b></p><span class="saaf-btn">أضف للسلة</span></a><a class="pc" href="product.html?p=7"><span class="tag">تخفيض</span><img src="products/08-box-16.svg" alt="علبة ١٦ حبة" loading="lazy"><h3 class="saaf-display">علبة ١٦ حبة</h3><p><b class="sale">٨٩ ر.س</b> <s>٩٩ ر.س</s></p><span class="saaf-btn">أضف للسلة</span></a></div></div></section>
+
+
+<section section-id="saaf-varieties" class="saaf saaf-kinds">
+  <div class="theme-container">
+    <h2 class="saaf-display saaf-title">أهل النخلة</h2>
+    <p class="saaf-lead">كل نوع له لون وطبع. اضغط وشوف منتجاته.</p>
+    <ul class="saaf-kinds__grid">
+      
+        <li class="saaf-kind" style="--tilt: -2deg">
+          <a href="/products">
+            <img src="assets/images/saaf/date-sukkari.svg" alt="" width="150" height="150" loading="lazy" />
+            <h3 class="saaf-display">سكري</h3>
+            <span class="saaf-pill">القصيم</span>
+            <p>ضحوك وذهبي.</p>
+          </a>
+        </li>
+      
+        <li class="saaf-kind" style="--tilt: 1.5deg">
+          <a href="/products">
+            <img src="assets/images/saaf/date-ajwa.svg" alt="" width="150" height="150" loading="lazy" />
+            <h3 class="saaf-display">عجوة</h3>
+            <span class="saaf-pill">المدينة</span>
+            <p>هادي وحكيم.</p>
+          </a>
+        </li>
+      
+        <li class="saaf-kind" style="--tilt: -1deg">
+          <a href="/products">
+            <img src="assets/images/saaf/date-khalas.svg" alt="" width="150" height="150" loading="lazy" />
+            <h3 class="saaf-display">خلاص</h3>
+            <span class="saaf-pill">الأحساء</span>
+            <p>حلاوة كراميل.</p>
+          </a>
+        </li>
+      
+        <li class="saaf-kind" style="--tilt: 2deg">
+          <a href="/products">
+            <img src="assets/images/saaf/date-saqi.svg" alt="" width="150" height="150" loading="lazy" />
+            <h3 class="saaf-display">صقعي</h3>
+            <span class="saaf-pill">القصيم</span>
+            <p>بلونين وطبعين.</p>
+          </a>
+        </li>
+      
+        <li class="saaf-kind" style="--tilt: -1.5deg">
+          <a href="/products">
+            <img src="assets/images/saaf/date-medjool.svg" alt="" width="150" height="150" loading="lazy" />
+            <h3 class="saaf-display">مجدول</h3>
+            <span class="saaf-pill">الجوف</span>
+            <p>كبير وفاخر.</p>
+          </a>
+        </li>
+      
+        <li class="saaf-kind" style="--tilt: 1deg">
+          <a href="/products">
+            <img src="assets/images/saaf/date-barhi.svg" alt="" width="150" height="150" loading="lazy" />
+            <h3 class="saaf-display">برحي</h3>
+            <span class="saaf-pill">الأحساء</span>
+            <p>أصفر ومقرمش.</p>
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+</section>
+
+
+<section section-id="saaf-box" id="saaf-box" class="saaf saaf-box">
+  <div class="theme-container saaf-box__in">
+    <div class="saaf-box__ctl">
+      <h2 class="saaf-display saaf-title">قص ولصق: كوّن علبتك</h2>
+      <p class="saaf-lead">اختر الحجم، واضغط على الأنواع تتعبى الأكواب.</p>
+      <div class="saaf-box__sizes" role="radiogroup" aria-label="حجم العلبة">
+        
+          <button type="button" role="radio" class="saaf-chip" data-n="9" data-url="/products" aria-checked="true">9</button>
+        
+          <button type="button" role="radio" class="saaf-chip" data-n="16" data-url="/products" aria-checked="false">16</button>
+        
+          <button type="button" role="radio" class="saaf-chip" data-n="24" data-url="/products" aria-checked="false">24</button>
+        
+      </div>
+      <div class="saaf-box__kinds">
+        
+          <button type="button" class="saaf-pick" data-k="sukkari" data-name="سكري">
+            <img src="assets/images/saaf/date-sukkari.svg" alt="" width="40" height="40" />سكري
+          </button>
+        
+          <button type="button" class="saaf-pick" data-k="ajwa" data-name="عجوة">
+            <img src="assets/images/saaf/date-ajwa.svg" alt="" width="40" height="40" />عجوة
+          </button>
+        
+          <button type="button" class="saaf-pick" data-k="khalas" data-name="خلاص">
+            <img src="assets/images/saaf/date-khalas.svg" alt="" width="40" height="40" />خلاص
+          </button>
+        
+          <button type="button" class="saaf-pick" data-k="saqi" data-name="صقعي">
+            <img src="assets/images/saaf/date-saqi.svg" alt="" width="40" height="40" />صقعي
+          </button>
+        
+          <button type="button" class="saaf-pick" data-k="medjool" data-name="مجدول">
+            <img src="assets/images/saaf/date-medjool.svg" alt="" width="40" height="40" />مجدول
+          </button>
+        
+          <button type="button" class="saaf-pick" data-k="barhi" data-name="برحي">
+            <img src="assets/images/saaf/date-barhi.svg" alt="" width="40" height="40" />برحي
+          </button>
+        
+      </div>
+      <p class="saaf-box__sum" aria-live="polite"></p>
+      <div class="saaf-actions">
+        <button type="button" class="saaf-btn saaf-btn--light" data-act="undo" aria-label="تراجع">↶</button>
+        <button type="button" class="saaf-btn saaf-btn--light" data-act="clear" aria-label="تفريغ">✕</button>
+        <a class="saaf-btn" data-act="go" href="/products">اطلب العلبة</a>
+      </div>
+      <small class="saaf-box__note">اكتب الخلطة في ملاحظات الطلب ونرتبها لك.</small>
+    </div>
+    <div class="saaf-box__tray"></div>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="saaf-box"]');
+      if (!root) return;
+      var tray = root.querySelector('.saaf-box__tray'), sum = root.querySelector('.saaf-box__sum'), go = root.querySelector('[data-act="go"]');
+      var imgs = {};
+      root.querySelectorAll('.saaf-pick').forEach(function (p) { imgs[p.dataset.k] = p.querySelector('img').src; });
+      var n = 9, cups = [];
+      function draw() {
+        tray.style.setProperty('--cols', n <= 9 ? 3 : n <= 16 ? 4 : 6);
+        tray.innerHTML = '';
+        var counts = {};
+        for (var i = 0; i < n; i++) {
+          var c = document.createElement('span');
+          c.className = 'saaf-cup' + (cups[i] ? ' is-full' : '');
+          if (cups[i]) {
+            var im = document.createElement('img'); im.src = imgs[cups[i].k]; im.alt = cups[i].name; c.appendChild(im);
+            counts[cups[i].name] = (counts[cups[i].name] || 0) + 1;
+          }
+          tray.appendChild(c);
+        }
+        sum.textContent = Math.min(cups.length, n) + ' / ' + n + '  ' + Object.keys(counts).map(function (k) { return k + ' × ' + counts[k]; }).join('، ');
+        root.querySelectorAll('.saaf-pick').forEach(function (p) { p.disabled = cups.length >= n; });
+      }
+      root.querySelectorAll('.saaf-chip').forEach(function (ch) {
+        ch.addEventListener('click', function () {
+          n = +ch.dataset.n; cups = cups.slice(0, n); go.href = ch.dataset.url;
+          root.querySelectorAll('.saaf-chip').forEach(function (x) { x.setAttribute('aria-checked', x === ch ? 'true' : 'false'); });
+          draw();
+        });
+      });
+      root.querySelectorAll('.saaf-pick').forEach(function (p) {
+        p.addEventListener('click', function () { if (cups.length < n) { cups.push({ k: p.dataset.k, name: p.dataset.name }); draw(); } });
+      });
+      root.querySelector('[data-act="undo"]').addEventListener('click', function () { cups.pop(); draw(); });
+      root.querySelector('[data-act="clear"]').addEventListener('click', function () { cups = []; draw(); });
+      draw();
+    })();
+  </script>
+</section><footer><div class="theme-container"><img src="assets/images/saaf/logo-cream.svg" alt=""><p>تمور مختارة، مقصوصة لك بحب.</p><small>متجر تجريبي لثيم سَعَف من TITHEMI. المنتجات والأسعار للعرض فقط.</small></div></footer><script>document.querySelectorAll(".saaf-pick").forEach(function(p,i){if(i<5){p.click();}});document.querySelectorAll(".saaf-pick")[0].click();</script></body></html>
