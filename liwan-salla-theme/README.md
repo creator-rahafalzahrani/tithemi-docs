@@ -25,7 +25,7 @@
 - الألوان: حجر #EDE8DE، ورق #F7F4EE، فحمي #1B1B1B، أزرق نجدي #2C4A78، زعفراني #D9A43B.
 
 ### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض، نافد، وخيارات) مع صورها. الصور رسم ثلاثي الأبعاد أصلي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+ملف `products.csv` فيه ١٢ منتج (منها تخفيض، نافد، وخيارات) مع صورها. الصور فوتوغرافية حقيقية من Unsplash، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
 
 ### الدعم
 واتساب TITHEMI (الرابط في صفحة الثيم على سلة).
@@ -35,4 +35,4 @@
 **Liwan** is a calm architectural Salla theme (Raed React) for majlis hospitality stores: limestone, charcoal ink, Najdi door blue and a touch of saffron; large rounded photo frames, hairline rules, big numbers and original drawings made like architect's sheets.
 Home blocks: Majlis hero (photo + headline card + stats), Catalog cards, **Build a tray** (pick tray, dallah, cups and incense burner; a live plan drawing and total), How we prepare it (numbered steps + tall photo).
 Empty image slots fall back to the drawings. Fonts: Beiruti (headings), Readex Pro (text); a setting switches headings to the store font.
-Demo images are original 3D renders, see IMAGE-CREDITS.md.
+Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.

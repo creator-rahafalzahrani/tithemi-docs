@@ -25,10 +25,10 @@
 - الألوان من إعدادات الثيم: الأساسي أخضر #1F4A3F، الثانوي كريمي #F3EBDD، المميز أحمر #9F2D2A، ذهبي #C9A24A، زوايا ٢.
 
 ### منتجات تجريبية
-`products.csv` فيه ١٢ منتج مع صورها (رسم ثلاثي الأبعاد أصلي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md)).
+`products.csv` فيه ١٢ منتج مع صورها (صور حقيقية من Unsplash، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md)).
 
 ## English
 
 **Finjal** is an Arabic typographic heritage theme for Zid (Vitrin engine): a giant Qahiri word on deep green with the product cut-out standing in front of the letters, a painted arch-and-tulip strip, and a bilingual swiss grid.
 Sections: Giant word hero, Build a tray (four numbered columns, a live receipt and total), Pieces grid (four tiles with big words), Coffee etiquette (serving rules as giant words).
-Fonts: Qahiri (display), Fustat (text). Demo images are original 3D renders, see IMAGE-CREDITS.md.
+Fonts: Qahiri (display), Fustat (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
