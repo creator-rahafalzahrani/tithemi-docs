@@ -1,10 +1,10 @@
 # Turba 2.0 demo photos: credits
 
-All photos from Unsplash (Unsplash License: free for commercial use, no attribution required; credited anyway). Demo store only, never inside the theme. Every photo used once (33 photos, 33 slots). Sources are 2200 to 7600 px; hero cut-out made locally with rembg (isnet-general-use), pot holes filled from the source photo, whole plant inside the frame. No faces, no brand logos.
+All photos from Unsplash (Unsplash License: free for commercial use, no attribution required; credited anyway). Demo store only, never inside the theme. Every photo used once (33 photos, 33 slots). Sources are 2200 to 7600 px; hero cut-out made locally with rembg (isnet-general-use), whole plant inside the frame. No faces, no brand logos.
 
 | File | Unsplash photo | Photographer |
 |---|---|---|
-| store/photos/hero-plant.webp (cut-out, 1464x1700) | https://images.unsplash.com/photo-1599067897231-7301417c6bc8 | Kelsey Brown |
+| store/photos/hero-plant.webp (cut-out, 1023x1800; bird of paradise in a matte cream pot) | https://images.unsplash.com/photo-1731486744843-c7ecce11a707 | feey |
 | store/photos/hero-shadow.webp (2400) | https://images.unsplash.com/photo-1649794272250-c96e310678fb | Content Pixie |
 | store/photos/cat-indoor.webp | https://images.unsplash.com/photo-1583753075968-1236ccb83c66 | Huy Phan |
 | store/photos/cat-flowers.webp | https://images.unsplash.com/photo-1572454591674-2739f30d8c40 | Angelina Jollivet |
