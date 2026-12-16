@@ -4,21 +4,21 @@
 
 ## بالعربي
 
-**ليوان** ثيم معماري هادئ: لون الحجر الجيري، حبر فحمي، أزرق الأبواب النجدية، ولمسة زعفرانية. صور كبيرة بزوايا مدورة، خطوط رفيعة، أرقام كبيرة، ورسومات أصلية مرسومة كمخططات معمارية (واجهة نجدية، دلّة، فنجال، صينية، مبخرة، قطاع مجلس). مبني على **Raed React** من سلة.
+**ليوان** (الإصدار 1.1.0) ثيم تحريري هادئ بأسلوب المجلات: ورق دافئ، حبر، نيلي الأبواب النجدية، وخيط زعفراني رفيع. الصور الحقيقية هي التصميم: غلاف بصورة كبيرة وسطر وصف، أقسام كصفحة فهرس مرقمة، وزوايا شبه حادة. ما فيه رسومات، والشعار المكتوب هو الرسم الوحيد. مبني على **Raed React** من سلة.
 
 ### التثبيت
 1. من متجر ثيمات سلة اختر **ليوان** وفعّله.
-2. من **تخصيص الثيم > الصفحة الرئيسية** بتلقى عناصر ليوان جاهزة بالترتيب: الواجهة، الأقسام، ركّب صينيتك، المنتجات، كيف نجهّز طقمك.
+2. من **تخصيص الثيم > الصفحة الرئيسية** بتلقى عناصر ليوان جاهزة بالترتيب: الغلاف، الأقسام، ركّب صينيتك، المنتجات، كيف نجهّز طقمك. ارفع صورك في كل خانة صورة.
 
 ### العناصر
 | العنصر | وش يسوي | أهم الإعدادات |
 |---|---|---|
-| ليوان: واجهة المجلس | صورة كبيرة بزوايا مدورة والعنوان فوقها في بطاقة، وصف أرقام تحتها | السطر الصغير، العنوان (سطر لكل سطر)، الوصف، الزرين، صورة الواجهة (2400×1400)، الأرقام (٤)، إظهار كلمة ليوان |
-| ليوان: أقسام المتجر | بطاقات طويلة لكل قسم (دلال، فناجيل، صواني، مباخر) | لكل بطاقة: الاسم، سطر صغير، الصورة (1200×1500)، رسمة بديلة، الرابط |
-| ليوان: ركّب صينيتك | العميل يختار الصينية والدلّة والفناجيل والمبخرة، ويشوف رسمة الصينية من فوق تتغير مع اختياره، والمجموع يتحدث | الخيارات (الخانة، الاسم، السعر، سطر صغير، شكل الصينية)، أسماء الخانات، العملة، الزر ورابطه، الملاحظة. السعر صفر = (بدون) |
-| ليوان: كيف نجهّز طقمك | قائمة خطوات مرقمة بخطوط رفيعة جنب صورة طويلة وشارة دائرية | العنوان، الوصف، الصورة، الشارة، الخطوات (٢ إلى ٦) |
+| ليوان: غلاف المجلس | غلاف مجلة: سطر العدد، عنوان كبير، صورة كبيرة تحتها سطر وصف، وصف أرقام بخطوط رفيعة | السطر العلوي، السطر الصغير، العنوان (سطر لكل سطر)، الوصف، الزر والرابط، صورة الغلاف (2400×1800)، سطر تحت الصورة، الأرقام (٤)، إظهار شعار ليوان |
+| ليوان: أقسام المجلس | صفحة فهرس: القسم الأول صورة رئيسية كبيرة، والباقي مرقمة (٠١، ٠٢…) مع رابط تسوّق | نص رابط القسم، ولكل قسم: الاسم، سطر صغير، الصورة (الأول 2400×1800، الباقي 1200×1500)، الرابط |
+| ليوان: ركّب صينيتك | العميل يختار الصينية والدلّة والفناجيل والمبخرة، وتنصف صور القطع اللي اختارها كصفحة مجلة، والمجموع يتحدث | الخيارات (الخانة، الاسم، السعر، سطر صغير، صورة القطعة 1200×1200)، أسماء الخانات، العملة، الزر ورابطه، الملاحظة. السعر صفر = (بدون) |
+| ليوان: كيف نجهّز طقمك | صورة طولية تحتها سطر وصف، وجنبها الخطوات مرقمة في عمودين | العنوان، الوصف، الصورة (1200×1500)، سطر تحت الصورة، الخطوات (٢ إلى ٦) |
 
-أي صورة تتركها فاضية يظهر مكانها رسم معماري أصلي.
+أي صورة تتركها فاضية يظهر مكانها لوح حجري هادئ بالاسم، بس الثيم مصمم للصور: ارفع صور حقيقية واضحة.
 
 ### الخط والألوان
 - العناوين بخط **بيروتي Beiruti** والنص **Readex Pro**. لو تبغى خط متجرك في كل مكان: إعدادات الثيم > (استخدام خط المتجر للعناوين).
@@ -32,7 +32,7 @@
 
 ## English
 
-**Liwan** is a calm architectural Salla theme (Raed React) for majlis hospitality stores: limestone, charcoal ink, Najdi door blue and a touch of saffron; large rounded photo frames, hairline rules, big numbers and original drawings made like architect's sheets.
-Home blocks: Majlis hero (photo + headline card + stats), Catalog cards, **Build a tray** (pick tray, dallah, cups and incense burner; a live plan drawing and total), How we prepare it (numbered steps + tall photo).
-Empty image slots fall back to the drawings. Fonts: Beiruti (headings), Readex Pro (text); a setting switches headings to the store font.
+**Liwan** (1.1.0) is a quiet editorial Salla theme (Raed React) for majlis hospitality stores: warm paper, ink, Najdi door indigo and a fine saffron rule. Photography carries the design; there are no drawings besides the word-mark.
+Home blocks: Editorial cover (issue line, headline, large captioned photo, stats), Collections spread (feature photo + numbered collections), **Build a set** (pick tray, dallah, cups and incense burner; the picked pieces show as a photo spread with a live total), How we prepare it (two-column numbered steps beside a tall captioned photo).
+Empty image slots show a quiet stone panel. Fonts: Beiruti (headings), Readex Pro (text); a setting switches headings to the store font.
 Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.

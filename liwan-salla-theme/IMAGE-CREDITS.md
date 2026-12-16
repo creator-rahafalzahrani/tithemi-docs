@@ -20,11 +20,14 @@ The earlier 3D renders (2026-12-16 first pass) are retired; their code stays in 
 | products/10-gift-box.jpg | [gift in brown paper gold ribbon](https://images.unsplash.com/photo-1764385827316-c903082e0d1b) | Jess Bailey |
 | products/11-napkins.jpg | [white textile on wooden table](https://images.unsplash.com/photo-1596433904500-97b901c5d274) | Svitlana |
 | products/12-dallah-antique.jpg | [Antique brass coffee pot on shelf](https://images.unsplash.com/photo-1769791650175-6858ef4780bb) | Alexandr Popadin |
-| photos/hero-majlis.jpg | [room with red carpets floor cushions](https://images.unsplash.com/photo-1786300412236-653e84763eca) | Rafael Peier |
+| photos/hero-majlis.jpg | [Rustic wall decor with woven baskets above cushions](https://images.unsplash.com/photo-1782216312755-42f2b13590c8) | Ameer Albahouth |
+| photos/card-majlis.jpg | [A long room with patterned red carpets and floor cushions](https://images.unsplash.com/photo-1786300412236-653e84763eca) | Rafael Peier |
+| photos/card-tray.jpg | [Person serving drinks and snacks on a silver tray](https://images.unsplash.com/photo-1767469852365-7e120172744c) | Abdul Raheem Kannath |
+| photos/steps-giftwrap.jpg | [A mint green gift box tied with twine beside roses](https://images.unsplash.com/photo-1707944145479-12755f0434d8) | Baibhav Kumar |
+| photos/opt-tray-wood.jpg | [Two long oval wooden serving trays](https://images.unsplash.com/photo-1784901393087-988ae280ea4c) | Md Ishak Rahman |
+| photos/opt-incense-antique.jpg | [Smoke rises from an antique metal incense burner](https://images.unsplash.com/photo-1780829849265-ba45977ddd0b) | Doszhan M |
 | photos/card-dallah.jpg | [Four brass dallah pots on wood](https://images.unsplash.com/photo-1786536567798-27479330cbf0) | AmirHadi Manavi Moghadam |
 | photos/card-finjan.jpg | [a cup of coffee](https://images.unsplash.com/photo-1664045532585-cfbfed414e4a) | Meshaal Al Hajali |
-| photos/card-tray.jpg | [Traditional seating area with baskets and coffee pot](https://images.unsplash.com/photo-1774791500960-1f0ee7283e88) | L Photography |
 | photos/card-mabkhara.jpg | [white smoke on wooden table](https://images.unsplash.com/photo-1617954095840-0427f79be4cf) | Ray Albrow |
-| photos/steps-giftbox.jpg | [two black and white boxes gold bows](https://images.unsplash.com/photo-1674620213535-9b2a2553ef40) | Javier Miranda |
 
-Fonts are SIL OFL (Google Fonts). All drawings are original to the theme.
+Fonts are SIL OFL (Google Fonts). The word-mark is original to the theme; there are no other drawings.
