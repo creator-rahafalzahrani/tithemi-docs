@@ -1,41 +1,148 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>طَرحة | متجر عبايات تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi+Fun:wght@500;700&family=Almarai:wght@400;700&display=swap"><style>:root{--font-family:Almarai}*{box-sizing:border-box;margin:0;padding:0}body{font-family:Almarai,system-ui,sans-serif;background:#FFF8E7;color:#1C1C1C;line-height:1.7}a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;display:block}button{font:inherit}
-.theme-container{max-width:1240px;margin-inline:auto;padding-inline:24px}
-.top{background:#FFF8E7;border-bottom:4px solid #1C1C1C;position:sticky;top:0;z-index:5}.top .theme-container{display:flex;align-items:center;gap:26px;height:80px}.top nav{display:flex;gap:20px;font-weight:700;flex:1}.top .logo img{height:62px;width:auto}.bag{background:#1C1C1C;color:#FFF8E7;padding:4px 14px;font-weight:700}
-.shop{padding-block:56px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:20px}.pc{position:relative;display:flex;flex-direction:column;gap:6px;background:#fff;padding:12px;border:3px solid #1C1C1C}.pc h3{font-size:22px}.pc .tarha-btn{min-height:40px;font-size:14px;align-self:flex-start}
-.tag{position:absolute;top:22px;inset-inline-start:22px;background:#E0302A;color:#fff;padding:0 10px;font-weight:700;z-index:2}.tag--out{background:#1C1C1C}.sale{color:#C0221C}s{opacity:.6}
-footer{background:#1C1C1C;color:#FFF8E7;padding-block:40px;position:relative}footer img{height:70px;width:auto;margin-bottom:8px}footer small{opacity:.75}
-.pp{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-block:44px}.pp__img img{border:4px solid #1C1C1C}.pp h1{font-size:44px;line-height:1.3}.pp__info{display:flex;flex-direction:column;gap:14px}.price{font-size:24px}.opt{display:flex;flex-direction:column;gap:6px;font-weight:700}.opt select{font:inherit;padding:10px;border:3px solid #1C1C1C;background:#fff}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.top nav{display:none}.pp{grid-template-columns:1fr}}</style><link rel="stylesheet" href="assets/css/tarha.css"></head><body><header class="top"><div class="theme-container"><a class="logo" href="index.html"><img src="assets/images/tarha/logo.svg" alt="طَرحة"></a><nav><a href="index.html#tarha-sizer">المقاس</a><a href="index.html#shop">المتجر</a><a href="index.html#tarha-drape">الأقمشة</a><a href="index.html#tarha-cuts">القصّات</a></nav><span class="bag">السلة ٠</span></div></header>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>طَرحة | متجر عبايات تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zain:wght@400;700&family=Tajawal:wght@400;500;700&display=swap"><style>:root{--font-family:Tajawal}*{box-sizing:border-box;margin:0;padding:0}body{font-family:Tajawal,system-ui,sans-serif;background:#F2F2F0;color:#0E0E0E;line-height:1.7}a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;display:block}button{font:inherit}
+.theme-container{max-width:1280px;margin-inline:auto;padding-inline:24px}
+.top{background:#F2F2F0;border-bottom:1px solid rgba(14,14,14,.14);position:sticky;top:0;z-index:5}.top .theme-container{display:flex;align-items:center;gap:40px;height:80px}
+.top nav{display:flex;gap:28px;font-size:15px;flex:1}.top nav a:hover{color:#3D5361}.top .logo img{height:46px;width:auto}.bag{border:1px solid #0E0E0E;border-radius:999px;padding:6px 18px;font-size:14px}
+.shop{padding-block:96px}.shop .tarha-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px}.shop .tarha-head a{border:1px solid #0E0E0E;border-radius:999px;padding:10px 22px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 24px}.pc{display:flex;flex-direction:column;gap:4px}
+.pc__img{position:relative;display:block;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#B9B8B4;margin-bottom:10px}.pc__img img{width:100%;height:100%;object-fit:cover;transition:transform 1s}.pc:hover .pc__img img{transform:scale(1.04)}
+.pc__row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.pc h3{font-size:22px}.pc small{color:#6E6E6B}
+.tag{position:absolute;top:14px;inset-inline-start:14px;background:#fff;color:#0E0E0E;border-radius:999px;padding:2px 12px;font-size:13px;z-index:2}.tag--out{background:#0E0E0E;color:#fff}.sale{color:#3D5361}s{opacity:.5;font-size:.9em}
+footer{background:#0E0E0E;color:#F2F2F0;padding-block:72px 40px}footer .theme-container{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}footer img{height:56px;width:auto;margin-bottom:12px}footer p{opacity:.75}footer small{opacity:.5}
+.pp{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;padding-block:48px 80px;align-items:start}.pp__img{border-radius:28px;overflow:hidden;aspect-ratio:4/5}.pp__img img{width:100%;height:100%;object-fit:cover}
+.pp h1{font-size:56px;line-height:1.1}.pp__info{display:flex;flex-direction:column;gap:16px;position:sticky;top:110px}.pp__info>small{color:#6E6E6B}.price{font-size:24px}
+.opt{display:flex;flex-direction:column;gap:8px;font-size:13px;color:#6E6E6B}.opt select{font:inherit;font-size:16px;color:#0E0E0E;padding:12px 16px;border:1px solid rgba(14,14,14,.2);border-radius:14px;background:#fff}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(14,14,14,.14)}.specs div{padding:14px 0;border-bottom:1px solid rgba(14,14,14,.14)}.specs b{display:block;font:700 26px/1 Zain,sans-serif}.specs small{color:#6E6E6B}
+.pp .tarha-btn{width:100%}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.top nav{display:none}.pp{grid-template-columns:1fr}.pp__info{position:static}footer .theme-container{grid-template-columns:1fr}}</style><link rel="stylesheet" href="assets/css/tarha.css"></head><body><header class="top"><div class="theme-container"><a class="logo" href="index.html"><img src="assets/images/tarha/logo.svg" alt="طَرحة"></a><nav><a href="index.html#shop">المتجر</a><a href="index.html#tarha-cuts">القصّات</a><a href="index.html#tarha-sizer">المقاس</a><a href="index.html#tarha-drape">الأقمشة</a><a href="index.html#tarha-steps">كيف نشتغل</a></nav><span class="bag">السلة (0)</span></div></header>
+
+
 <section section-id="tarha-hero" class="tarha tarha-hero">
-  <div class="theme-container tarha-hero__in">
-    <div class="tarha-hero__text">
-      <img class="tarha-hero__logo" src="assets/images/tarha/logo.svg" alt="" width="220" height="130" />
+  <div class="theme-container">
+    <div class="tarha-hero__frame">
       
-      <h2 class="tarha-display tarha-hero__title">
-        <span>عبايتك بألوان عسير</span><span>وطولها على مقاسك</span>
-      </h2>
-      <p class="tarha-lead">عبايات سوداء بأطراف ملونة من وحي القط العسيري. قيسي طولك واختاري قماشك.</p>
-      <div class="tarha-actions">
-        <a class="tarha-btn" href="#tarha-sizer">اعرفي مقاسك</a>
-        <a class="tarha-btn tarha-btn--light" href="/products">تسوّقي العبايات</a>
+        <img class="tarha-photo" src="photos/hero.jpg" alt="" width="2400" height="1350"
+          fetchpriority="high" />
+      
+      <div class="tarha-hero__over">
+        
+        <h2 class="tarha-display tarha-hero__title"><span>عبايات بخطوط</span><span>معمارية هادئة</span></h2>
+        <p>قصّات مستقيمة وأقمشة مختارة، تُفصَّل على طولك وتوصلك خلال أسبوع.</p>
+        <a class="tarha-btn tarha-btn--light" href="#tarha-sizer">ابدئي بالمقاس</a>
       </div>
     </div>
-    <div class="tarha-hero__art">
-      <img
-        src="assets/images/tarha/hero.svg"
-        alt="" width="640" height="640" fetchpriority="high"
-      />
+    <div class="tarha-about">
+      <div class="tarha-about__text">
+        <h3 class="tarha-display">عن طَرحة</h3>
+        <p>مشغل صغير في الرياض يفصّل العبايات على الطول من ٢٠١٩. نختار القماش بأنفسنا، ونقص كل قطعة لصاحبتها، ونراجعها قبل ما تطلع.</p>
+      </div>
+      <dl class="tarha-stats">
+        <div><dt>عباية فصّلناها</dt><dd class="tarha-display">+1200</dd></div><div><dt>من القص للتسليم</dt><dd class="tarha-display">7 أيام</dd></div><div><dt>طول بالإنش</dt><dd class="tarha-display">50–62</dd></div><div><dt>بدون تعديل بعد الاستلام</dt><dd class="tarha-display">98%</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
 
+<section section-id="tarha-cuts" id="tarha-cuts" class="tarha tarha-cuts">
+  <div class="theme-container">
+    <div class="tarha-head">
+      <div>
+        <h2 class="tarha-display tarha-title">كتالوج القصّات</h2>
+        <p class="tarha-lead">خمس قصّات أساسية. كل وحدة تتفصّل بالأقمشة كلها وبكل الأطوال.</p>
+      </div>
+      <div class="tarha-arrows">
+        <button type="button" class="tarha-arrow" data-dir="-1" aria-label="السابق">→</button>
+        <button type="button" class="tarha-arrow" data-dir="1" aria-label="التالي">←</button>
+      </div>
+    </div>
+    <ul class="tarha-cuts__row" data-row>
+      
+        <li class="tarha-cut">
+          <a href="/products">
+            <span class="tarha-cut__img">
+              <img class="tarha-photo" src="photos/cut-closed.jpg" alt="مقفلة" width="900" height="1200" loading="lazy" />
+              
+            </span>
+            <span class="tarha-cut__cap"><b class="tarha-display">مقفلة</b><small>01</small></span>
+            <span class="tarha-cut__text">أزرار مخفية وخط نظيف للدوام.</span>
+          </a>
+        </li>
+      
+        <li class="tarha-cut">
+          <a href="/products">
+            <span class="tarha-cut__img">
+              <img class="tarha-photo" src="photos/cut-kimono.jpg" alt="كيمونو" width="900" height="1200" loading="lazy" />
+              
+            </span>
+            <span class="tarha-cut__cap"><b class="tarha-display">كيمونو</b><small>02</small></span>
+            <span class="tarha-cut__text">مفتوحة بأكمام مستقيمة.</span>
+          </a>
+        </li>
+      
+        <li class="tarha-cut">
+          <a href="/products">
+            <span class="tarha-cut__img">
+              <img class="tarha-photo" src="photos/cut-bisht.jpg" alt="بشت" width="900" height="1200" loading="lazy" />
+              
+            </span>
+            <span class="tarha-cut__cap"><b class="tarha-display">بشت</b><small>03</small></span>
+            <span class="tarha-cut__text">واسعة بأطراف مشغولة.</span>
+          </a>
+        </li>
+      
+        <li class="tarha-cut">
+          <a href="/products">
+            <span class="tarha-cut__img">
+              <img class="tarha-photo" src="photos/cut-butterfly.jpg" alt="فراشة" width="900" height="1200" loading="lazy" />
+              
+            </span>
+            <span class="tarha-cut__cap"><b class="tarha-display">فراشة</b><small>04</small></span>
+            <span class="tarha-cut__text">أكمام دائرية واسعة.</span>
+          </a>
+        </li>
+      
+        <li class="tarha-cut">
+          <a href="/products">
+            <span class="tarha-cut__img">
+              <img class="tarha-photo" src="photos/cut-wrap.jpg" alt="لفّة" width="900" height="1200" loading="lazy" />
+              
+            </span>
+            <span class="tarha-cut__cap"><b class="tarha-display">لفّة</b><small>05</small></span>
+            <span class="tarha-cut__text">تنربط بحزام على الخصر.</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="tarha-cuts"]');
+      if (!root) return;
+      var row = root.querySelector('[data-row]');
+      root.querySelectorAll('.tarha-arrow').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var card = row.querySelector('.tarha-cut');
+          var step = card ? card.getBoundingClientRect().width + 24 : 300;
+          var rtl = getComputedStyle(row).direction === 'rtl';
+          row.scrollBy({ left: Number(b.dataset.dir) * step * (rtl ? -1 : 1), behavior: 'smooth' });
+        });
+      });
+    })();
+  </script>
+</section><section class="shop tarha" id="shop"><div class="theme-container"><div class="tarha-head"><h2 class="tarha-display tarha-title">وصل جديد</h2><a href="#shop">كل العبايات</a></div><div class="grid"><a class="pc" href="product.html?p=0"><span class="pc__img"><img src="products/01-promenade.jpg" alt="عباية الممشى" loading="lazy"></span><span class="pc__row"><h3 class="tarha-display">عباية الممشى</h3><span><b>360 ر.س</b></span></span><small>يومي</small></a><a class="pc" href="product.html?p=1"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/02-garden-line.jpg" alt="عباية الحديقة" loading="lazy"></span><span class="pc__row"><h3 class="tarha-display">عباية الحديقة</h3><span><b class="sale">370 ر.س</b> <s>410 ر.س</s></span></span><small>يومي</small></a><a class="pc" href="product.html?p=2"><span class="pc__img"><img src="products/03-bridge.jpg" alt="عباية الجسر" loading="lazy"></span><span class="pc__row"><h3 class="tarha-display">عباية الجسر</h3><span><b>330 ر.س</b></span></span><small>يومي</small></a><a class="pc" href="product.html?p=3"><span class="pc__img"><img src="products/04-satin-walk.jpg" alt="عباية الساتان" loading="lazy"></span><span class="pc__row"><h3 class="tarha-display">عباية الساتان</h3><span><b>520 ر.س</b></span></span><small>مناسبات</small></a><a class="pc" href="product.html?p=4"><span class="pc__img"><img src="products/05-window.jpg" alt="عباية النافذة" loading="lazy"></span><span class="pc__row"><h3 class="tarha-display">عباية النافذة</h3><span><b>690 ر.س</b></span></span><small>مناسبات</small></a><a class="pc" href="product.html?p=5"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/06-jacquard-set.jpg" alt="طقم الجاكار" loading="lazy"></span><span class="pc__row"><h3 class="tarha-display">طقم الجاكار</h3><span><b class="sale">650 ر.س</b> <s>740 ر.س</s></span></span><small>مناسبات</small></a><a class="pc" href="product.html?p=6"><span class="pc__img"><span class="tag tag--out">نفدت</span><img src="products/07-shawl.jpg" alt="عباية الشال" loading="lazy"></span><span class="pc__row"><h3 class="tarha-display">عباية الشال</h3><span><b>390 ر.س</b></span></span><small>يومي</small></a><a class="pc" href="product.html?p=7"><span class="pc__img"><img src="products/08-bloom-cape.jpg" alt="كاب الزهر" loading="lazy"></span><span class="pc__row"><h3 class="tarha-display">كاب الزهر</h3><span><b>580 ر.س</b></span></span><small>مناسبات</small></a></div></div></section>
+
+
 <section section-id="tarha-sizer" id="tarha-sizer" class="tarha tarha-sizer"
   data-sizes="50,52,54,56,58,60,62" data-min="145" data-max="185">
   <div class="theme-container tarha-sizer__in">
-    <div>
+    <div class="tarha-sizer__img">
+      <img class="tarha-photo" src="photos/sizer.jpg" alt="" width="1200" height="1600" loading="lazy" />
+      
+    </div>
+    <div class="tarha-sizer__body">
       <h2 class="tarha-display tarha-title">كم طول عبايتك؟</h2>
-      <p class="tarha-lead">اضغطي على طولك، ونقول لك أي طول عباية يناسبك.</p>
+      <p class="tarha-lead">اختاري طولك بالسنتيمتر، ونقول لك أي طول عباية يناسبك من الكتف للأرض.</p>
+      <p class="tarha-label">طولك (سم)</p>
       <div class="tarha-sizer__steps" role="radiogroup" aria-label="طولك">
         
           <button type="button" role="radio" class="tarha-step" data-h="145" aria-checked="false">145</button>
@@ -58,14 +165,12 @@ footer{background:#1C1C1C;color:#FFF8E7;padding-block:40px;position:relative}foo
         
       </div>
       <label class="tarha-switch"><input type="checkbox" data-heels /> <span>ألبس كعب غالبًا</span></label>
-    </div>
-    <div class="tarha-sizer__card">
-      <img src="assets/images/tarha/char-tape.svg" alt="" width="120" height="120" />
-      <small>مقاسك المقترح</small>
-      <b class="tarha-display" data-out aria-live="polite">54</b>
-      <small data-exact></small>
-      <a class="tarha-btn" data-go href="/products">تسوّقي هذا المقاس</a>
-      <small class="tarha-note">المقاس تقريبي (٨٤٪ من الطول، وإنش زيادة للكعب). لو بين مقاسين خذي الأطول.</small>
+      <div class="tarha-sizer__out">
+        <div><small>مقاسك المقترح</small><b class="tarha-display" data-out aria-live="polite">54</b></div>
+        <small data-exact></small>
+      </div>
+      <a class="tarha-btn" data-go href="/products">تسوّقي هذا الطول</a>
+      <small class="tarha-note">المقاس تقريبي (٨٤٪ من الطول، وإنش زيادة للكعب). لو كنتِ بين طولين خذي الأطول.</small>
     </div>
   </div>
   <script>
@@ -85,7 +190,7 @@ footer{background:#1C1C1C;color:#FFF8E7;padding-block:40px;position:relative}foo
           if (d < 0 || (d === 0 && s > best)) best = s;
         });
         out.textContent = best + ' ' + 'إنش';
-        exact.textContent = '≈ ' + inches.toFixed(1);
+        exact.textContent = '≈ ' + inches.toFixed(1) + ' ' + 'إنش';
         go.setAttribute('href', base + (base.indexOf('?') < 0 ? '?' : '&') + 'size=' + best);
       }
       steps.forEach(function (b) {
@@ -98,193 +203,139 @@ footer{background:#1C1C1C;color:#FFF8E7;padding-block:40px;position:relative}foo
       pick();
     })();
   </script>
-</section><section class="shop tarha" id="shop"><div class="theme-container"><h2 class="tarha-display tarha-title">وصل جديد</h2><div class="grid"><a class="pc" href="product.html?p=0"><img src="products/01-kimono-qatt.png" alt="كيمونو القط" loading="lazy"><h3 class="tarha-display">كيمونو القط</h3><p><b>٣٢٠ ر.س</b></p><span class="tarha-btn">أضيفي للسلة</span></a><a class="pc" href="product.html?p=1"><span class="tag">تخفيض</span><img src="products/02-closed-red-trim.png" alt="مقفلة بحافة حمراء" loading="lazy"><h3 class="tarha-display">مقفلة بحافة حمراء</h3><p><b class="sale">٢٤٠ ر.س</b> <s>٢٨٠ ر.س</s></p><span class="tarha-btn">أضيفي للسلة</span></a><a class="pc" href="product.html?p=2"><img src="products/03-bisht-asir.png" alt="بشت عسير" loading="lazy"><h3 class="tarha-display">بشت عسير</h3><p><b>٥٤٠ ر.س</b></p><span class="tarha-btn">أضيفي للسلة</span></a><a class="pc" href="product.html?p=3"><span class="tag tag--out">نفدت</span><img src="products/04-butterfly-blue.png" alt="فراشة الأزرق" loading="lazy"><h3 class="tarha-display">فراشة الأزرق</h3><p><b>٣٦٠ ر.س</b></p><span class="tarha-btn">أعلميني</span></a><a class="pc" href="product.html?p=4"><img src="products/05-wrap-green.png" alt="لفّة الأخضر" loading="lazy"><h3 class="tarha-display">لفّة الأخضر</h3><p><b>٣١٠ ر.س</b></p><span class="tarha-btn">أضيفي للسلة</span></a><a class="pc" href="product.html?p=5"><span class="tag">تخفيض</span><img src="products/06-closed-black.png" alt="مقفلة سوداء بحافة خضراء" loading="lazy"><h3 class="tarha-display">مقفلة سوداء بحافة خضراء</h3><p><b class="sale">٢٦٠ ر.س</b> <s>٣٠٠ ر.س</s></p><span class="tarha-btn">أضيفي للسلة</span></a><a class="pc" href="product.html?p=6"><img src="products/07-kimono-wine.png" alt="كيمونو العنابي" loading="lazy"><h3 class="tarha-display">كيمونو العنابي</h3><p><b>٣٩٠ ر.س</b></p><span class="tarha-btn">أضيفي للسلة</span></a><a class="pc" href="product.html?p=7"><img src="products/08-bisht-black.png" alt="بشت أسود برتقالي" loading="lazy"><h3 class="tarha-display">بشت أسود برتقالي</h3><p><b>٦٢٠ ر.س</b></p><span class="tarha-btn">أضيفي للسلة</span></a></div></div></section>
+</section>
 
 
 <section section-id="tarha-drape" id="tarha-drape" class="tarha tarha-drape">
   <div class="theme-container">
-    <h2 class="tarha-display tarha-title">شوفي القماش يتحرك</h2>
-    <p class="tarha-lead">اختاري القماش وشوفي ثقله وانسداله وشفافيته.</p>
-    <div class="tarha-drape__tabs" role="tablist">
-      
-        <button type="button" role="tab" class="tarha-tab" aria-selected="true" aria-controls="drape-tarha-drape-1" id="drape-tab-tarha-drape-1">كريب</button>
-      
-        <button type="button" role="tab" class="tarha-tab" aria-selected="false" aria-controls="drape-tarha-drape-2" id="drape-tab-tarha-drape-2">ندى</button>
-      
-        <button type="button" role="tab" class="tarha-tab" aria-selected="false" aria-controls="drape-tarha-drape-3" id="drape-tab-tarha-drape-3">شيفون</button>
-      
-        <button type="button" role="tab" class="tarha-tab" aria-selected="false" aria-controls="drape-tarha-drape-4" id="drape-tab-tarha-drape-4">كتان</button>
-      
-        <button type="button" role="tab" class="tarha-tab" aria-selected="false" aria-controls="drape-tarha-drape-5" id="drape-tab-tarha-drape-5">جاكار</button>
-      
+    <div class="tarha-head">
+      <div>
+        <h2 class="tarha-display tarha-title">الأقمشة بالأرقام</h2>
+        <p class="tarha-lead">كل قماش بثقله وانسداله وشفافيته من ٥. مرّي على السطر وشوفي القماش.</p>
+      </div>
     </div>
-    
-      <div class="tarha-drape__panel tarha-drape__panel--crepe" role="tabpanel" id="drape-tarha-drape-1" aria-labelledby="drape-tab-tarha-drape-1" >
-        <div class="tarha-drape__hang"><img src="assets/images/tarha/drape-crepe.svg" alt="كريب" width="300" height="380" loading="lazy" /></div>
-        <div class="tarha-drape__sheet">
-          <h3 class="tarha-display">كريب</h3>
-          <p>مطفي وثابت، ما يبين الكسرات.</p>
-          
-            
-            <div class="tarha-spec"><span>الثقل</span><span class="tarha-spec__bar" role="img" aria-label="الثقل: 3/5"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class=""></i><i class=""></i></span></div>
-          
-            
-            <div class="tarha-spec"><span>الانسدال</span><span class="tarha-spec__bar" role="img" aria-label="الانسدال: 3/5"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class=""></i><i class=""></i></span></div>
-          
-            
-            <div class="tarha-spec"><span>الشفافية</span><span class="tarha-spec__bar" role="img" aria-label="الشفافية: 1/5"><i class="is-on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div>
-          
-          <p class="tarha-drape__season"><b>الموسم:</b> طول السنة</p>
-          <a class="tarha-btn" href="/products">عبايات كريب</a>
+    <div class="tarha-drape__in">
+      <div class="tarha-drape__table" role="radiogroup" aria-label="الأقمشة بالأرقام">
+        <div class="tarha-row tarha-row--head" aria-hidden="true">
+          <span>#</span><span>القماش</span><span>الثقل</span><span>الانسدال</span><span>الشفافية</span><span>الموسم</span>
         </div>
+        
+          <button type="button" role="radio" class="tarha-row" aria-checked="true" data-i="0">
+            <span class="tarha-row__no">01</span>
+            <b class="tarha-display">كريب</b>
+            <span class="tarha-row__num">3<small>/5</small></span><span class="tarha-row__num">3<small>/5</small></span><span class="tarha-row__num">1<small>/5</small></span>
+            <span class="tarha-row__season">طول السنة</span>
+          </button>
+        
+          <button type="button" role="radio" class="tarha-row" aria-checked="false" data-i="1">
+            <span class="tarha-row__no">02</span>
+            <b class="tarha-display">ندى</b>
+            <span class="tarha-row__num">2<small>/5</small></span><span class="tarha-row__num">5<small>/5</small></span><span class="tarha-row__num">1<small>/5</small></span>
+            <span class="tarha-row__season">الصيف</span>
+          </button>
+        
+          <button type="button" role="radio" class="tarha-row" aria-checked="false" data-i="2">
+            <span class="tarha-row__no">03</span>
+            <b class="tarha-display">شيفون</b>
+            <span class="tarha-row__num">1<small>/5</small></span><span class="tarha-row__num">5<small>/5</small></span><span class="tarha-row__num">4<small>/5</small></span>
+            <span class="tarha-row__season">المناسبات</span>
+          </button>
+        
+          <button type="button" role="radio" class="tarha-row" aria-checked="false" data-i="3">
+            <span class="tarha-row__no">04</span>
+            <b class="tarha-display">كتان</b>
+            <span class="tarha-row__num">3<small>/5</small></span><span class="tarha-row__num">2<small>/5</small></span><span class="tarha-row__num">2<small>/5</small></span>
+            <span class="tarha-row__season">الصيف الحار</span>
+          </button>
+        
+          <button type="button" role="radio" class="tarha-row" aria-checked="false" data-i="4">
+            <span class="tarha-row__no">05</span>
+            <b class="tarha-display">جاكار</b>
+            <span class="tarha-row__num">5<small>/5</small></span><span class="tarha-row__num">2<small>/5</small></span><span class="tarha-row__num">1<small>/5</small></span>
+            <span class="tarha-row__season">الشتاء والأعياد</span>
+          </button>
+        
       </div>
-    
-      <div class="tarha-drape__panel tarha-drape__panel--nida" role="tabpanel" id="drape-tarha-drape-2" aria-labelledby="drape-tab-tarha-drape-2" hidden>
-        <div class="tarha-drape__hang"><img src="assets/images/tarha/drape-nida.svg" alt="ندى" width="300" height="380" loading="lazy" /></div>
-        <div class="tarha-drape__sheet">
-          <h3 class="tarha-display">ندى</h3>
-          <p>ناعم بلمعة هادية، ينسدل كالماء.</p>
-          
+      <div class="tarha-drape__photos">
+        
+          <figure class="tarha-drape__photo" data-i="0" >
+            <img class="tarha-photo" src="photos/fabric-crepe.jpg" alt="كريب" width="1000" height="1000" loading="lazy" />
             
-            <div class="tarha-spec"><span>الثقل</span><span class="tarha-spec__bar" role="img" aria-label="الثقل: 2/5"><i class="is-on"></i><i class="is-on"></i><i class=""></i><i class=""></i><i class=""></i></span></div>
-          
+            <figcaption>كريب</figcaption>
+          </figure>
+        
+          <figure class="tarha-drape__photo" data-i="1" hidden>
+            <img class="tarha-photo" src="photos/fabric-nida.jpg" alt="ندى" width="1000" height="1000" loading="lazy" />
             
-            <div class="tarha-spec"><span>الانسدال</span><span class="tarha-spec__bar" role="img" aria-label="الانسدال: 5/5"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i></span></div>
-          
+            <figcaption>ندى</figcaption>
+          </figure>
+        
+          <figure class="tarha-drape__photo" data-i="2" hidden>
+            <img class="tarha-photo" src="photos/fabric-chiffon.jpg" alt="شيفون" width="1000" height="1000" loading="lazy" />
             
-            <div class="tarha-spec"><span>الشفافية</span><span class="tarha-spec__bar" role="img" aria-label="الشفافية: 1/5"><i class="is-on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div>
-          
-          <p class="tarha-drape__season"><b>الموسم:</b> الصيف</p>
-          <a class="tarha-btn" href="/products">عبايات ندى</a>
-        </div>
+            <figcaption>شيفون</figcaption>
+          </figure>
+        
+          <figure class="tarha-drape__photo" data-i="3" hidden>
+            <img class="tarha-photo" src="photos/fabric-linen.jpg" alt="كتان" width="1000" height="1000" loading="lazy" />
+            
+            <figcaption>كتان</figcaption>
+          </figure>
+        
+          <figure class="tarha-drape__photo" data-i="4" hidden>
+            <img class="tarha-photo" src="photos/fabric-jacquard.jpg" alt="جاكار" width="1000" height="1000" loading="lazy" />
+            
+            <figcaption>جاكار</figcaption>
+          </figure>
+        
       </div>
-    
-      <div class="tarha-drape__panel tarha-drape__panel--chiffon" role="tabpanel" id="drape-tarha-drape-3" aria-labelledby="drape-tab-tarha-drape-3" hidden>
-        <div class="tarha-drape__hang"><img src="assets/images/tarha/drape-chiffon.svg" alt="شيفون" width="300" height="380" loading="lazy" /></div>
-        <div class="tarha-drape__sheet">
-          <h3 class="tarha-display">شيفون</h3>
-          <p>شفاف وطاير، يحتاج طبقتين.</p>
-          
-            
-            <div class="tarha-spec"><span>الثقل</span><span class="tarha-spec__bar" role="img" aria-label="الثقل: 1/5"><i class="is-on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div>
-          
-            
-            <div class="tarha-spec"><span>الانسدال</span><span class="tarha-spec__bar" role="img" aria-label="الانسدال: 5/5"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i></span></div>
-          
-            
-            <div class="tarha-spec"><span>الشفافية</span><span class="tarha-spec__bar" role="img" aria-label="الشفافية: 4/5"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class=""></i></span></div>
-          
-          <p class="tarha-drape__season"><b>الموسم:</b> المناسبات</p>
-          <a class="tarha-btn" href="/products">عبايات شيفون</a>
-        </div>
-      </div>
-    
-      <div class="tarha-drape__panel tarha-drape__panel--linen" role="tabpanel" id="drape-tarha-drape-4" aria-labelledby="drape-tab-tarha-drape-4" hidden>
-        <div class="tarha-drape__hang"><img src="assets/images/tarha/drape-linen.svg" alt="كتان" width="300" height="380" loading="lazy" /></div>
-        <div class="tarha-drape__sheet">
-          <h3 class="tarha-display">كتان</h3>
-          <p>يتنفس ويحافظ على شكله.</p>
-          
-            
-            <div class="tarha-spec"><span>الثقل</span><span class="tarha-spec__bar" role="img" aria-label="الثقل: 3/5"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class=""></i><i class=""></i></span></div>
-          
-            
-            <div class="tarha-spec"><span>الانسدال</span><span class="tarha-spec__bar" role="img" aria-label="الانسدال: 2/5"><i class="is-on"></i><i class="is-on"></i><i class=""></i><i class=""></i><i class=""></i></span></div>
-          
-            
-            <div class="tarha-spec"><span>الشفافية</span><span class="tarha-spec__bar" role="img" aria-label="الشفافية: 2/5"><i class="is-on"></i><i class="is-on"></i><i class=""></i><i class=""></i><i class=""></i></span></div>
-          
-          <p class="tarha-drape__season"><b>الموسم:</b> الصيف الحار</p>
-          <a class="tarha-btn" href="/products">عبايات كتان</a>
-        </div>
-      </div>
-    
-      <div class="tarha-drape__panel tarha-drape__panel--jacquard" role="tabpanel" id="drape-tarha-drape-5" aria-labelledby="drape-tab-tarha-drape-5" hidden>
-        <div class="tarha-drape__hang"><img src="assets/images/tarha/drape-jacquard.svg" alt="جاكار" width="300" height="380" loading="lazy" /></div>
-        <div class="tarha-drape__sheet">
-          <h3 class="tarha-display">جاكار</h3>
-          <p>ثقيل ومنقوش بالنسيج نفسه.</p>
-          
-            
-            <div class="tarha-spec"><span>الثقل</span><span class="tarha-spec__bar" role="img" aria-label="الثقل: 5/5"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i></span></div>
-          
-            
-            <div class="tarha-spec"><span>الانسدال</span><span class="tarha-spec__bar" role="img" aria-label="الانسدال: 2/5"><i class="is-on"></i><i class="is-on"></i><i class=""></i><i class=""></i><i class=""></i></span></div>
-          
-            
-            <div class="tarha-spec"><span>الشفافية</span><span class="tarha-spec__bar" role="img" aria-label="الشفافية: 1/5"><i class="is-on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></div>
-          
-          <p class="tarha-drape__season"><b>الموسم:</b> الشتاء والأعياد</p>
-          <a class="tarha-btn" href="/products">عبايات جاكار</a>
-        </div>
-      </div>
-    
+    </div>
   </div>
   <script>
     (function () {
       var root = document.querySelector('[section-id="tarha-drape"]');
       if (!root) return;
-      var tabs = root.querySelectorAll('[role="tab"]');
-      tabs.forEach(function (tab) {
-        tab.addEventListener('click', function () {
-          tabs.forEach(function (t) {
-            var on = t === tab;
-            t.setAttribute('aria-selected', on ? 'true' : 'false');
-            document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-          });
-        });
+      var rows = root.querySelectorAll('button.tarha-row'), photos = root.querySelectorAll('.tarha-drape__photo');
+      function show(i) {
+        rows.forEach(function (r) { r.setAttribute('aria-checked', r.dataset.i === i ? 'true' : 'false'); });
+        photos.forEach(function (p) { p.hidden = p.dataset.i !== i; });
+      }
+      rows.forEach(function (r) {
+        r.addEventListener('click', function () { show(r.dataset.i); });
+        r.addEventListener('mouseenter', function () { show(r.dataset.i); });
       });
     })();
   </script>
 </section>
 
 
-<section section-id="tarha-cuts" id="tarha-cuts" class="tarha tarha-cuts">
+<section section-id="tarha-steps" id="tarha-steps" class="tarha tarha-steps">
   <div class="theme-container">
-    <h2 class="tarha-display tarha-title">اختاري القصّة</h2>
-    <p class="tarha-lead">خمس قصّات، كل وحدة بلون من ألوان القط.</p>
-    <ul class="tarha-cuts__grid">
-      
-        <li class="tarha-cut tarha-cut--closed">
-          <a href="/products">
-            <img src="assets/images/tarha/cut-closed.svg" alt="" width="400" height="600" loading="lazy" />
-            <b class="tarha-display">مقفلة</b>
-            <span>أزرار مخفية، للدوام.</span>
-          </a>
-        </li>
-      
-        <li class="tarha-cut tarha-cut--kimono">
-          <a href="/products">
-            <img src="assets/images/tarha/cut-kimono.svg" alt="" width="400" height="600" loading="lazy" />
-            <b class="tarha-display">كيمونو</b>
-            <span>مفتوحة بأكمام مستقيمة.</span>
-          </a>
-        </li>
-      
-        <li class="tarha-cut tarha-cut--bisht">
-          <a href="/products">
-            <img src="assets/images/tarha/cut-bisht.svg" alt="" width="400" height="600" loading="lazy" />
-            <b class="tarha-display">بشت</b>
-            <span>واسعة بأطراف ملونة.</span>
-          </a>
-        </li>
-      
-        <li class="tarha-cut tarha-cut--butterfly">
-          <a href="/products">
-            <img src="assets/images/tarha/cut-butterfly.svg" alt="" width="400" height="600" loading="lazy" />
-            <b class="tarha-display">فراشة</b>
-            <span>أكمام دائرية واسعة.</span>
-          </a>
-        </li>
-      
-        <li class="tarha-cut tarha-cut--wrap">
-          <a href="/products">
-            <img src="assets/images/tarha/cut-wrap.svg" alt="" width="400" height="600" loading="lazy" />
-            <b class="tarha-display">لفّة</b>
-            <span>تنربط بحزام على الخصر.</span>
-          </a>
-        </li>
-      
-    </ul>
+    <div class="tarha-head">
+      <div>
+        <h2 class="tarha-display tarha-title">كيف نشتغل</h2>
+        <p class="tarha-lead">من الطلب إلى الباب في خمس خطوات واضحة.</p>
+      </div>
+    </div>
+    <div class="tarha-steps__in">
+      <div class="tarha-steps__img">
+        <img class="tarha-photo" src="photos/atelier.jpg" alt="" width="1600" height="1200" loading="lazy" />
+        
+        <span class="tarha-badge">تفصيل مجاني</span>
+      </div>
+      <ol class="tarha-steps__list">
+        
+          <li><span class="tarha-steps__no">01</span><div><b>اختاري القصّة والقماش</b><p>من الكتالوج أو اكتبي لنا اللي في بالك.</p></div></li>
+        
+          <li><span class="tarha-steps__no">02</span><div><b>أرسلي طولك</b><p>طولك بالسنتيمتر يكفي، والمقاس يطلع لك تلقائيًا.</p></div></li>
+        
+          <li><span class="tarha-steps__no">03</span><div><b>نقص ونخيط</b><p>كل عباية تتفصّل لصاحبتها في مشغلنا بالرياض.</p></div></li>
+        
+          <li><span class="tarha-steps__no">04</span><div><b>نراجع القطعة</b><p>نقيس الطول والأكمام ونكوي قبل التغليف.</p></div></li>
+        
+          <li><span class="tarha-steps__no">05</span><div><b>توصلك خلال أسبوع</b><p>والتعديل الأول مجاني لو احتجتيه.</p></div></li>
+        
+      </ol>
+    </div>
   </div>
-</section><footer class="tarha" style="padding-block:56px 40px"><div class="theme-container"><img src="assets/images/tarha/logo-cream.svg" alt=""><p>عبايات بألوان عسير، مفصلة على طولك.</p><small>متجر تجريبي لثيم طَرحة من TITHEMI. المنتجات والأسعار للعرض فقط.</small></div></footer></body></html>
+</section><footer><div class="theme-container"><div><img src="assets/images/tarha/logo-paper.svg" alt=""><p>عبايات بخطوط معمارية هادئة، مفصّلة على طولك.</p></div><small>متجر تجريبي لثيم طَرحة من TITHEMI. المنتجات والأسعار للعرض فقط. الصور من Unsplash.</small></div></footer></body></html>
