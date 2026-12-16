@@ -1,10 +1,10 @@
 # عِذق (Ithq): ثيم سلة لمتاجر التمور الفاخرة
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/ithq-salla-theme/store/) · ![QR](qr.png) · الإصدار 1.1.0
+[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/ithq-salla-theme/store/) · ![QR](qr.png) · الإصدار 1.2.0
 
 ## بالعربي
 
-**عِذق** ثيم هادئ وراقٍ بأسلوب (طبيعي هادئ): خلفية بلون ورق الواشي، حبر فحمي، لون واحد أخضر سعفي، خطوط رفيعة ومساحات بيضاء. الرسم نباتي بخط رفيع: سعفة نخل وعذق ينضج من الأصفر للعنابي، وعيّنات لكل نوع تمر.
+**عِذق** ثيم يعتمد على الصورة: كلمة عربية ضخمة بخط جمهورية فوق صورة سماء، ورأس النخلة يطلع من قدّام الحروف. لون واحد قوي (أزرق السماء) مع حبر فحمي وورق فاتح وأخضر سعفي للأزرار. كل خانة صورة تشتغل بصورك الحقيقية، وإذا ما رفعت صورة يرجع للرسمة الأصلية.
 
 ### التثبيت
 1. من متجر ثيمات سلة اختر **عِذق** واضغط تجربة أو شراء.
@@ -13,27 +13,31 @@
 ### عناصر الصفحة الرئيسية
 | العنصر | وش يسوي | أهم الإعدادات |
 |---|---|---|
-| عِذق: الواجهة | نص على جهة ورسمة السعفة والعذق على الجهة الثانية، وأرقام صغيرة تحتها | سطر صغير فوق العنوان، العنوان (كل سطر في سطر)، الزرين وروابطهم، الأرقام، شعار مرسوم (اختياري)، صورة بديلة |
-| عِذق: مراحل النضج | ثلاث مراحل مرقّمة (خلال، رطب، تمر)، العميل يختار ويشوف الطعم ووش يناسبه | المراحل (حتى ٣): الرسمة، الاسم، الموسم، الطعم، يناسب، زر ورابط |
-| عِذق: أنواع التمر | عيّنات مرقّمة لكل نوع مع منطقته | الأنواع (حتى ١٢): الرسمة، الاسم، المنطقة، سطر، رابط |
-| عِذق: كوّن علبتك | العميل يختار حجم العلبة ويعبي الخانات بالأنواع، ثم يفتح منتج العلبة | الأحجام (عدد الحبات + رابط منتج العلبة)، الأنواع المتاحة، نص الزر ونصوص التراجع والتفريغ، ملاحظة |
+| عِذق: الواجهة | صورة كبيرة، فوقها كلمة ضخمة، وفوق الكلمة صورة مقصوصة (PNG شفاف) تكسر الحروف. تحتها لوحة فيها العنوان والأزرار والأرقام | الكلمة الكبيرة (حتى ١٤ حرف)، صورة الخلفية، الصورة المقصوصة (PNG بخلفية شفافة وبنفس مقاس الخلفية)، سطر صغير، تعليق، العنوان، الوصف، الزرين، الأرقام |
+| عِذق: مراحل النضج | ثلاث بطاقات صور مرقّمة (خلال، رطب، تمر)، العميل يختار ويشوف الطعم ووش يناسبه | المراحل (حتى ٣): صورة، الاسم، الموسم، الطعم، يناسب، زر ورابط |
+| عِذق: أنواع التمر | شبكة صور مثل ورقة التصوير، اسم النوع داخل الصورة | الأنواع (حتى ١٢): صورة، الاسم، المنطقة، سطر، رابط |
+| عِذق: كوّن علبتك | العميل يختار حجم العلبة ويعبي الخانات بالأنواع، ثم يفتح منتج العلبة | الأحجام (عدد الحبات + رابط منتج العلبة)، الأنواع وصورها، نص الزر، ملاحظة |
+
+**نصيحة للصور:** الصورة المقصوصة لازم تكون نفس مقاس صورة الخلفية ونفس مكان العنصر، عشان تركب فوقه بالضبط. تقدر تسويها في كانفا بأداة إزالة الخلفية.
 
 ### الإعدادات العامة
-- **استخدام خط المتجر للعناوين بدل خط عِذق**: خط العناوين الأصلي (Kufam الخفيف) والنص (Noto Sans Arabic).
+- **استخدام خط المتجر للعناوين بدل خط عِذق**: خط العرض الأصلي جمهورية (Jomhuria) والنص Noto Sans Arabic.
 
 ### بيانات المتجر التجريبي
-١٢ منتج (سكري، عجوة، خلاص، صقعي نافد، مجدول بتخفيض، برحي، ٣ علب، عجينة، دبس، بطاقة هدية) مع خيارات الوزن والحجم.
+١٢ منتج (سكري، عجوة، خلاص، صقعي نافد، مجدول بتخفيض، برحي، ٣ علب، عجينة، دبس، بطاقة هدية) مع خيارات الوزن والحجم. صور العرض كلها برخصة CC0 أو ملكية عامة، ومصادرها في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
 
 ### الدعم
 راسلنا من رابط الدعم في صفحة الثيم.
 
 ## English
 
-**Ithq** is a calm, refined Salla theme for premium date stores (quiet natural / Japandi direction): washi neutral,
-charcoal ink, one palm-sage accent, hairline rules and fine line botanical drawings.
+**Ithq** is a photo-led Salla theme for premium date stores: a giant Arabic word (Jomhuria) sits over a sky photo
+and a cut-out palm crown breaks through the letters. One strong colour (sky blue), charcoal ink, light paper and a palm green for buttons.
+Every image slot works with real photos and falls back to the original drawings when empty.
 
 - **Install:** pick Ithq in the Salla theme store, then arrange the home blocks in Customize theme.
-- **Home blocks:** Hero (split layout, eyebrow line, facts), Ripeness stages (numbered khalal / rutab / tamr picker with a spec list), Date varieties (numbered specimens), Box builder (pick a size, fill the compartments, open the box product).
-- **Setting:** use the store font instead of Kufam Light / Noto Sans Arabic.
-- **Demo data:** 12 products with a sale, a sold-out item and variants.
+- **Home blocks:** Hero (background photo, big word, transparent cut-out layered on top, panel with title, buttons and facts), Ripeness stages (three numbered photo cards), Date varieties (contact-sheet photo grid), Box builder (pick a size, fill the compartments, open the box product).
+- **Photo tip:** the cut-out PNG must have the same size and framing as the background photo so it lands exactly on top.
+- **Setting:** use the store font instead of Jomhuria / Noto Sans Arabic.
+- **Demo data:** 12 products with a sale, a sold-out item and variants. Demo photos are CC0 / public domain, see IMAGE-CREDITS.md.
 - **Support:** use the support link on the theme page.

@@ -1,31 +1,33 @@
 # سَعَف (Saaf): ثيم زد لمتاجر التمور
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/saaf-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.1.0
+[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/saaf-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.2.0
 
 ## بالعربي
 
-**سَعَف** ثيم بأسلوب المجلة: عناوين كبيرة بخط مركزي، سطر العدد، خطوط مزدوجة، أقسام مرقّمة وفهرس، ولوحات محفورة للنخلة والتمر (تظليل بالخطوط مع لون خفيف). أسود حبري وأبيض ورقي ولون عنابي واحد. مبني على محرك زد الجديد **Vitrin**.
+**سَعَف** ثيم بأسلوب البلوكات الملوّنة (Bento): مربعات بزوايا دائرية بألوان زعفراني وعنابي وكريمي وفحمي، صور حقيقية للتمر والنخيل، وعناوين كبيرة بخط ميرزا. مبني على محرك زد الجديد **Vitrin**.
 
 ### التثبيت
 1. من سوق ثيمات زد اختر **سَعَف**.
-2. من **محرر الثيم** أضف الأقسام: سَعَف: غلاف العدد، دليل النضج، فهرس الأنواع، كوّن علبتك، ثم قسم المنتجات.
+2. من **محرر الثيم** أضف الأقسام: سَعَف: واجهة البلوكات، دليل النضج، بلوكات الأنواع، كوّن علبتك، ثم قسم المنتجات.
 
 ### الأقسام
 | القسم | وش يسوي | أهم الإعدادات |
 |---|---|---|
-| سَعَف: غلاف العدد | غلاف مجلة: سطر العدد، عنوان كبير، مقدمة، ولوحة النخلة مع تعليق | سطرا العدد، العنوان، الوصف، زر ورابط ثاني، تعليق الصورة، صورة بديلة |
-| سَعَف: دليل النضج | ثلاث أعمدة جنب بعض: خلال، رطب، تمر | المراحل: اللوحة، الاسم، الموسم، الطعم، يناسب، زر |
-| سَعَف: فهرس الأنواع | جدول مرقّم: لوحة، اسم، منطقة، سطر، رابط | الأنواع: اللوحة، الاسم، المنطقة، سطر، رابط |
-| سَعَف: كوّن علبتك | اختيار ٩ / ١٦ / ٢٤ وتعبئة الخانات | روابط منتجات العلب الثلاث، نص الزر، ملاحظة |
+| سَعَف: واجهة البلوكات | أربع بلوكات: البلوك الرئيسي (عنوان وأزرار وصورة مقصوصة)، بلوك صورة، بلوك منتج مميز، وبلوك ختم ورقم | السطر الصغير، العنوان، الوصف، الزرين، الصورة المقصوصة، صورة البلوك وتعليقها ورابطها، المنتج المميز (اسم وسطر وصورة ورابط)، نص الختم والرقم |
+| سَعَف: دليل النضج | ثلاث بلوكات ملوّنة: خلال، رطب، تمر، لكل واحد صورة ورقم | المراحل: صورة، لون البلوك (زعفراني، كريمي، عنابي)، الاسم، الموسم، الطعم، يناسب، زر |
+| سَعَف: بلوكات الأنواع | بلوك كبير للنوع الأول وبلوكات أصغر للباقي | الأنواع: صورة، الاسم، المنطقة، سطر، رابط |
+| سَعَف: كوّن علبتك | اختيار ٩ / ١٦ / ٢٤ وتعبئة الخانات بصور الأنواع | روابط منتجات العلب الثلاث، صورة لكل نوع، نص الزر، ملاحظة |
 
-إذا تركت القوائم فارغة، القسم يعرض محتوى جاهز بالعربي.
+إذا تركت القوائم أو الصور فارغة، القسم يعرض محتوى ورسومات جاهزة بالعربي.
 
 ### الألوان والخط
-- النص IBM Plex Sans Arabic، والعناوين Markazi Text. الألوان من **إعدادات الثيم** (الأساسي عنابي #7A1E2C، الخلفية #FAF8F3، بدون زوايا دائرية).
+- النص IBM Plex Sans Arabic، والعناوين ميرزا (Mirza). الألوان من **إعدادات الثيم** (الأساسي عنابي #7A1E2C، الثانوي كريمي #F6EFE3، الخلفية #FBF8F2، زوايا دائرية ١٤).
+- صور العرض كلها برخصة CC0 أو ملكية عامة، ومصادرها في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
 
 ## English
 
-**Saaf** is an editorial magazine Zid theme (Vitrin engine) for premium date stores: big Markazi Text headlines,
-an issue line, double rules, numbered features, an index table and engraved botanical plates. Ink, paper and one oxblood accent.
-Sections: Editorial cover, Ripeness guide (three columns), Varieties index, Box builder (9 / 16 / 24). Empty lists fall back to ready Arabic content.
-Fonts: IBM Plex Sans Arabic body, Markazi Text headings. Colours from the theme settings.
+**Saaf** is a bento-block Zid theme (Vitrin engine) for premium date stores: rounded colour tiles in saffron, oxblood, cream and ink,
+real date and palm photos, and big Mirza headlines.
+Sections: Bento hero (main tile with a cut-out, photo tile, featured pick, stamp and number), Ripeness guide (three colour tiles with photos),
+Varieties bento (one big tile + smaller tiles), Box builder (9 / 16 / 24 with photo picks). Empty lists or images fall back to ready Arabic content and drawings.
+Fonts: IBM Plex Sans Arabic body, Mirza headings. Colours from the theme settings. Demo photos are CC0 / public domain, see IMAGE-CREDITS.md.
