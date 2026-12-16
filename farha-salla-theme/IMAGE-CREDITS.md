@@ -25,3 +25,4 @@ Every photo used once. Backgrounds removed with rembg (isnet-general-use, local)
 | store/products/10-teddy.jpg | https://images.unsplash.com/photo-1602734846297-9299fc2d4703 | Carter Baran |
 | store/products/11-jewel-box.jpg | https://images.unsplash.com/photo-1769116416517-594639a769a7 | Nellie Adamyan |
 | store/products/12-teacup.jpg | https://images.unsplash.com/photo-1787074631148-3f466a600c95 | Md Ishak Rahman |
+| store/products/13-dried-peach.jpg (same photo as the spotlight cut-out, same product) | https://images.unsplash.com/photo-1622658641558-235f26dd270b | insung yoon |
