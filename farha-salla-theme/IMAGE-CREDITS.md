@@ -1,15 +1,15 @@
 # Farha 2.0 demo photos: credits
 
 All photos from Unsplash (Unsplash License: free for commercial use, no attribution required; credited anyway). Demo store only, never inside the theme.
-Every photo used once. Backgrounds removed with rembg (isnet-general-use, local); products placed on one warm tile (#EEE7DA) with the same soft shadow so the shop reads as one shoot. Rejected: a candle with a brand label, low-res cut-outs (< 1200 px), cut-outs that ate white boxes.
+Every photo used once. Backgrounds removed with rembg (isnet-general-use, local); products placed on one warm tile (#EEE7DA) with the same soft shadow so the shop reads as one shoot. Occasion cut-outs must show the whole object (no frame-edge cuts, no blurry out-of-focus parts): the first balloon and booties photos failed that and were replaced. Rejected: a candle with a brand label, low-res cut-outs (< 1200 px), cut-outs that ate white boxes.
 
 | File | Unsplash photo | Photographer |
 |---|---|---|
 | store/photos/hero/gift.webp (cut-out) | https://images.unsplash.com/photo-1587651113910-f4f7d5e6b2d4 | Isaac Quesada |
 | store/photos/spot/bouquet.webp (cut-out) | https://images.unsplash.com/photo-1622658641558-235f26dd270b | insung yoon |
-| store/photos/occasions/birthday.webp | https://images.unsplash.com/photo-1554719956-5c151ab80680 | Siora Photography |
+| store/photos/occasions/birthday.webp | https://images.unsplash.com/photo-1429087969512-1e85aab2683d | Florian Klauer |
 | store/photos/occasions/graduation.webp | https://images.unsplash.com/photo-1636231945376-3d40fdcbc462 | Dragos Blaga |
-| store/photos/occasions/newborn.webp | https://images.unsplash.com/photo-1602685365252-c13f549f1f5f | Elsa Lilja |
+| store/photos/occasions/newborn.webp | https://images.unsplash.com/photo-1669212409006-4684413000aa | Lora Seis |
 | store/photos/occasions/wedding.webp | https://images.unsplash.com/photo-1561181286-d3fee7d55364 | Uljana Borodina |
 | store/photos/occasions/eid.webp | https://images.unsplash.com/photo-1707944145479-12755f0434d8 | Baibhav Kumar |
 | store/photos/note/wrap.jpg | https://images.unsplash.com/photo-1513201099705-a9746e1e201f | Jess Bailey |
