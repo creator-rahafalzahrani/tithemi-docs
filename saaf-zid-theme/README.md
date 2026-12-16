@@ -22,7 +22,7 @@
 
 ### الألوان والخط
 - النص IBM Plex Sans Arabic، والعناوين ميرزا (Mirza). الألوان من **إعدادات الثيم** (الأساسي عنابي #7A1E2C، الثانوي كريمي #F6EFE3، الخلفية #FBF8F2، زوايا دائرية ١٤).
-- صور العرض كلها برخصة CC0 أو ملكية عامة، ومصادرها في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+- صور العرض عالية الدقة من Unsplash، كل صورة في مكان واحد فقط، ومصادرها في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
 
 ## English
 
@@ -30,4 +30,4 @@
 real date and palm photos, and big Mirza headlines.
 Sections: Bento hero (main tile with a cut-out, photo tile, featured pick, stamp and number), Ripeness guide (three colour tiles with photos),
 Varieties bento (one big tile + smaller tiles), Box builder (9 / 16 / 24 with photo picks). Empty lists or images fall back to ready Arabic content and drawings.
-Fonts: IBM Plex Sans Arabic body, Mirza headings. Colours from the theme settings. Demo photos are CC0 / public domain, see IMAGE-CREDITS.md.
+Fonts: IBM Plex Sans Arabic body, Mirza headings. Colours from the theme settings. Demo photos are high-resolution Unsplash photos, each used once, see IMAGE-CREDITS.md.

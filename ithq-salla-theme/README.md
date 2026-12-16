@@ -24,7 +24,7 @@
 - **استخدام خط المتجر للعناوين بدل خط عِذق**: خط العرض الأصلي جمهورية (Jomhuria) والنص Noto Sans Arabic.
 
 ### بيانات المتجر التجريبي
-١٢ منتج (سكري، عجوة، خلاص، صقعي نافد، مجدول بتخفيض، برحي، ٣ علب، عجينة، دبس، بطاقة هدية) مع خيارات الوزن والحجم. صور العرض كلها برخصة CC0 أو ملكية عامة، ومصادرها في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+١٢ منتج (سكري، عجوة، خلاص، صقعي نافد، مجدول بتخفيض، برحي، ٣ علب، عجينة، دبس، بطاقة هدية) مع خيارات الوزن والحجم. صور العرض عالية الدقة (Unsplash وصورة واحدة من كانفا)، كل صورة في مكان واحد فقط، ومصادرها في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
 
 ### الدعم
 راسلنا من رابط الدعم في صفحة الثيم.
@@ -39,5 +39,5 @@ Every image slot works with real photos and falls back to the original drawings 
 - **Home blocks:** Hero (background photo, big word, transparent cut-out layered on top, panel with title, buttons and facts), Ripeness stages (three numbered photo cards), Date varieties (contact-sheet photo grid), Box builder (pick a size, fill the compartments, open the box product).
 - **Photo tip:** the cut-out PNG must have the same size and framing as the background photo so it lands exactly on top.
 - **Setting:** use the store font instead of Jomhuria / Noto Sans Arabic.
-- **Demo data:** 12 products with a sale, a sold-out item and variants. Demo photos are CC0 / public domain, see IMAGE-CREDITS.md.
+- **Demo data:** 12 products with a sale, a sold-out item and variants. Demo photos are high-resolution Unsplash photos (plus one Canva AI hero), each used once, see IMAGE-CREDITS.md.
 - **Support:** use the support link on the theme page.
