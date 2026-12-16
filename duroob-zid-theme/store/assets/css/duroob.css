@@ -1,0 +1,112 @@
+/*
+ * Duroob (دُروب): Ramadan and Eid decor store told as a map (library family U, map-led storytelling).
+ * Paper ground, deep sea teal, an aqua wash, one sand-gold route line. No brown. Photos of real places carry it;
+ * the only drawing is the stippled map of the Kingdom and the dotted route.
+ * Display: El Messiri. Text: Mada.
+ */
+:root {
+  --duroob-paper: #F4F1EA;
+  --duroob-mist: #E4EFEC;
+  --duroob-sea: #0E4F4C;
+  --duroob-aqua: #3FA7A0;
+  --duroob-sand: #D4A656;
+  --duroob-ink: #1C1C1C;
+  --duroob-muted: #5A6664;
+  --duroob-line: rgba(14, 79, 76, .18);
+  --duroob-display: 'El Messiri', var(--font-family, sans-serif), sans-serif;
+  --duroob-text: 'Mada', var(--font-family, sans-serif), sans-serif;
+}
+.duroob { background: var(--duroob-paper); color: var(--duroob-ink); font-family: var(--duroob-text); padding-block: clamp(3rem, 7vw, 6.5rem); position: relative; }
+.duroob *, .duroob *::before, .duroob *::after { box-sizing: border-box; }
+.duroob img { display: block; max-width: 100%; }
+.duroob-head { display: grid; gap: .6rem; max-width: 44rem; margin-bottom: clamp(1.75rem, 4vw, 3rem); }
+.duroob-kicker { display: inline-flex; align-items: center; gap: .6rem; font-size: .875rem; font-weight: 700; color: var(--duroob-aqua); letter-spacing: .02em; }
+.duroob-kicker::before { content: ''; inline-size: 1.75rem; block-size: 2px; background: currentColor; }
+.duroob-title { font-family: var(--duroob-display); font-weight: 700; font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: 1.35; color: var(--duroob-sea); margin: 0; }
+.duroob-lead { font-size: clamp(1rem, 1.2vw, 1.125rem); line-height: 1.9; color: var(--duroob-muted); margin: 0; }
+.duroob-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: .5rem; }
+.duroob-btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .7rem 1.6rem; border-radius: 999px; background: var(--duroob-sand); color: var(--duroob-ink); font-weight: 700; text-decoration: none; border: 0; transition: transform .2s, background .2s; }
+.duroob-btn::after { content: '←'; font-size: 1.1em; }
+.duroob-btn:hover { transform: translateY(-1px); background: #E2B866; }
+.duroob-btn--dark { background: var(--duroob-sea); color: var(--duroob-paper); }
+.duroob-btn--dark:hover { background: #0A3E3C; }
+.duroob-link { font-weight: 700; color: var(--duroob-sea); text-decoration: none; border-bottom: 2px dotted var(--duroob-sand); padding-bottom: 2px; }
+.duroob-link--light { color: var(--duroob-paper); }
+
+/* ------------------------------------------------ hero */
+.duroob-hero { padding: 0; min-height: clamp(34rem, 78vh, 52rem); display: flex; color: var(--duroob-paper); background: var(--duroob-sea); overflow: hidden; }
+.duroob-hero__img { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; }
+.duroob-hero::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(6, 30, 32, .55) 0%, rgba(6, 30, 32, .15) 45%, rgba(6, 30, 32, 0) 70%); }
+.duroob-hero__in { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; inline-size: 100%; padding-block: clamp(3rem, 8vw, 6rem) clamp(6rem, 10vw, 9rem); }
+.duroob-hero__text { display: grid; gap: 1rem; max-width: 36rem; justify-items: start; }
+.duroob-hero .duroob-kicker { color: var(--duroob-sand); }
+.duroob-hero__title { font-family: var(--duroob-display); font-weight: 700; font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.2; margin: 0; }
+.duroob-hero__lead { font-size: clamp(1rem, 1.3vw, 1.2rem); line-height: 1.9; opacity: .92; margin: 0; }
+.duroob-hero__caption { align-self: flex-end; font-size: .8125rem; opacity: .85; display: inline-flex; gap: .5rem; align-items: center; }
+.duroob-hero__caption::before { content: ''; inline-size: .5rem; block-size: .5rem; border-radius: 50%; background: var(--duroob-sand); }
+.duroob-edge { position: absolute; inset-inline: 0; bottom: -1px; block-size: clamp(3rem, 7vw, 6rem); z-index: 2; background-size: 100% 100%; background-repeat: no-repeat; }
+
+/* ------------------------------------------------ map */
+.duroob-map { background: linear-gradient(180deg, var(--duroob-paper), var(--duroob-mist)); }
+.duroob-map__grid { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 960px) { .duroob-map__grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 4rem; } }
+.duroob-map__board { position: relative; aspect-ratio: 1000 / 860; }
+.duroob-map__land { inline-size: 100%; block-size: 100%; }
+.duroob-pin { position: absolute; inline-size: 1.1rem; block-size: 1.1rem; transform: translate(-50%, -50%); background: none; border: 0; padding: 0; cursor: pointer; font: inherit; color: var(--duroob-sea); }
+/* Map places are physical (the map is not mirrored), so the label sits to the physical right of its dot. */
+.duroob-pin__label { position: absolute; left: 1.75rem; top: 50%; transform: translateY(-50%); }
+.duroob-pin__dot { display: block; inline-size: 1.1rem; block-size: 1.1rem; border-radius: 50%; background: var(--duroob-paper); border: 3px solid var(--duroob-sea); box-shadow: 0 0 0 6px rgba(63, 167, 160, .18); transition: background .2s, box-shadow .2s; flex: none; }
+.duroob-pin__label { font-family: var(--duroob-display); font-weight: 600; font-size: clamp(.9rem, 1.3vw, 1.1rem); padding: .2rem .8rem; border-radius: 999px; border: 1px dashed var(--duroob-sea); background: rgba(244, 241, 234, .92); white-space: nowrap; }
+.duroob-pin:hover .duroob-pin__dot { box-shadow: 0 0 0 9px rgba(63, 167, 160, .25); }
+.duroob-pin.is-on .duroob-pin__dot { background: var(--duroob-sand); border-color: var(--duroob-sea); box-shadow: 0 0 0 10px rgba(212, 166, 86, .3); }
+.duroob-pin.is-on .duroob-pin__label { background: var(--duroob-sea); color: var(--duroob-paper); border-style: solid; }
+.duroob-pin:focus-visible { outline: 2px solid var(--duroob-sand); outline-offset: 4px; border-radius: 999px; }
+.duroob-card { display: none; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 24px 60px -30px rgba(14, 79, 76, .45); }
+.duroob-card.is-on { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); animation: duroob-in .35s ease; }
+@keyframes duroob-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.duroob-card__media { margin: 0; min-height: 100%; background: var(--duroob-mist); }
+.duroob-card__media img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+.duroob-card__body { display: grid; gap: .75rem; align-content: start; padding: clamp(1.25rem, 2.5vw, 2rem); }
+.duroob-card__name { font-family: var(--duroob-display); font-weight: 700; font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1.3; color: var(--duroob-sea); margin: 0; }
+.duroob-card__body p { margin: 0; line-height: 1.9; color: var(--duroob-muted); }
+.duroob-card__facts { margin: .25rem 0 .5rem; display: grid; border-top: 1px dotted var(--duroob-sea); }
+.duroob-card__facts div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .6rem; border-bottom: 1px dotted var(--duroob-sea); }
+.duroob-card__facts dt { color: var(--duroob-muted); font-size: .9rem; }
+.duroob-card__facts dd { margin: 0; font-weight: 700; }
+.duroob-card__facts dd.is-key { color: var(--duroob-sea); background: rgba(212, 166, 86, .3); padding-inline: .5rem; border-radius: 4px; }
+
+/* ------------------------------------------------ stops */
+.duroob-stops__route { list-style: none; margin: 0; padding: 0; display: grid; gap: 2rem 1.5rem; grid-template-columns: repeat(2, minmax(0, 1fr)); position: relative; }
+@media (min-width: 960px) {
+  .duroob-stops__route { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .duroob-stops__route::before { content: ''; position: absolute; inset-inline: 2%; top: .55rem; border-top: 3px dotted var(--duroob-sand); }
+}
+.duroob-stop { display: grid; gap: .6rem; text-decoration: none; color: inherit; position: relative; }
+.duroob-stop__num { justify-self: start; position: relative; z-index: 1; font-size: .8125rem; font-weight: 700; color: var(--duroob-sea); background: var(--duroob-paper); padding-inline-end: .75rem; display: inline-flex; align-items: center; gap: .5rem; }
+.duroob-stop__num::before { content: ''; inline-size: 1.1rem; block-size: 1.1rem; border-radius: 50%; border: 3px solid var(--duroob-sea); background: var(--duroob-paper); }
+.duroob-stop__media { display: block; aspect-ratio: 4 / 5; border-radius: 160px 160px 12px 12px; overflow: hidden; background: var(--duroob-mist); }
+.duroob-stop__media img { inline-size: 100%; block-size: 100%; object-fit: cover; transition: transform .7s ease; }
+.duroob-stop:hover .duroob-stop__media img { transform: scale(1.05); }
+.duroob-stop__title { font-family: var(--duroob-display); font-weight: 700; font-size: clamp(1.3rem, 2vw, 1.6rem); color: var(--duroob-sea); line-height: 1.35; }
+.duroob-stop small { color: var(--duroob-muted); font-size: .9375rem; }
+
+/* ------------------------------------------------ story */
+.duroob-story { background: var(--duroob-mist); }
+.duroob-story__grid { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 960px) { .duroob-story__grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: 5rem; } }
+.duroob-story__media { margin: 0; position: relative; }
+.duroob-story__media img { inline-size: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; }
+.duroob-story__media.is-empty { aspect-ratio: 4 / 5; background: var(--duroob-sea); border-radius: 12px; }
+.duroob-story__media::after { content: ''; position: absolute; inset-inline-start: -1.25rem; bottom: -1.25rem; inline-size: 45%; block-size: 35%; border: 3px dotted var(--duroob-sand); border-radius: 12px; z-index: -1; }
+.duroob-story__media figcaption { margin-top: .75rem; font-size: .8125rem; color: var(--duroob-muted); }
+.duroob-story__text { display: grid; gap: 1rem; justify-items: start; }
+.duroob-facts { inline-size: 100%; margin: .5rem 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 3px dotted var(--duroob-sand); padding-top: 1rem; gap: 1rem; }
+.duroob-facts dd { margin: 0; font-family: var(--duroob-display); font-weight: 700; font-size: clamp(1.8rem, 3vw, 2.6rem); color: var(--duroob-sea); line-height: 1.2; }
+.duroob-facts dt { color: var(--duroob-muted); font-size: .9rem; }
+
+@media (max-width: 959px) {
+  .duroob-card.is-on { grid-template-columns: 1fr; }
+  .duroob-card__media { aspect-ratio: 16 / 10; }
+  .duroob-pin__label { font-size: .8rem; padding: .1rem .55rem; }
+}
+@media (prefers-reduced-motion: reduce) { .duroob-card.is-on { animation: none; } }
