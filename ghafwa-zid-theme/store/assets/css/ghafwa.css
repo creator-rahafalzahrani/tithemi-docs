@@ -1,0 +1,102 @@
+/* Ghafwa (غفوة): family sleepwear store in the scrapbook / creator manner (library family M).
+   Dotted notebook paper, charcoal ink, raspberry (from the floral prints), leaf green, butter washi tape. No brown.
+   Display: Alkalami (pen-written). Text: Cairo. Logical properties only (RTL first). */
+:root {
+  --gf-paper: #F7F2E7; --gf-paper-2: #EFE7D6; --gf-ink: #2B2B2B; --gf-muted: #6A6660; --gf-berry: #E8506A;
+  --gf-leaf: #4F7A52; --gf-butter: #F3D27A; --gf-sky: #CFE0EA; --gf-line: rgba(43, 43, 43, .14);
+  --gf-hand: 'Alkalami', 'Cairo', serif; --gf-text: 'Cairo', system-ui, sans-serif;
+}
+.ghafwa { position: relative; font-family: var(--gf-text); color: var(--gf-ink); padding-block: clamp(3rem, 6vw, 6rem); overflow: hidden;
+  background-color: var(--gf-paper); background-image: radial-gradient(rgba(43, 43, 43, .12) 1px, transparent 1.4px); background-size: 22px 22px; }
+.ghafwa *, .ghafwa *::before, .ghafwa *::after { box-sizing: border-box; }
+.ghafwa-hand { font-family: var(--gf-hand); font-weight: 400; letter-spacing: 0; }
+.ghafwa-kicker { display: inline-block; padding: .2rem .9rem; background: var(--gf-butter); font-size: .85rem; font-weight: 700; transform: rotate(-2deg); }
+.ghafwa-title { font-size: clamp(2.2rem, 4.6vw, 3.8rem); line-height: 1.6; margin: .4rem 0 .2rem; }
+.ghafwa-lead { font-size: clamp(1rem, 1.2vw, 1.12rem); line-height: 1.95; color: var(--gf-muted); max-width: 38rem; }
+.ghafwa-head { margin-bottom: clamp(1.75rem, 3vw, 2.75rem); }
+.ghafwa-actions { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; margin-top: 1.5rem; }
+.ghafwa-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.1rem; padding: .7rem 1.8rem; border-radius: .6rem;
+  background: var(--gf-ink); color: var(--gf-paper); font-weight: 700; box-shadow: 4px 4px 0 var(--gf-berry); transition: transform .2s, box-shadow .2s; }
+.ghafwa-btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--gf-berry); }
+.ghafwa-btn--block { width: 100%; margin-top: 1rem; }
+.ghafwa-link { font-weight: 700; text-decoration: underline wavy var(--gf-berry); text-underline-offset: 6px; }
+.ghafwa-tape { position: absolute; inset-block-start: -14px; inset-inline-start: 50%; transform: translateX(50%) rotate(-4deg); width: 110px; height: auto; z-index: 3; }
+.ghafwa-polaroid { position: relative; margin: 0; background: #fff; padding: .7rem .7rem 0; box-shadow: 0 14px 30px rgba(43, 43, 43, .16); }
+.ghafwa-polaroid img:not(.ghafwa-tape) { display: block; width: 100%; height: auto; aspect-ratio: 6 / 7; object-fit: cover; }
+.ghafwa img { max-width: 100%; }
+.ghafwa-tape { height: auto; }
+.ghafwa-polaroid figcaption { padding: .5rem .25rem .7rem; font-size: 1.35rem; line-height: 1.6; text-align: center; }
+.ghafwa-polaroid.is-empty { min-height: 18rem; background: var(--gf-sky); }
+
+/* hero */
+.ghafwa-hero { padding-block: clamp(2.5rem, 5vw, 5rem); }
+.ghafwa-hero__grid { display: grid; gap: 3rem; align-items: center; }
+@media (min-width: 960px) { .ghafwa-hero__grid { grid-template-columns: 1fr 1.15fr; gap: 4rem; } }
+.ghafwa-hero__title { font-size: clamp(2.8rem, 6.4vw, 5.6rem); line-height: 1.45; margin: .6rem 0 .8rem; }
+.ghafwa-hero__collage { position: relative; min-height: clamp(26rem, 46vw, 40rem); }
+.ghafwa-polaroid--1 { position: absolute; inset-block-start: 4%; inset-inline-end: 0; width: 34%; transform: rotate(5deg); }
+.ghafwa-polaroid--2 { position: absolute; inset-block-end: 2%; inset-inline-end: 8%; width: 34%; transform: rotate(-6deg); z-index: 3; }
+.ghafwa-polaroid--3 { position: absolute; inset-block-start: 8%; inset-inline-start: 0; width: 30%; transform: rotate(-4deg); }
+.ghafwa-hero__set { position: absolute; inset-block-start: 0; inset-inline-start: 30%; width: 42%; margin: 0; z-index: 2; filter: drop-shadow(0 22px 26px rgba(43, 43, 43, .22)); }
+.ghafwa-hero__set > img:not(.ghafwa-tape) { width: 100%; height: auto; display: block; }
+.ghafwa-tape--set { width: 150px; inset-block-start: -6px; transform: translateX(50%) rotate(3deg); }
+.ghafwa-sticker { position: absolute; z-index: 4; inset-block-end: 6%; inset-inline-start: 6%; display: grid; place-items: center; width: clamp(7rem, 11vw, 9.5rem);
+  aspect-ratio: 1; border-radius: 50%; padding: 1rem; background: var(--gf-berry); color: #fff; text-align: center; font-size: clamp(1.1rem, 1.6vw, 1.45rem);
+  line-height: 1.45; transform: rotate(-12deg); box-shadow: 0 10px 22px rgba(232, 80, 106, .35); }
+
+/* family notebook */
+.ghafwa-family { background-color: var(--gf-paper-2); }
+.ghafwa-family__grid { display: grid; gap: 2.5rem; align-items: start; }
+@media (min-width: 960px) { .ghafwa-family__grid { grid-template-columns: .7fr 1.3fr; gap: 4rem; } }
+.ghafwa-family__photo { transform: rotate(-3deg); max-width: 24rem; justify-self: center; width: 100%; }
+.ghafwa-family__photo img:not(.ghafwa-tape) { aspect-ratio: 4 / 5; }
+.ghafwa-notebook { position: relative; background: #FFFDF7; padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 3vw, 2.5rem); border-radius: .5rem;
+  box-shadow: 0 16px 34px rgba(43, 43, 43, .12); background-image: repeating-linear-gradient(to bottom, transparent 0 2.7rem, rgba(79, 122, 82, .18) 2.7rem calc(2.7rem + 1px));
+  border-inline-start: 3px solid rgba(232, 80, 106, .55); }
+.ghafwa-members { list-style: none; margin: 1.25rem 0 0; padding: 0; counter-reset: gf; }
+.ghafwa-member { counter-increment: gf; display: grid; grid-template-columns: 1.75rem minmax(0, 1fr) auto auto 2rem; gap: .25rem .75rem; align-items: center;
+  min-height: 3.4rem; border-bottom: 1px dashed var(--gf-line); }
+.ghafwa-member::before { content: counter(gf, arabic-indic) '.'; font-family: var(--gf-hand); font-size: 1.3rem; color: var(--gf-berry); }
+.ghafwa-member__name { min-width: 0; border: 0; background: transparent; font-size: 1.6rem; line-height: 1.5; color: var(--gf-ink); padding: 0; }
+.ghafwa-member__name:focus { outline: none; text-decoration: underline wavy var(--gf-berry); }
+.ghafwa-member__kind { display: none; font-size: .8rem; color: var(--gf-muted); }
+.ghafwa-member__size { font: inherit; font-size: .95rem; padding: .35rem .6rem; border: 1.5px solid var(--gf-ink); border-radius: .5rem; background: #fff; color: var(--gf-ink); }
+.ghafwa-member__price { font-weight: 700; white-space: nowrap; font-size: .95rem; }
+.ghafwa-member__x { width: 2rem; height: 2rem; border: 0; background: transparent; border-radius: 50%; font-size: 1.3rem; cursor: pointer; color: var(--gf-muted); }
+.ghafwa-member__x:hover { background: var(--gf-butter); color: var(--gf-ink); }
+@media (min-width: 640px) { .ghafwa-member { grid-template-columns: 1.75rem minmax(0, 1fr) 4rem 8.5rem 5.5rem 2rem; } .ghafwa-member__kind { display: block; } }
+.ghafwa-add { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: 1rem; font-weight: 700; color: var(--gf-muted); }
+.ghafwa-add__btn { padding: .35rem .95rem; border: 1.5px dashed var(--gf-leaf); border-radius: 999px; background: transparent; color: var(--gf-leaf); font: inherit; font-weight: 700; cursor: pointer; }
+.ghafwa-add__btn:hover { background: var(--gf-leaf); color: #fff; border-style: solid; }
+.ghafwa-total { margin-top: 1.25rem; padding: 1rem 1.25rem; background: var(--gf-butter); border-radius: .4rem; transform: rotate(-.6deg); }
+.ghafwa-total__row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-weight: 700; }
+.ghafwa-total__row b { font-size: clamp(2rem, 3.4vw, 2.8rem); line-height: 1.4; }
+.ghafwa-total__save { font-weight: 700; color: var(--gf-leaf); }
+.ghafwa-total__next { font-size: 1.35rem; color: var(--gf-berry); }
+
+/* notes board */
+.ghafwa-notes__board { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.5rem 1.5rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 960px) { .ghafwa-notes__board { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.ghafwa-note a { position: relative; display: grid; gap: .2rem; background: #fff; padding: .7rem .7rem 1rem; box-shadow: 0 12px 26px rgba(43, 43, 43, .14); color: inherit; transition: transform .25s; }
+.ghafwa-note:nth-child(odd) a { transform: rotate(-2.5deg); } .ghafwa-note:nth-child(even) a { transform: rotate(2deg); margin-top: 1.5rem; }
+.ghafwa-note a:hover { transform: rotate(0) translateY(-4px); }
+.ghafwa-note__img { display: block; aspect-ratio: 1; overflow: hidden; background: var(--gf-sky); margin-bottom: .5rem; }
+.ghafwa-note__img img { width: 100%; height: 100%; object-fit: cover; }
+.ghafwa-note__title { font-size: 1.5rem; line-height: 1.5; }
+.ghafwa-note__text { font-size: .9rem; color: var(--gf-muted); }
+.ghafwa-note .ghafwa-link { font-size: .9rem; margin-top: .25rem; }
+
+/* size cards */
+.ghafwa-sizes__cards { display: grid; gap: 1.5rem; }
+@media (min-width: 900px) { .ghafwa-sizes__cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ghafwa-card { background: #FFFDF7; padding: 1.5rem 1.5rem 1rem; border-radius: .4rem; box-shadow: 0 10px 24px rgba(43, 43, 43, .1); border-block-start: 10px solid var(--gf-sky); }
+.ghafwa-card--2 { border-block-start-color: var(--gf-butter); transform: rotate(.8deg); } .ghafwa-card--3 { border-block-start-color: #F6C4CC; transform: rotate(-.8deg); }
+.ghafwa-card h3 { font-size: 2rem; line-height: 1.5; margin: 0 0 .5rem; }
+.ghafwa-card dl { margin: 0; }
+.ghafwa-card dl div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .55rem; border-bottom: 1px dashed var(--gf-line); }
+.ghafwa-card dt { font-weight: 700; } .ghafwa-card dd { margin: 0; color: var(--gf-muted); }
+.ghafwa-tip { margin: 2rem auto 0; max-width: 40rem; text-align: center; font-size: clamp(1.3rem, 2vw, 1.7rem); line-height: 1.7; padding: .6rem 1.4rem;
+  background: rgba(243, 210, 122, .65); transform: rotate(-1deg); }
+@media (max-width: 959px) {
+  .ghafwa-hero__collage { min-height: 30rem; }
+}
