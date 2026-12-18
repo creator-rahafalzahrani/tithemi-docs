@@ -1,0 +1,129 @@
+/*
+ * Utrujja (أترجّة): Quran learning toys for children, in the bento colour blocks manner (library family O).
+ * Cream ground, flat colour tiles (citron, leaf green, sky, coral), ink type. No brown. Rounded tiles of different
+ * sizes, real photos inside tiles, chunky numbers. Grown-up studio playfulness: no cartoons, no drawings.
+ * Display: Baloo Bhaijaan 2 (ExtraBold). Text: Tajawal.
+ */
+:root {
+  --utrujja-cream: #FBF7EE;
+  --utrujja-paper: #FFFFFF;
+  --utrujja-citron: #F2D04B;
+  --utrujja-leaf: #2F7D5B;
+  --utrujja-sky: #BFD9F2;
+  --utrujja-coral: #F28C74;
+  --utrujja-ink: #1E2430;
+  --utrujja-muted: #5B6270;
+  --utrujja-line: rgba(30, 36, 48, .12);
+  --utrujja-radius: 28px;
+  --utrujja-display: 'Baloo Bhaijaan 2', var(--font-family, sans-serif), sans-serif;
+  --utrujja-text: 'Tajawal', var(--font-family, sans-serif), sans-serif;
+}
+.utrujja { background: var(--utrujja-cream); color: var(--utrujja-ink); font-family: var(--utrujja-text); padding-block: clamp(2.5rem, 6vw, 5.5rem); position: relative; }
+.utrujja *, .utrujja *::before, .utrujja *::after { box-sizing: border-box; }
+.utrujja img { display: block; max-width: 100%; }
+.utrujja-head { display: grid; gap: .5rem; max-width: 44rem; margin-bottom: clamp(1.5rem, 3.5vw, 2.5rem); }
+.utrujja-kicker { display: inline-flex; align-items: center; gap: .5rem; font-size: .875rem; font-weight: 700; color: var(--utrujja-leaf); }
+.utrujja-kicker::before { content: ''; inline-size: .8rem; block-size: .8rem; border-radius: 4px; background: currentColor; }
+.utrujja-title { font-family: var(--utrujja-display); font-weight: 800; font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: 1.25; margin: 0; }
+.utrujja-lead { font-size: clamp(1rem, 1.2vw, 1.125rem); line-height: 1.85; color: var(--utrujja-muted); margin: 0; }
+.utrujja-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: .5rem; }
+.utrujja-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.1rem; padding: .7rem 1.7rem; border-radius: 999px; background: var(--utrujja-ink); color: var(--utrujja-cream); font-weight: 700; text-decoration: none; border: 0; transition: transform .2s, background .2s; }
+.utrujja-btn:hover { background: var(--utrujja-leaf); transform: translateY(-2px); }
+.utrujja-link { font-weight: 700; color: var(--utrujja-ink); text-decoration: none; border-bottom: 3px solid var(--utrujja-ink); padding-bottom: 1px; }
+.utrujja-chip { display: inline-flex; align-items: center; padding: .3rem .85rem; border-radius: 999px; background: var(--utrujja-paper); color: var(--utrujja-ink); font-size: .8125rem; font-weight: 700; }
+
+/* bento grid + tiles */
+.utrujja-bento { display: grid; gap: clamp(.75rem, 1.4vw, 1.1rem); list-style: none; padding: 0; margin: 0; }
+.utrujja-tile { position: relative; border-radius: var(--utrujja-radius); overflow: hidden; margin: 0; padding: clamp(1.25rem, 2.4vw, 2rem); color: var(--utrujja-ink); text-decoration: none; }
+.utrujja-tile--citron { background: var(--utrujja-citron); }
+.utrujja-tile--leaf { background: var(--utrujja-leaf); color: var(--utrujja-cream); }
+.utrujja-tile--sky { background: var(--utrujja-sky); }
+.utrujja-tile--coral { background: var(--utrujja-coral); }
+.utrujja-tile--cream { background: var(--utrujja-paper); border: 1px solid var(--utrujja-line); }
+.utrujja-tile--photo { padding: 0; min-height: 12rem; }
+.utrujja-tile--photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.utrujja-tile--photo figcaption { position: absolute; bottom: 1rem; inset-inline-start: 1rem; z-index: 2; }
+
+/* hero */
+.utrujja-hero { padding-top: clamp(1rem, 2.5vw, 2rem); }
+.utrujja-bento--hero { grid-template-columns: 2fr 1fr 1fr; grid-template-rows: minmax(15rem, auto) minmax(13rem, auto); }
+.utrujja-hero__main { grid-row: span 2; display: grid; align-content: end; gap: .85rem; justify-items: start; min-height: clamp(26rem, 44vw, 36rem); }
+.utrujja-hero__word { font-family: var(--utrujja-display); font-weight: 800; font-size: clamp(5rem, 13vw, 11rem); line-height: .9; margin-bottom: auto; padding-top: .2em; }
+.utrujja-hero__title { font-family: var(--utrujja-display); font-weight: 800; font-size: clamp(1.8rem, 3.2vw, 2.8rem); line-height: 1.25; margin: 0; }
+.utrujja-hero__main .utrujja-lead { color: rgba(30, 36, 48, .78); max-width: 32rem; }
+.utrujja-hero__tall { grid-row: span 2; }
+.utrujja-hero__stat { display: grid; align-content: end; gap: .25rem; }
+.utrujja-hero__stat b, .utrujja-stat b { font-family: var(--utrujja-display); font-weight: 800; font-size: clamp(2.8rem, 5vw, 4.2rem); line-height: 1; }
+.utrujja-hero__stat span, .utrujja-stat span { font-weight: 700; }
+
+/* tracker */
+.utrujja-tracker { background: var(--utrujja-cream); }
+.utrujja-bento--tracker { grid-template-columns: 2fr 1fr 1fr; }
+.utrujja-tracker__board { grid-row: span 2; display: grid; gap: 1rem; align-content: start; }
+.utrujja-tracker__hint { font-weight: 700; color: var(--utrujja-muted); font-size: .9375rem; }
+.utrujja-surahs { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .6rem; list-style: none; padding: 0; margin: 0; }
+.utrujja-surah { width: 100%; display: flex; align-items: center; gap: .55rem; padding: .7rem .9rem; border-radius: 16px; border: 2px solid var(--utrujja-line); background: var(--utrujja-cream); color: var(--utrujja-ink); font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; text-align: start; transition: background .15s, border-color .15s, transform .15s; }
+.utrujja-surah small { display: inline-grid; place-items: center; min-width: 1.6rem; height: 1.6rem; border-radius: 8px; background: var(--utrujja-paper); font-size: .75rem; color: var(--utrujja-muted); }
+.utrujja-surah:hover { border-color: var(--utrujja-ink); }
+.utrujja-surah[aria-pressed='true'] { background: var(--utrujja-citron); border-color: var(--utrujja-citron); }
+.utrujja-surah[aria-pressed='true'] small { background: var(--utrujja-ink); color: var(--utrujja-citron); }
+.utrujja-surah:focus-visible { outline: 3px solid var(--utrujja-leaf); outline-offset: 2px; }
+.utrujja-reset { justify-self: start; background: none; border: 0; padding: 0; font: inherit; font-size: .875rem; color: var(--utrujja-muted); text-decoration: underline; cursor: pointer; }
+.utrujja-tracker__count { grid-column: span 2; display: grid; gap: .6rem; align-content: end; }
+.utrujja-tracker__label { font-weight: 700; opacity: .85; }
+.utrujja-tracker__num { font-family: var(--utrujja-display); font-weight: 800; font-size: clamp(4rem, 8vw, 6.5rem); line-height: .95; }
+.utrujja-tracker__num small { font-size: .35em; opacity: .75; margin-inline-start: .4rem; }
+.utrujja-bar { display: block; height: .8rem; border-radius: 999px; background: rgba(251, 247, 238, .25); overflow: hidden; }
+.utrujja-bar i { display: block; height: 100%; background: var(--utrujja-citron); border-radius: inherit; transition: width .4s ease; }
+.utrujja-tracker__next { font-weight: 700; min-height: 1.5em; }
+.utrujja-reward { grid-column: span 2; display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.25rem; align-items: center; padding: 1rem; }
+.utrujja-reward.is-on { display: grid; }
+.utrujja-reward__media { display: block; aspect-ratio: 1; border-radius: 20px; overflow: hidden; background: rgba(255, 255, 255, .5); }
+.utrujja-reward__media img { width: 100%; height: 100%; object-fit: cover; }
+.utrujja-reward__text { display: grid; gap: .45rem; justify-items: start; }
+.utrujja-reward__text b { font-family: var(--utrujja-display); font-weight: 800; font-size: clamp(1.4rem, 2.2vw, 1.9rem); line-height: 1.25; }
+.utrujja-reward__text small { color: var(--utrujja-muted); font-size: .9375rem; line-height: 1.6; }
+.utrujja-reward.is-open .utrujja-reward__state { background: var(--utrujja-leaf); color: var(--utrujja-cream); }
+
+/* collections */
+.utrujja-bento--cols { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(15rem, auto); }
+.utrujja-bento--cols > li.is-big { grid-column: span 2; grid-row: span 2; }
+.utrujja-bento--cols > li { display: grid; }
+.utrujja-col { display: grid; grid-template-rows: 1fr auto; gap: .9rem; padding: .9rem; transition: transform .2s; }
+.utrujja-col:hover { transform: translateY(-3px); }
+.utrujja-col__media { display: block; border-radius: 20px; overflow: hidden; min-height: 9rem; position: relative; }
+.utrujja-col__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.utrujja-col__media.is-empty { background: rgba(255, 255, 255, .35); }
+.utrujja-col__text { display: grid; gap: .15rem; padding-inline: .35rem; padding-bottom: .2rem; }
+.utrujja-col__text b { font-family: var(--utrujja-display); font-weight: 800; font-size: clamp(1.25rem, 1.8vw, 1.6rem); line-height: 1.25; }
+.is-big .utrujja-col__text b { font-size: clamp(1.7rem, 2.8vw, 2.4rem); }
+.utrujja-col__text small { font-size: .9375rem; opacity: .85; }
+
+/* story */
+.utrujja-bento--story { grid-template-columns: 1fr 1.4fr; grid-template-rows: auto auto; }
+.utrujja-story__media { grid-row: span 2; min-height: clamp(22rem, 40vw, 34rem); }
+.utrujja-story__text { display: grid; gap: .8rem; justify-items: start; align-content: center; }
+.utrujja-bento--story > .utrujja-stat { display: grid; gap: .25rem; align-content: end; min-height: 9rem; }
+.utrujja-bento--story { grid-template-columns: 1fr repeat(3, minmax(0, .47fr)); }
+.utrujja-story__text { grid-column: span 3; }
+
+@media (max-width: 1023px) {
+  .utrujja-bento--hero { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+  .utrujja-hero__main { grid-column: span 2; grid-row: auto; min-height: 24rem; }
+  .utrujja-hero__tall { grid-row: span 2; min-height: 22rem; }
+  .utrujja-bento--tracker { grid-template-columns: 1fr 1fr; }
+  .utrujja-tracker__board { grid-column: span 2; grid-row: auto; }
+  .utrujja-bento--cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .utrujja-bento--story { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .utrujja-story__media { grid-column: span 3; grid-row: auto; min-height: 20rem; }
+}
+@media (max-width: 640px) {
+  .utrujja-reward { grid-template-columns: 1fr; }
+  .utrujja-bento--cols { grid-template-columns: minmax(0, 1fr); }
+  .utrujja-bento--cols > li.is-big { grid-column: auto; grid-row: auto; }
+  .utrujja-surahs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .utrujja-bento--story > .utrujja-stat b { font-size: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .utrujja-btn, .utrujja-col, .utrujja-bar i { transition: none; }
+}
