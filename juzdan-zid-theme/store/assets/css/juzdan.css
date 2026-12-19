@@ -1,0 +1,155 @@
+/*
+ * Juzdan (جُزدان): slim metal wallets as retro-warm commerce (library family L, playful / warm).
+ * Warm horizontal bands (tomato, mustard, cream, deep teal), one giant friendly word, products standing on drawn
+ * pedestals and shelves, round stamps and hanging price tags. Photos are toned teal-and-cream like an old print.
+ * No brown. Display: Cairo Black. Text: Tajawal.
+ */
+:root {
+  --juzdan-cream: #FBF1DC;
+  --juzdan-paper: #FFF9EC;
+  --juzdan-tomato: #D9472B;
+  --juzdan-mustard: #F2B33D;
+  --juzdan-teal: #173B41;
+  --juzdan-sea: #1F5A5E;
+  --juzdan-ink: #1A1D1F;
+  --juzdan-muted: #56605F;
+  --juzdan-rule: rgba(23, 59, 65, .18);
+  --juzdan-display: 'Cairo', var(--font-family, sans-serif), sans-serif;
+  --juzdan-text: 'Tajawal', var(--font-family, sans-serif), sans-serif;
+}
+.juzdan {
+  position: relative; overflow: hidden; color: var(--juzdan-ink); font-family: var(--juzdan-text); font-size: 1.0625rem;
+  padding-block: clamp(3rem, 7vw, 6.5rem); background: var(--juzdan-cream);
+}
+.juzdan *, .juzdan *::before, .juzdan *::after { box-sizing: border-box; }
+.juzdan img { display: block; max-width: 100%; }
+.juzdan-kicker {
+  display: inline-block; font-weight: 700; font-size: .9375rem; color: var(--juzdan-tomato); letter-spacing: 0;
+  border: 2px solid currentColor; border-radius: 999px; padding: .1rem .9rem;
+}
+.juzdan-title, .juzdan-hero__title { font-family: var(--juzdan-display); font-weight: 900; color: var(--juzdan-teal); line-height: 1.35; margin: .6rem 0 0; }
+.juzdan-title { font-size: clamp(2rem, 4vw, 3.4rem); }
+.juzdan-lead { color: var(--juzdan-muted); line-height: 1.9; margin: .8rem 0 0; max-width: 38rem; }
+.juzdan-head { display: grid; justify-items: start; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.juzdan-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.75rem; margin-top: 1.75rem; }
+.juzdan-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .6rem 2rem; border-radius: 999px;
+  background: var(--juzdan-tomato); color: var(--juzdan-paper); font-weight: 700; font-size: 1.125rem; text-decoration: none;
+  border: 2px solid var(--juzdan-teal); box-shadow: 4px 4px 0 var(--juzdan-teal); transition: transform .15s, box-shadow .15s;
+}
+.juzdan-btn:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--juzdan-teal); }
+.juzdan-btn:focus-visible { outline: 3px solid var(--juzdan-mustard); outline-offset: 4px; }
+.juzdan-btn--block { width: 100%; }
+.juzdan-link { font-weight: 700; color: var(--juzdan-teal); text-decoration: none; border-bottom: 3px solid var(--juzdan-mustard); padding-bottom: 1px; }
+.juzdan-link:hover { color: var(--juzdan-tomato); }
+
+/* round stamp and hanging price tag */
+.juzdan-stamp {
+  display: grid; place-items: center; width: 7.5rem; height: 7.5rem; border-radius: 50%; background: var(--juzdan-mustard); color: var(--juzdan-teal);
+  font-family: var(--juzdan-display); font-weight: 900; font-size: 1.05rem; line-height: 1.3; text-align: center; padding: 1rem;
+  box-shadow: inset 0 0 0 5px var(--juzdan-mustard), inset 0 0 0 7px var(--juzdan-teal); transform: rotate(-10deg);
+}
+.juzdan-tag {
+  position: absolute; display: inline-block; background: var(--juzdan-paper); color: var(--juzdan-teal); font-weight: 700; font-size: 1rem;
+  padding: .45rem 1.1rem; border: 2px solid var(--juzdan-teal); border-radius: 6px 999px 999px 6px; border-inline-end-width: 6px; transform: rotate(6deg);
+}
+
+/* ------------------------------------------------------------- hero */
+.juzdan-hero { padding: 0; background: var(--juzdan-cream); }
+.juzdan-hero__band { background: var(--juzdan-tomato); padding-block: clamp(1rem, 2vw, 2rem) 0; }
+.juzdan-hero__word {
+  display: block; font-family: var(--juzdan-display); font-weight: 900; color: var(--juzdan-cream);
+  font-size: clamp(5rem, 19vw, 17rem); line-height: .95; margin-bottom: -.1em; white-space: nowrap;
+}
+.juzdan-hero__stripe { height: clamp(.9rem, 1.6vw, 1.4rem); background: var(--juzdan-mustard); box-shadow: 0 clamp(.9rem, 1.6vw, 1.4rem) 0 var(--juzdan-cream), 0 calc(clamp(.9rem, 1.6vw, 1.4rem) * 1.6) 0 var(--juzdan-teal); }
+.juzdan-hero__grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 2rem clamp(2rem, 5vw, 5rem); align-items: center; padding-block: clamp(3rem, 6vw, 5.5rem) clamp(3rem, 7vw, 6rem); }
+.juzdan-hero__text { display: grid; justify-items: start; }
+.juzdan-hero__title { font-size: clamp(2.2rem, 4.4vw, 3.8rem); }
+.juzdan-pedestal { position: relative; margin: 0; padding-bottom: 3.5rem; }
+.juzdan-pedestal__photo { display: block; position: relative; z-index: 1; overflow: hidden; border-radius: 28px; border: 3px solid var(--juzdan-teal); aspect-ratio: 3 / 2; background: var(--juzdan-sea); box-shadow: 10px 10px 0 var(--juzdan-teal); }
+.juzdan-pedestal__photo img { width: 100%; height: 100%; object-fit: cover; }
+.juzdan-pedestal__base {
+  position: absolute; z-index: 0; inset-inline: 8%; bottom: 0; height: 5.5rem; border-radius: 50% / 40%;
+  background: linear-gradient(180deg, var(--juzdan-mustard) 0 45%, #D99A25 45% 100%); border: 3px solid var(--juzdan-teal);
+}
+.juzdan-pedestal .juzdan-stamp { position: absolute; z-index: 2; top: -2.5rem; inset-inline-start: -1.5rem; }
+.juzdan-pedestal .juzdan-tag { z-index: 2; bottom: 4.5rem; inset-inline-end: -1rem; }
+.juzdan-pedestal.is-empty .juzdan-pedestal__photo { background: repeating-linear-gradient(135deg, var(--juzdan-sea) 0 18px, var(--juzdan-teal) 18px 36px); }
+
+/* ------------------------------------------------------------- engrave */
+.juzdan-engrave { background: var(--juzdan-teal); color: var(--juzdan-cream); }
+.juzdan-engrave__grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.juzdan-engrave__stage { display: grid; justify-items: center; gap: 0; padding: clamp(1rem, 3vw, 3rem); background: var(--juzdan-tomato); border-radius: 32px; border: 3px solid var(--juzdan-cream); }
+.juzdan-plate {
+  --plate: #C9CDD1; --plate-img: none;
+  position: relative; width: min(100%, 30rem); aspect-ratio: 85.6 / 54; border-radius: 18px; overflow: hidden;
+  background: var(--plate-img) center / cover, var(--plate); background-blend-mode: multiply;
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .35), inset 0 -10px 30px rgba(0, 0, 0, .25), 0 3px 0 rgba(0, 0, 0, .25);
+  transform: rotate(-4deg); transition: background-color .3s;
+}
+.juzdan-plate__rivet { position: absolute; top: 12%; inset-inline-end: 7%; width: 1rem; height: 1rem; border-radius: 50%; background: var(--juzdan-mustard); box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .25); }
+.juzdan-plate__slot { position: absolute; bottom: 14%; inset-inline-start: 8%; width: 38%; height: .45rem; border-radius: 999px; background: rgba(0, 0, 0, .28); box-shadow: 0 1px 0 rgba(255, 255, 255, .3); }
+.juzdan-plate__text {
+  position: absolute; inset: 0; display: grid; place-items: center; padding: 0 10%; text-align: center; overflow: hidden; white-space: nowrap;
+  font-size: clamp(1.8rem, 4.2vw, 3.2rem); color: rgba(20, 22, 24, .62); text-shadow: 0 1px 0 rgba(255, 255, 255, .45), 0 -1px 0 rgba(0, 0, 0, .35);
+  font-family: var(--juzdan-display); font-weight: 900;
+}
+.juzdan-plate__text[data-font="naskh"] { font-family: 'Noto Naskh Arabic', serif; font-weight: 700; }
+.juzdan-plate__text[data-font="light"] { font-family: var(--juzdan-text); font-weight: 300; letter-spacing: .05em; }
+.juzdan-plate__shadow { width: 70%; height: 1.4rem; margin-top: 1rem; border-radius: 50%; background: rgba(23, 59, 65, .35); filter: blur(4px); }
+.juzdan-panel { display: grid; gap: 1.1rem; justify-items: stretch; }
+.juzdan-engrave .juzdan-title { color: var(--juzdan-cream); }
+.juzdan-engrave .juzdan-lead { color: rgba(251, 241, 220, .78); margin-top: 0; }
+.juzdan-engrave .juzdan-kicker { color: var(--juzdan-mustard); justify-self: start; }
+.juzdan-field { display: grid; gap: .5rem; font-weight: 700; font-size: .9375rem; }
+.juzdan-input {
+  width: 100%; min-height: 3.25rem; padding: .6rem 1.1rem; border-radius: 14px; border: 2px solid var(--juzdan-cream); background: var(--juzdan-paper);
+  color: var(--juzdan-teal); font: 700 1.25rem var(--juzdan-display);
+}
+.juzdan-input:focus { outline: 3px solid var(--juzdan-mustard); outline-offset: 2px; }
+.juzdan-chips, .juzdan-swatches { display: flex; flex-wrap: wrap; gap: .6rem; }
+.juzdan-chip, .juzdan-swatch {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .35rem 1.1rem; border-radius: 999px; cursor: pointer;
+  border: 2px solid var(--juzdan-cream); background: transparent; color: var(--juzdan-cream); font: 700 1rem var(--juzdan-text);
+}
+.juzdan-chip.is-on, .juzdan-swatch.is-on { background: var(--juzdan-cream); color: var(--juzdan-teal); }
+.juzdan-chip:focus-visible, .juzdan-swatch:focus-visible { outline: 3px solid var(--juzdan-mustard); outline-offset: 2px; }
+.juzdan-swatch i { width: 1.2rem; height: 1.2rem; border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .25); }
+.juzdan-sum { margin: .25rem 0 0; border-top: 2px dashed rgba(251, 241, 220, .4); }
+.juzdan-sum div { display: flex; justify-content: space-between; padding-block: .6rem; }
+.juzdan-sum dd { margin: 0; font-weight: 700; }
+.juzdan-sum .is-total { font-size: 1.35rem; }
+.juzdan-sum .is-total dd { color: var(--juzdan-mustard); font-family: var(--juzdan-display); font-weight: 900; }
+
+/* ------------------------------------------------------------- shelves */
+.juzdan-shelves { background: var(--juzdan-cream); }
+.juzdan-shelves__row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); }
+.juzdan-shelf a { position: relative; display: grid; color: var(--juzdan-teal); text-decoration: none; padding-bottom: 1rem; }
+.juzdan-shelf__photo { display: block; overflow: hidden; aspect-ratio: 4 / 5; border-radius: 999px 999px 20px 20px; border: 3px solid var(--juzdan-teal); background: var(--juzdan-sea); }
+.juzdan-shelf__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.juzdan-shelf a:hover img { transform: scale(1.05); }
+.juzdan-shelf__board { display: block; height: 1.1rem; margin-inline: -.75rem; margin-top: -.4rem; position: relative; z-index: 1; border-radius: 6px; border: 3px solid var(--juzdan-teal); background: var(--juzdan-tomato); }
+.juzdan-shelf--2 .juzdan-shelf__board { background: var(--juzdan-mustard); }
+.juzdan-shelf--3 .juzdan-shelf__board { background: var(--juzdan-sea); }
+.juzdan-shelf__title { font-family: var(--juzdan-display); font-weight: 900; font-size: 1.6rem; margin-top: .9rem; }
+.juzdan-tag--small { position: absolute; top: 1rem; inset-inline-start: -.4rem; font-size: .9rem; transform: rotate(-6deg); }
+
+/* ------------------------------------------------------------- story */
+.juzdan-story { background: var(--juzdan-mustard); }
+.juzdan-story__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.juzdan-story__photo { margin: 0; border-radius: 28px; overflow: hidden; border: 3px solid var(--juzdan-teal); box-shadow: -10px 10px 0 var(--juzdan-tomato); }
+.juzdan-story__photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.juzdan-card { display: grid; justify-items: start; background: var(--juzdan-paper); border: 3px solid var(--juzdan-teal); border-radius: 28px; padding: clamp(1.75rem, 3.5vw, 3rem); }
+.juzdan-stamps { list-style: none; margin: 1.75rem 0 1.5rem; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem; }
+.juzdan-stamps .juzdan-stamp { width: 6.5rem; height: 6.5rem; font-size: .95rem; }
+.juzdan-stamp--2 { background: var(--juzdan-tomato); color: var(--juzdan-paper); box-shadow: inset 0 0 0 5px var(--juzdan-tomato), inset 0 0 0 7px var(--juzdan-paper); transform: rotate(8deg); }
+.juzdan-stamp--3 { background: var(--juzdan-teal); color: var(--juzdan-cream); box-shadow: inset 0 0 0 5px var(--juzdan-teal), inset 0 0 0 7px var(--juzdan-cream); transform: rotate(-4deg); }
+
+@media (max-width: 900px) {
+  .juzdan-hero__grid, .juzdan-engrave__grid, .juzdan-story__grid { grid-template-columns: 1fr; }
+  .juzdan-pedestal .juzdan-stamp { width: 5.5rem; height: 5.5rem; font-size: .85rem; inset-inline-start: 0; }
+  .juzdan-shelves__row { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .juzdan-btn, .juzdan-shelf__photo img, .juzdan-plate { transition: none; }
+}
