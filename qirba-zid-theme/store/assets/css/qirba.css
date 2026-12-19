@@ -1,0 +1,160 @@
+/*
+ * Qirba (قِربة): reusable everyday swaps, as a maximal illustrated pattern (library family G, playful / colourful,
+ * studio-made). Every section sits on a drawn pattern (palm fronds, water-skins, lemons, a Sadu band; tools/art/qirba_art.py),
+ * dark palm green or light cream. Content lives on cream cards with a thin double rule; photos sit in tall arches with a
+ * double frame. Palm green, cream, saffron and one rose. No brown.
+ * Display: Noto Nastaliq Urdu Bold (big titles only, tall line-height). Text: Harmattan.
+ */
+:root {
+  --qirba-palm: #1E4D3B;
+  --qirba-deep: #163A2D;
+  --qirba-cream: #F7F0E1;
+  --qirba-paper: #FFFBF3;
+  --qirba-saffron: #E7A33E;
+  --qirba-rose: #D8644E;
+  --qirba-ink: #1C1C1C;
+  --qirba-muted: #5B6159;
+  --qirba-rule: rgba(30, 77, 59, .22);
+  --qirba-display: 'Noto Nastaliq Urdu', var(--font-family, serif), serif;
+  --qirba-text: 'Harmattan', var(--font-family, sans-serif), sans-serif;
+}
+.qirba {
+  position: relative; overflow: hidden; color: var(--qirba-ink); font-family: var(--qirba-text); font-size: 1.0625rem;
+  padding-block: clamp(3rem, 7vw, 6.5rem);
+  background-color: var(--qirba-cream); background-size: 420px 420px; background-repeat: repeat;
+}
+.qirba--dark { background-color: var(--qirba-palm); }
+.qirba *, .qirba *::before, .qirba *::after { box-sizing: border-box; }
+.qirba img { display: block; max-width: 100%; }
+
+/* cream card with a double rule: the content plate laid on the pattern */
+.qirba-card {
+  position: relative; background: var(--qirba-paper); color: var(--qirba-ink); padding: clamp(1.25rem, 3vw, 2.5rem);
+  box-shadow: 0 0 0 1px var(--qirba-palm), 0 0 0 6px var(--qirba-paper), 0 0 0 7px var(--qirba-palm);
+}
+.qirba-head { display: grid; gap: .5rem; justify-items: start; max-width: 46rem; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.qirba-head--center { justify-items: center; text-align: center; margin-inline: auto; }
+.qirba-kicker { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; font-size: .9375rem; color: var(--qirba-palm); }
+.qirba-kicker::before, .qirba-kicker::after { content: ''; inline-size: .55rem; block-size: .55rem; background: var(--qirba-saffron); transform: rotate(45deg); }
+.qirba-title { font-family: var(--qirba-display); font-weight: 700; font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 2.1; margin: 0; color: var(--qirba-palm); }
+.qirba-lead { font-size: clamp(1.0625rem, 1.25vw, 1.1875rem); line-height: 1.9; color: var(--qirba-muted); margin: 0; max-width: 40rem; }
+.qirba-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: .75rem; }
+.qirba-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .6rem 2rem; border-radius: 999px;
+  background: var(--qirba-rose); color: var(--qirba-paper); font-weight: 700; font-size: 1.125rem; text-decoration: none;
+  border: 2px solid var(--qirba-rose); box-shadow: 0 4px 0 var(--qirba-deep); transition: transform .15s, box-shadow .15s;
+}
+.qirba-btn:hover { transform: translateY(2px); box-shadow: 0 2px 0 var(--qirba-deep); }
+.qirba-btn:focus-visible { outline: 3px solid var(--qirba-saffron); outline-offset: 4px; }
+.qirba-btn--block { width: 100%; }
+.qirba-link { font-weight: 700; color: var(--qirba-palm); text-decoration: none; border-bottom: 3px solid var(--qirba-saffron); padding-bottom: 1px; }
+.qirba-link:hover { color: var(--qirba-rose); }
+
+/* arch frame: tall arched photo with a double frame */
+.qirba-arch { position: relative; display: block; margin: 0; padding: 8px; background: var(--qirba-paper); border-radius: 999px 999px 8px 8px; box-shadow: 0 0 0 2px var(--qirba-palm); }
+.qirba-arch__inner { display: block; overflow: hidden; border-radius: 999px 999px 4px 4px; aspect-ratio: 4 / 5; background: var(--qirba-saffron); box-shadow: inset 0 0 0 2px var(--qirba-palm); }
+.qirba-arch__inner img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.qirba-arch.is-empty .qirba-arch__inner { background: repeating-linear-gradient(45deg, var(--qirba-saffron) 0 14px, #EDB65D 14px 28px); }
+.qirba-frame { margin: 0; padding: 8px; background: var(--qirba-paper); box-shadow: 0 0 0 2px var(--qirba-palm); }
+.qirba-frame img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+
+/* ------------------------------------------------------------------ hero */
+.qirba-hero__grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.qirba-hero__text { display: grid; gap: 1rem; justify-items: start; }
+.qirba-hero__title { font-family: var(--qirba-display); font-weight: 700; font-size: clamp(2.3rem, 4.8vw, 4.2rem); line-height: 2; margin: 0; color: var(--qirba-palm); }
+.qirba-hero__arch { max-width: 26rem; justify-self: center; width: 100%; transform: rotate(2deg); }
+.qirba-stamp {
+  position: absolute; bottom: 12%; inset-inline-start: -2.5rem; width: 8.5rem; height: 8.5rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--qirba-saffron); color: var(--qirba-deep); text-align: center; font-weight: 700; font-size: 1.0625rem; line-height: 1.35; padding: 1rem;
+  box-shadow: 0 0 0 3px var(--qirba-paper), 0 0 0 5px var(--qirba-deep); transform: rotate(-12deg);
+}
+
+/* ------------------------------------------------------------------ kit */
+.qirba-kit .qirba-head { max-width: none; grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 3rem; }
+.qirba-kit .qirba-head > :not(.qirba-people) { grid-column: 1; }
+.qirba-people { grid-column: 2; grid-row: 1 / span 3; display: grid; grid-template-columns: auto auto auto; align-items: center; gap: .6rem; justify-items: center; }
+.qirba-people__btn {
+  width: 3rem; height: 3rem; border-radius: 50%; border: 2px solid var(--qirba-palm); background: var(--qirba-paper); color: var(--qirba-palm);
+  font-size: 1.6rem; line-height: 1; cursor: pointer; font-family: inherit; transition: background .2s;
+}
+.qirba-people__btn:hover { background: var(--qirba-saffron); }
+.qirba-people__btn:focus-visible { outline: 3px solid var(--qirba-rose); outline-offset: 3px; }
+.qirba-people__n { font-size: 3.4rem; font-weight: 700; line-height: 1; min-width: 3.5rem; text-align: center; color: var(--qirba-rose); }
+.qirba-people__label { grid-column: 1 / -1; font-weight: 700; color: var(--qirba-muted); font-size: .9375rem; }
+.qirba-kit__grid { display: grid; grid-template-columns: minmax(0, 1fr) 23rem; gap: clamp(1.5rem, 3vw, 2.75rem); align-items: start; }
+.qirba-kit__items { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.9rem, 2vw, 1.5rem); }
+.qirba-swap {
+  display: grid; gap: .35rem; width: 100%; height: 100%; padding: .65rem .65rem .9rem; text-align: start; cursor: pointer; font: inherit; color: inherit;
+  background: var(--qirba-paper); border: 0; box-shadow: 0 0 0 2px var(--qirba-palm); transition: box-shadow .2s, opacity .2s;
+}
+.qirba-swap[aria-pressed='false'] { opacity: .62; }
+.qirba-swap[aria-pressed='true'] { box-shadow: 0 0 0 2px var(--qirba-palm), 0 0 0 7px var(--qirba-saffron); }
+.qirba-swap:focus-visible { outline: 3px solid var(--qirba-rose); outline-offset: 9px; }
+.qirba-swap__img { position: relative; display: block; aspect-ratio: 1; overflow: hidden; background: var(--qirba-cream); }
+.qirba-swap__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.qirba-swap:hover .qirba-swap__img img { transform: scale(1.04); }
+.qirba-swap__tick {
+  position: absolute; top: .55rem; inset-inline-start: .55rem; width: 2.1rem; height: 2.1rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--qirba-paper); border: 2px solid var(--qirba-palm); font-style: normal; font-weight: 700; color: var(--qirba-palm);
+}
+.qirba-swap__tick::before { content: '+'; font-size: 1.2rem; }
+.qirba-swap[aria-pressed='true'] .qirba-swap__tick { background: var(--qirba-rose); border-color: var(--qirba-rose); color: var(--qirba-paper); }
+.qirba-swap[aria-pressed='true'] .qirba-swap__tick::before { content: '✓'; font-size: 1rem; }
+.qirba-swap__name { font-weight: 700; font-size: 1.1875rem; line-height: 1.45; color: var(--qirba-palm); }
+.qirba-swap small { color: var(--qirba-muted); font-size: .9375rem; line-height: 1.5; }
+.qirba-swap__meta { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-top: auto; padding-top: .35rem; }
+.qirba-chip { font-size: .8125rem; font-weight: 700; background: var(--qirba-cream); color: var(--qirba-palm); padding: .05rem .6rem; border-radius: 999px; border: 1px solid var(--qirba-rule); }
+.qirba-price { font-weight: 700; white-space: nowrap; }
+.qirba-list { position: sticky; top: 6rem; padding: 1.1rem; background-color: var(--qirba-palm); background-size: 300px 300px; background-repeat: repeat; box-shadow: 0 0 0 2px var(--qirba-palm); }
+.qirba-list__card { display: grid; gap: .8rem; padding: 1.35rem; background: var(--qirba-paper); }
+.qirba-list__title { font-family: var(--qirba-display); font-weight: 700; font-size: 1.75rem; line-height: 2; margin: 0; color: var(--qirba-palm); }
+.qirba-list__empty { margin: 0; color: var(--qirba-muted); }
+.qirba-list__rows { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--qirba-rule); }
+.qirba-list__rows li { display: flex; justify-content: space-between; gap: 1rem; padding-block: .45rem; border-bottom: 1px dashed var(--qirba-rule); }
+.qirba-list__q { font-weight: 700; color: var(--qirba-rose); white-space: nowrap; }
+.qirba-list__sum { margin: 0; display: grid; gap: .5rem; }
+.qirba-list__sum div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.qirba-list__sum dt { color: var(--qirba-muted); font-size: .9375rem; }
+.qirba-list__sum dd { margin: 0; font-weight: 700; font-size: 1.5rem; color: var(--qirba-palm); }
+.qirba-list__sum .is-total dd { font-size: 2.1rem; color: var(--qirba-rose); }
+
+/* ------------------------------------------------------------------ frames */
+.qirba-frames__row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); }
+.qirba-frames__card { display: grid; gap: 1rem; text-decoration: none; color: inherit; }
+.qirba-frames__card:hover .qirba-arch__inner img { transform: scale(1.05); }
+.qirba-frames__card:nth-child(odd) .qirba-arch { transform: rotate(-1.5deg); }
+.qirba-frames__row > li:nth-child(even) .qirba-arch { transform: rotate(1.5deg); }
+.qirba-frames__label { display: grid; gap: .1rem; justify-items: center; text-align: center; padding: .9rem 1rem 1rem; }
+.qirba-frames__name { font-family: var(--qirba-display); font-weight: 700; font-size: clamp(1.4rem, 2vw, 1.8rem); line-height: 2; color: var(--qirba-palm); }
+.qirba-frames__label small { color: var(--qirba-muted); font-size: .9375rem; }
+
+/* ------------------------------------------------------------------ story */
+.qirba-story__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.qirba-story__photos { position: relative; display: grid; padding-bottom: 14%; }
+.qirba-story__photo:first-child { width: 82%; transform: rotate(-2deg); }
+.qirba-story__photo:nth-child(2) { position: absolute; width: 58%; inset-inline-end: 0; bottom: 0; transform: rotate(3deg); }
+.qirba-story__text { display: grid; gap: 1rem; justify-items: start; }
+.qirba-promises { list-style: none; margin: .25rem 0 .5rem; padding: 0; display: grid; gap: .6rem; counter-reset: qp; width: 100%; }
+.qirba-promises li { counter-increment: qp; display: grid; grid-template-columns: 2.4rem 1fr; align-items: center; gap: .8rem; padding-block: .4rem; border-bottom: 1px dashed var(--qirba-rule); font-weight: 600; }
+.qirba-promises li::before {
+  content: counter(qp, arabic-indic); display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%;
+  background: var(--qirba-saffron); color: var(--qirba-deep); font-weight: 700;
+}
+
+/* ------------------------------------------------------------------ small screens */
+@media (max-width: 1023px) {
+  .qirba-hero__grid, .qirba-kit__grid, .qirba-story__grid { grid-template-columns: 1fr; }
+  .qirba-frames__row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qirba-list { position: static; }
+}
+@media (max-width: 767px) {
+  .qirba { background-size: 300px 300px; }
+  .qirba-kit .qirba-head { grid-template-columns: 1fr; }
+  .qirba-people { grid-column: 1; grid-row: auto; justify-items: start; }
+  .qirba-kit__items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qirba-stamp { width: 6.5rem; height: 6.5rem; font-size: .9375rem; inset-inline-start: -.75rem; }
+  .qirba-hero__arch { max-width: 20rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qirba-arch__inner img, .qirba-swap__img img, .qirba-btn { transition: none; }
+}
