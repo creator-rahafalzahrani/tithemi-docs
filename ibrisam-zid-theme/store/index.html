@@ -1,0 +1,321 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إبريسم | متجر حرير ياباني تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@700&family=Readex+Pro:wght@300;500&display=swap"><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Readex Pro',system-ui,sans-serif;font-weight:300;background:#F1EADF;color:#1C1C1C;line-height:1.75;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}ul,ol{list-style:none}img{max-width:100%;display:block}button{font:inherit}b{font-weight:500}
+.theme-container{max-width:1280px;margin-inline:auto;padding-inline:28px}
+.top{position:sticky;top:0;z-index:5;background:#F8F3EA;border-bottom:1.5px dashed rgba(15,76,74,.35)}.top .theme-container{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px}.top nav{display:flex;gap:26px;font-weight:500;font-size:15px;color:#0F4C4A}.top .logo img{height:58px;width:auto}.top .tools{display:flex;gap:22px;justify-content:flex-end;font-size:15px}.top .tools b{background:#0F4C4A;color:#F8F3EA;border-radius:4px;padding:0 9px}
+.shop{padding-block:clamp(56px,7vw,104px);background:#F1EADF}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 22px}
+.pc{display:flex;flex-direction:column;gap:4px}.pc__img{position:relative;display:block;margin-bottom:12px;aspect-ratio:4/5;transition:transform .3s}.pc__img img{width:100%;height:100%;object-fit:cover}.pc:hover .pc__img{transform:translateY(-4px) rotate(-.6deg)}
+.pc__meta{display:flex;justify-content:space-between;font-size:12px;color:#5E6463}.pc__meta span:first-child{color:#1D6B67;font-weight:500}.pc h3{font-family:'Noto Naskh Arabic',serif;font-size:23px;font-weight:700;line-height:1.5;color:#0F4C4A}.pc__price{font-size:15px}.pc__price s{opacity:.6;margin-inline-start:6px}
+.tag{position:absolute;top:22px;inset-inline-start:22px;background:#D9A42B;color:#1C1C1C;font-size:12px;font-weight:500;padding:3px 12px;z-index:3;outline:1px dashed rgba(28,28,28,.5);outline-offset:-4px}.tag--out{background:#1C1C1C;color:#F8F3EA;outline-color:rgba(248,243,234,.5)}
+footer{background:#1C1C1C;color:#F1EADF;padding-block:64px 28px}footer .theme-container{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}footer img{height:66px;width:auto;margin-bottom:14px}footer p,footer li{font-size:14px;opacity:.85;line-height:2}footer h4{font-family:'Noto Naskh Arabic',serif;font-size:24px;font-weight:700;margin-bottom:6px;color:#D9A42B}footer .legal{grid-column:1/-1;border-top:1.5px dashed rgba(241,234,223,.25);padding-top:18px;font-size:12px;opacity:.7}
+.pp{display:grid;grid-template-columns:6fr 5fr;gap:clamp(28px,5vw,80px);padding-block:48px 96px;align-items:start}.pp__info{display:flex;flex-direction:column;gap:16px}.crumbs{font-size:13px;opacity:.7}.pp h1{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:clamp(38px,4vw,56px);line-height:1.4;color:#0F4C4A}.price{font-size:22px}.price s{opacity:.6;font-size:16px;margin-inline-start:8px}
+.pp figure{aspect-ratio:4/5}.pp figcaption{position:absolute;inset-block-end:26px;inset-inline-start:26px;z-index:3;background:#F8F3EA;color:#0F4C4A;font-size:12px;padding:4px 12px}.opt{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:500;color:#5E6463}.opt div{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1.5px dashed #0F4C4A;border-radius:999px;padding:6px 16px;background:transparent;cursor:pointer;color:#0F4C4A}.chip[aria-checked=true]{background:#0F4C4A;color:#F8F3EA;border-style:solid}.pp .ib-btn{width:100%}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.facts div{position:relative;background:#F8F3EA;padding:14px 16px;display:grid}.facts div::before{content:'';position:absolute;inset:5px;border:1px dashed rgba(15,76,74,.35)}.facts b{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:24px;color:#0F4C4A;line-height:1.5}.facts span{font-size:12px;color:#5E6463}
+.notes{border-top:1.5px dashed rgba(15,76,74,.35)}.notes li{display:grid;grid-template-columns:100px 1fr;gap:12px;padding-block:12px;border-bottom:1px dashed rgba(15,76,74,.2);font-size:14px}.notes span{color:#0F4C4A;font-weight:500;font-size:13px}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.75rem}.sh h2{font-family:'Noto Naskh Arabic',serif;font-weight:700;font-size:clamp(36px,4.2vw,54px);line-height:1.4;color:#0F4C4A}.sh span{color:#5E6463}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.top nav{display:none}.top .theme-container{grid-template-columns:auto 1fr}.pp{grid-template-columns:1fr}footer .theme-container{grid-template-columns:1fr}}</style><link rel="stylesheet" href="assets/css/ibrisam.css"></head><body><header class="top"><div class="theme-container"><nav><a href="index.html#ibrisam-season">على قد الموسم</a><a href="index.html#fabrics">العيّنات</a><a href="index.html#shop">المتجر</a></nav><a class="logo" href="index.html"><img src="assets/images/ibrisam/logo.svg" alt="إبريسم"></a><div class="tools"><span>بحث</span><span>حسابي</span><span>السلة <b>٠</b></span></div></div></header>
+<section section-id="ibrisam-hero" class="ibrisam ib-hero">
+  <div class="theme-container ib-hero__grid">
+    <div class="ib-hero__text">
+      <span class="ib-kicker">حرير ياباني عتيق بالمتر وبالقطعة</span>
+      <span class="ib-hero__word" aria-hidden="true">إبريسم</span>
+      <h2 class="ib-hero__title">حرير تلمسينه بعينك</h2>
+      <p class="ib-lead">قطع كيمونو وأقمشة حرير من بيوت كيوتو القديمة: رِنزو اللامع، تشيريمن المجعّد، كينران المذهّب، وشيبوري المربوط باليد. نقول لك موسمها وملمسها وكيف تعتنين فيها.</p>
+      <div class="ib-actions">
+        <a class="ib-btn" href="#ibrisam-season">وش يناسب موسمك؟</a>
+        <a class="ib-link" href="/products">كل الأقمشة</a>
+      </div>
+    </div>
+    <figure class="ib-swatch ib-hero__swatch">
+      <img src="photos/hero.jpg" alt="" width="1200" height="900" fetchpriority="high" />
+      <i class="ib-selvedge" aria-hidden="true"></i>
+      
+      <figcaption class="ib-tag">
+        <span>حرير طبيعي</span><span>من الستينات</span><span>قطعة وحدة</span>
+      </figcaption>
+      
+    </figure>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<section section-id="ibrisam-season" id="ibrisam-season" class="ibrisam ib-season" data-lin="1,1,1,1,1,2,3,3,2,1,1,1" data-sea="4,4,1,1,1,2,2,2,3,3,3,4">
+  <div class="theme-container">
+    <div class="ib-head">
+      <span class="ib-kicker">قبل ما تختارين</span>
+      <h2 class="ib-title">حرير على قد الموسم</h2>
+      <p class="ib-lead">في اليابان الكيمونو له تقويم: البطانة تتغيّر مع الشهر، والنقشة مع الفصل. اختاري شهر مناسبتك ونوعها، ونقول لك وش يناسب.</p>
+    </div>
+    <div class="ib-season__ask">
+      <fieldset>
+        <legend>شهر مناسبتك</legend>
+        <div class="ib-months">
+          
+            <button type="button" class="ib-month ib-month--l1" data-month="1" aria-pressed="false">يناير</button>
+          
+            <button type="button" class="ib-month ib-month--l1" data-month="2" aria-pressed="false">فبراير</button>
+          
+            <button type="button" class="ib-month ib-month--l1 is-on" data-month="3" aria-pressed="true">مارس</button>
+          
+            <button type="button" class="ib-month ib-month--l1" data-month="4" aria-pressed="false">أبريل</button>
+          
+            <button type="button" class="ib-month ib-month--l1" data-month="5" aria-pressed="false">مايو</button>
+          
+            <button type="button" class="ib-month ib-month--l2" data-month="6" aria-pressed="false">يونيو</button>
+          
+            <button type="button" class="ib-month ib-month--l3" data-month="7" aria-pressed="false">يوليو</button>
+          
+            <button type="button" class="ib-month ib-month--l3" data-month="8" aria-pressed="false">أغسطس</button>
+          
+            <button type="button" class="ib-month ib-month--l2" data-month="9" aria-pressed="false">سبتمبر</button>
+          
+            <button type="button" class="ib-month ib-month--l1" data-month="10" aria-pressed="false">أكتوبر</button>
+          
+            <button type="button" class="ib-month ib-month--l1" data-month="11" aria-pressed="false">نوفمبر</button>
+          
+            <button type="button" class="ib-month ib-month--l1" data-month="12" aria-pressed="false">ديسمبر</button>
+          
+        </div>
+      </fieldset>
+      
+      <fieldset>
+        <legend>نوع المناسبة</legend>
+        <div class="ib-pills">
+          
+            <button type="button" class="ib-pill is-on" data-occasion="0" data-fabric="تسومُغي وميسن: حرير منسوج بملمس حي، يتحمّل اللبس" aria-pressed="true">يومي</button>
+          
+            <button type="button" class="ib-pill" data-occasion="1" data-fabric="رِنزو بنقشة واحدة كبيرة أو كومون ناعم" aria-pressed="false">زيارة وعزيمة</button>
+          
+            <button type="button" class="ib-pill" data-occasion="2" data-fabric="كينران وتشيريمن مطرّز بالذهب" aria-pressed="false">مناسبة رسمية</button>
+          
+        </div>
+      </fieldset>
+      
+    </div>
+    <div class="ib-season__out">
+      
+        
+        <article class="ib-lining is-on" data-lining="1">
+          <figure class="ib-swatch ib-lining__img">
+            <img src="photos/wide.jpg" alt="أواسه (مبطّن)" width="600" height="750" loading="lazy" />
+          </figure>
+          <div class="ib-lining__body">
+            <span class="ib-small">البطانة</span>
+            <h3 class="ib-lining__name">أواسه (مبطّن)</h3>
+            <p class="ib-lead">من أكتوبر إلى مايو: كيمونو مبطّن بطبقتين، يدفّي ويطيح بثقل جميل.</p>
+            <a class="ib-btn" href="/products">شوفي قطع هالموسم</a>
+          </div>
+        </article>
+      
+        
+        <article class="ib-lining" data-lining="2">
+          <figure class="ib-swatch ib-lining__img">
+            <img src="photos/craft-2.jpg" alt="هيتوئه (بدون بطانة)" width="600" height="750" loading="lazy" />
+          </figure>
+          <div class="ib-lining__body">
+            <span class="ib-small">البطانة</span>
+            <h3 class="ib-lining__name">هيتوئه (بدون بطانة)</h3>
+            <p class="ib-lead">يونيو وسبتمبر: طبقة وحدة خفيفة، بين البرد والحر.</p>
+            <a class="ib-btn" href="/products">شوفي قطع هالموسم</a>
+          </div>
+        </article>
+      
+        
+        <article class="ib-lining" data-lining="3">
+          <figure class="ib-swatch ib-lining__img">
+            <img src="photos/craft-3.jpg" alt="أوسومونو (شفّاف)" width="600" height="750" loading="lazy" />
+          </figure>
+          <div class="ib-lining__body">
+            <span class="ib-small">البطانة</span>
+            <h3 class="ib-lining__name">أوسومونو (شفّاف)</h3>
+            <p class="ib-lead">يوليو وأغسطس: حرير منسوج بفتحات (رو وشا) يمرّر الهوا.</p>
+            <a class="ib-btn" href="/products">شوفي قطع هالموسم</a>
+          </div>
+        </article>
+      
+      <div class="ib-season__cards">
+        
+          <div class="ib-card ib-motif is-on" data-season="1">
+            <span class="ib-small">نقشة الموسم | الربيع</span>
+            <b class="ib-motif__name">زهر الكرز والفراشات</b>
+            <span class="ib-small">ألوان الموسم</span>
+            <span class="ib-chips"><i style="--c: #E9B8B4"></i><i style="--c: #F4E3D7"></i><i style="--c: #7D9A6B"></i></span>
+          </div>
+        
+          <div class="ib-card ib-motif" data-season="2">
+            <span class="ib-small">نقشة الموسم | الصيف</span>
+            <b class="ib-motif__name">الأمواج والكوبية (الهيدرانجا)</b>
+            <span class="ib-small">ألوان الموسم</span>
+            <span class="ib-chips"><i style="--c: #2D5D8A"></i><i style="--c: #BFD7E5"></i><i style="--c: #F1EADF"></i></span>
+          </div>
+        
+          <div class="ib-card ib-motif" data-season="3">
+            <span class="ib-small">نقشة الموسم | الخريف</span>
+            <b class="ib-motif__name">أوراق القيقب والأقحوان</b>
+            <span class="ib-small">ألوان الموسم</span>
+            <span class="ib-chips"><i style="--c: #B5462F"></i><i style="--c: #D9A42B"></i><i style="--c: #3E4A3D"></i></span>
+          </div>
+        
+          <div class="ib-card ib-motif" data-season="4">
+            <span class="ib-small">نقشة الموسم | الشتاء</span>
+            <b class="ib-motif__name">الصنوبر والخوخ والكركي</b>
+            <span class="ib-small">ألوان الموسم</span>
+            <span class="ib-chips"><i style="--c: #0F4C4A"></i><i style="--c: #F1EADF"></i><i style="--c: #9E2B3A"></i></span>
+          </div>
+        
+        <div class="ib-card ib-card--teal ib-fabric-pick">
+          <span class="ib-small">القماش اللي نقترحه</span>
+          <b class="ib-fabric-pick__name">تسومُغي وميسن: حرير منسوج بملمس حي، يتحمّل اللبس</b>
+          <span class="ib-fabric-pick__lining is-on" data-lining="1">+ رِنزو أو تشيريمن ثقيل</span><span class="ib-fabric-pick__lining" data-lining="2">+ تسومُغي أو حرير سادة خفيف</span><span class="ib-fabric-pick__lining" data-lining="3">+ رو أو شا الشفاف</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="ibrisam-season"]');
+      if (!root) return;
+      var LIN = root.getAttribute('data-lin').split(','), SEA = root.getAttribute('data-sea').split(',');
+      function pick(sel, btn) { root.querySelectorAll(sel).forEach(function (x) { var on = x === btn; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); }); }
+      function show(sel, attr, val) { root.querySelectorAll(sel).forEach(function (x) { x.classList.toggle('is-on', x.getAttribute(attr) === val); }); }
+      root.addEventListener('click', function (e) {
+        var m = e.target.closest('.ib-month');
+        if (m) {
+          var i = Number(m.getAttribute('data-month')) - 1;
+          pick('.ib-month', m);
+          show('.ib-lining', 'data-lining', LIN[i]);
+          show('.ib-fabric-pick__lining', 'data-lining', LIN[i]);
+          show('.ib-motif', 'data-season', SEA[i]);
+        }
+        var o = e.target.closest('.ib-pill');
+        if (o) {
+          pick('.ib-pill', o);
+          root.querySelector('.ib-fabric-pick__name').textContent = o.getAttribute('data-fabric');
+        }
+      });
+    })();
+  </script>
+</section>
+<section section-id="ibrisam-fabrics" class="ibrisam ib-fabrics" id="fabrics">
+  <div class="theme-container">
+    <div class="ib-head">
+      <span class="ib-kicker">المسي بعينك</span>
+      <h2 class="ib-title">أربع عيّنات، أربع ملامس</h2>
+      <p class="ib-lead">مرّري على العيّنة تشوفين اللمعة والوزن والعناية. الوزن بالمومّي: كل ما زاد صار القماش أثقل.</p>
+    </div>
+    <ul class="ib-fabrics__grid">
+      
+        
+        
+        <li class="ib-fabric">
+          <a href="/products" class="ib-fabric__link">
+            <figure class="ib-swatch ib-fabric__img">
+              <img src="photos/fabric-1.jpg" alt="رِنزو" width="600" height="750" loading="lazy" />
+            </figure>
+            <div class="ib-fabric__body">
+              <h3 class="ib-fabric__name">رِنزو <small lang="en">Rinzu</small></h3>
+              <p>دمسقي لامع، النقشة منسوجة داخل الحرير وتبان مع الضوء</p>
+              <dl class="ib-specs">
+                <div><dt>اللمعة</dt><dd class="ib-bars" aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></dd></div>
+                <div><dt>الوزن (مومّي)</dt><dd>١٤</dd></div>
+                <div><dt>العناية</dt><dd>تنظيف جاف</dd></div>
+              </dl>
+            </div>
+          </a>
+        </li>
+      
+        
+        
+        <li class="ib-fabric">
+          <a href="/products" class="ib-fabric__link">
+            <figure class="ib-swatch ib-fabric__img">
+              <img src="photos/fabric-2.jpg" alt="كينران" width="600" height="750" loading="lazy" />
+            </figure>
+            <div class="ib-fabric__body">
+              <h3 class="ib-fabric__name">كينران <small lang="en">Kinran</small></h3>
+              <p>بروكار بخيوط ذهب، ثقيل ويقف بشكله</p>
+              <dl class="ib-specs">
+                <div><dt>اللمعة</dt><dd class="ib-bars" aria-label="4 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></dd></div>
+                <div><dt>الوزن (مومّي)</dt><dd>٢٢</dd></div>
+                <div><dt>العناية</dt><dd>تهوية فقط، بدون غسيل</dd></div>
+              </dl>
+            </div>
+          </a>
+        </li>
+      
+        
+        
+        <li class="ib-fabric">
+          <a href="/products" class="ib-fabric__link">
+            <figure class="ib-swatch ib-fabric__img">
+              <img src="photos/fabric-3.jpg" alt="شيبوري" width="600" height="750" loading="lazy" />
+            </figure>
+            <div class="ib-fabric__body">
+              <h3 class="ib-fabric__name">شيبوري <small lang="en">Shibori</small></h3>
+              <p>قطن أو حرير مربوط ومصبوغ باليد بالنيلة، كل قطعة غير</p>
+              <dl class="ib-specs">
+                <div><dt>اللمعة</dt><dd class="ib-bars" aria-label="2 / 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></dd></div>
+                <div><dt>الوزن (مومّي)</dt><dd>١٠</dd></div>
+                <div><dt>العناية</dt><dd>غسيل يدوي بارد</dd></div>
+              </dl>
+            </div>
+          </a>
+        </li>
+      
+        
+        
+        <li class="ib-fabric">
+          <a href="/products" class="ib-fabric__link">
+            <figure class="ib-swatch ib-fabric__img">
+              <img src="photos/fabric-4.jpg" alt="تسومُغي" width="600" height="750" loading="lazy" />
+            </figure>
+            <div class="ib-fabric__body">
+              <h3 class="ib-fabric__name">تسومُغي <small lang="en">Tsumugi</small></h3>
+              <p>حرير منسوج من خيط مغزول باليد، ملمس خشن حي</p>
+              <dl class="ib-specs">
+                <div><dt>اللمعة</dt><dd class="ib-bars" aria-label="1 / 5"><i class="on"></i><i></i><i></i><i></i><i></i></dd></div>
+                <div><dt>الوزن (مومّي)</dt><dd>١٦</dd></div>
+                <div><dt>العناية</dt><dd>بخار خفيف</dd></div>
+              </dl>
+            </div>
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+</section><section class="shop" id="shop"><div class="theme-container"><div class="sh"><h2>على الرف هالأسبوع</h2><span>١٢ قطعة</span></div><div class="grid"><a class="pc" href="product.html?p=0"><span class="pc__img ib-swatch"><img src="products/01-blush-satin.jpg" alt="حرير ساتان وردي" loading="lazy"></span><span class="pc__meta"><span>رِنزو سادة</span><span>١٤ مومّي</span></span><h3>حرير ساتان وردي</h3><p class="pc__price"><b>١٨٩ ر.س</b></p></a><a class="pc" href="product.html?p=1"><span class="pc__img ib-swatch"><span class="tag">تخفيض</span><img src="products/02-champagne-silk.jpg" alt="حرير الشامبانيا" loading="lazy"></span><span class="pc__meta"><span>ساتان</span><span>١٦ مومّي</span></span><h3>حرير الشامبانيا</h3><p class="pc__price"><b>١٧٩ ر.س</b> <s>٢٠٩ ر.س</s></p></a><a class="pc" href="product.html?p=2"><span class="pc__img ib-swatch"><img src="products/03-sewing-shelf.jpg" alt="رف الخياطة (٦ لفّات)" loading="lazy"></span><span class="pc__meta"><span>متنوع</span><span>١٢ مومّي</span></span><h3>رف الخياطة (٦ لفّات)</h3><p class="pc__price"><b>٦٤٠ ر.س</b></p></a><a class="pc" href="product.html?p=3"><span class="pc__img ib-swatch"><img src="products/04-indigo-bundle.jpg" alt="باقة النيلي (٥ قطع)" loading="lazy"></span><span class="pc__meta"><span>شيبوري</span><span>١٠ مومّي</span></span><h3>باقة النيلي (٥ قطع)</h3><p class="pc__price"><b>٤٢٠ ر.س</b></p></a><a class="pc" href="product.html?p=4"><span class="pc__img ib-swatch"><img src="products/05-black-dragon.jpg" alt="حرير التنين الأسود" loading="lazy"></span><span class="pc__meta"><span>كينران</span><span>٢٢ مومّي</span></span><h3>حرير التنين الأسود</h3><p class="pc__price"><b>٧٨٠ ر.س</b></p></a><a class="pc" href="product.html?p=5"><span class="pc__img ib-swatch"><span class="tag">تخفيض</span><img src="products/06-gold-waves.jpg" alt="تطريز الأمواج الذهبية" loading="lazy"></span><span class="pc__meta"><span>تطريز يدوي</span><span>٢٠ مومّي</span></span><h3>تطريز الأمواج الذهبية</h3><p class="pc__price"><b>٩٩٠ ر.س</b> <s>١٬١٥٠ ر.س</s></p></a><a class="pc" href="product.html?p=6"><span class="pc__img ib-swatch"><img src="products/07-saffron-chirimen.jpg" alt="تشيريمن زعفراني" loading="lazy"></span><span class="pc__meta"><span>تشيريمن</span><span>١٥ مومّي</span></span><h3>تشيريمن زعفراني</h3><p class="pc__price"><b>٢٢٩ ر.س</b></p></a><a class="pc" href="product.html?p=7"><span class="pc__img ib-swatch"><span class="tag tag--out">نفدت الكمية</span><img src="products/08-colour-swatches.jpg" alt="عيّنات الألوان (٧ قطع)" loading="lazy"></span><span class="pc__meta"><span>متنوع</span><span>١٢ مومّي</span></span><h3>عيّنات الألوان (٧ قطع)</h3><p class="pc__price"><b>١٤٩ ر.س</b></p></a></div></div></section>
+<section section-id="ibrisam-craft" class="ibrisam ib-craft">
+  <div class="theme-container ib-craft__grid">
+    <div class="ib-craft__photos">
+      <figure class="ib-swatch ib-craft__big"><img src="photos/craft-1.jpg" alt="" width="600" height="750" loading="lazy" /></figure>
+      <figure class="ib-swatch ib-craft__small"><img src="photos/craft-4.jpg" alt="" width="480" height="600" loading="lazy" /></figure>
+    </div>
+    <div class="ib-craft__text">
+      <span class="ib-kicker">من اليد لليد</span>
+      <h2 class="ib-title">كل قطعة تمر على أربع أيادي</h2>
+      <p class="ib-lead">ما نبيع شي ما لمسناه. هذي رحلة كل قطعة قبل ما توصلك.</p>
+      <ol class="ib-steps">
+        
+        
+          
+          <li><span class="ib-steps__no">١</span><div><b>نختار</b><p>من أسواق المعابد وخزائن العائلات في كيوتو، قطعة قطعة.</p></div></li>
+        
+          
+          <li><span class="ib-steps__no">٢</span><div><b>نفحص</b><p>تحت ضوء النهار: البقع، الخيوط، ولمعة الحرير.</p></div></li>
+        
+          
+          <li><span class="ib-steps__no">٣</span><div><b>نبخّر</b><p>تنظيف بالبخار بدون مواد قاسية، يحافظ على الصبغة.</p></div></li>
+        
+          
+          <li><span class="ib-steps__no">٤</span><div><b>نلف</b><p>على ورق تاتوشي ياباني داخل صندوق قماش.</p></div></li>
+        
+      </ol>
+      <a class="ib-btn ib-btn--light" href="/pages/about">قصتنا</a>
+    </div>
+  </div>
+</section><footer><div class="theme-container"><div><img src="assets/images/ibrisam/logo-light.svg" alt=""><p>حرير ياباني عتيق بالمتر وبالقطعة، نقول لك موسمه وملمسه وعنايته.</p></div><div><h4>المتجر</h4><ul><li>حرير بالمتر</li><li>قطع عتيقة</li><li>باقات للحرفيين</li></ul></div><div><h4>المساعدة</h4><ul><li>دليل الأقمشة</li><li>تقويم الموسم</li><li>الشحن والاستبدال</li></ul></div><p class="legal">متجر تجريبي لثيم إبريسم من TITHEMI. المنتجات والأسعار للعرض فقط، والصور من Unsplash (رخصة Unsplash) للعرض فقط.</p></div></footer></body></html>
