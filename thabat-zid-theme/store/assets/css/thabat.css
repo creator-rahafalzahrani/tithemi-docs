@@ -1,0 +1,145 @@
+/*
+ * Thabat (ثَبات): balance boards as a cinematic dark luxury store (library family V, calm / luxury).
+ * Night and graphite grounds, bone text, one brass accent drawn as hairlines and a round mark. Dramatic dark photos,
+ * letterbox bars, fanned panels like a film strip, a top-down stance drawing with brass measure lines.
+ * No brown in the palette. Display: Vazirmatn Thin / ExtraLight (huge hairline words). Text: IBM Plex Sans Arabic.
+ */
+:root {
+  --thabat-night: #0D0E10;
+  --thabat-graphite: #17191D;
+  --thabat-graphite-2: #202328;
+  --thabat-bone: #ECE7DD;
+  --thabat-brass: #C9AE74;
+  --thabat-smoke: #9A9EA6;
+  --thabat-rule: rgba(236, 231, 221, .16);
+  --thabat-display: 'Vazirmatn', var(--font-family, sans-serif), sans-serif;
+  --thabat-text: 'IBM Plex Sans Arabic', var(--font-family, sans-serif), sans-serif;
+}
+.thabat {
+  position: relative; overflow: hidden; color: var(--thabat-bone); background: var(--thabat-night);
+  font-family: var(--thabat-text); font-size: 1.0625rem; font-weight: 300; line-height: 1.85;
+  padding-block: clamp(3.5rem, 8vw, 7.5rem);
+}
+.thabat *, .thabat *::before, .thabat *::after { box-sizing: border-box; }
+.thabat img { display: block; max-width: 100%; }
+.thabat-kicker { display: inline-flex; align-items: center; gap: .75rem; font-size: .8125rem; font-weight: 500; color: var(--thabat-brass); }
+.thabat-kicker::before { content: ''; inline-size: 2.25rem; block-size: 1px; background: currentColor; }
+.thabat-title { font-family: var(--thabat-display); font-weight: 200; font-size: clamp(2.2rem, 4.4vw, 3.9rem); line-height: 1.3; margin: .6rem 0 0; color: var(--thabat-bone); }
+.thabat-lead { color: var(--thabat-smoke); line-height: 1.95; margin: 1rem 0 0; max-width: 34rem; }
+.thabat-head { display: grid; justify-items: start; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.thabat-head--row { grid-template-columns: auto 1fr; align-items: end; gap: 1rem 3rem; }
+.thabat-head--row > div { display: grid; justify-items: start; }
+.thabat-head--row .thabat-lead { justify-self: end; max-width: 26rem; }
+.thabat-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; margin-top: 2rem; }
+.thabat-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .6rem 2.4rem;
+  border: 1px solid var(--thabat-brass); color: var(--thabat-bone); background: transparent; text-decoration: none;
+  font-weight: 500; font-size: 1rem; transition: background .25s, color .25s;
+}
+.thabat-btn:hover { background: var(--thabat-brass); color: var(--thabat-night); }
+.thabat-link { color: var(--thabat-bone); text-decoration: none; border-bottom: 1px solid var(--thabat-brass); padding-bottom: 3px; font-weight: 400; }
+.thabat-link:hover { color: var(--thabat-brass); }
+.thabat-btn:focus-visible, .thabat-link:focus-visible, .thabat-fan__link:focus-visible, .thabat-range input:focus-visible { outline: 1px solid var(--thabat-brass); outline-offset: 4px; }
+.thabat-note { font-size: .8125rem; color: var(--thabat-smoke); margin: 1rem 0 0; line-height: 1.8; }
+
+/* ------------------------------------------------------------------ hero */
+.thabat-hero { padding: 0; }
+.thabat-hero__stage {
+  position: relative; min-block-size: clamp(36rem, 62vw, 54rem); display: flex; align-items: flex-end;
+  border-block: clamp(1.25rem, 3vw, 2.75rem) solid #000; background: var(--thabat-graphite);
+}
+.thabat-hero__stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(13, 14, 16, .1) 0%, rgba(13, 14, 16, .78) 100%), linear-gradient(180deg, rgba(13, 14, 16, 0) 40%, rgba(13, 14, 16, .7) 100%); pointer-events: none; }
+[dir='ltr'] .thabat-hero__stage::after { background: linear-gradient(270deg, rgba(13, 14, 16, .1) 0%, rgba(13, 14, 16, .78) 100%), linear-gradient(180deg, rgba(13, 14, 16, 0) 40%, rgba(13, 14, 16, .7) 100%); }
+.thabat-hero__stage.is-plain { background: radial-gradient(circle at 30% 40%, #2A2D33, var(--thabat-night)); }
+.thabat-hero__bg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+.thabat-hero__word {
+  position: absolute; z-index: 1; inset-inline-end: 4%; inset-block-start: 8%; pointer-events: none; white-space: nowrap;
+  font-family: var(--thabat-display); font-weight: 100; font-size: clamp(8rem, 24vw, 22rem); line-height: 1; color: rgba(236, 231, 221, .2);
+}
+.thabat-hero__grid { position: relative; z-index: 2; inline-size: 100%; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 2rem; padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.thabat-hero__text { display: grid; justify-items: start; max-width: 38rem; }
+.thabat-hero__mark { inline-size: 3.5rem; block-size: 3.5rem; margin-bottom: 1.25rem; }
+.thabat-hero__title { font-family: var(--thabat-display); font-weight: 200; font-size: clamp(2.6rem, 5.2vw, 4.8rem); line-height: 1.25; margin: .7rem 0 0; color: var(--thabat-bone); }
+.thabat-hero .thabat-lead { color: rgba(236, 231, 221, .78); }
+.thabat-hero__cap { display: flex; align-items: center; gap: .75rem; margin: 0; font-size: .8125rem; color: var(--thabat-smoke); writing-mode: horizontal-tb; }
+.thabat-hero__cap span { inline-size: .5rem; block-size: .5rem; border-radius: 50%; background: var(--thabat-brass); }
+
+/* ------------------------------------------------------------------ fanned collection */
+.thabat-col { background: var(--thabat-night); }
+.thabat-fan { list-style: none; margin: 0; padding: 0; display: flex; gap: .6rem; block-size: clamp(26rem, 44vw, 36rem); }
+.thabat-fan__panel { flex: 1 1 0; min-inline-size: 0; transition: flex-grow .6s cubic-bezier(.2, .7, .2, 1); }
+.thabat-fan__panel.is-open { flex-grow: 4.2; }
+.thabat-fan__link { position: relative; display: block; block-size: 100%; overflow: hidden; color: var(--thabat-bone); text-decoration: none; background: var(--thabat-graphite); }
+.thabat-fan__link img { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; height: 100%; object-fit: cover; filter: brightness(.55) saturate(.8); transition: filter .6s, transform 1.2s; }
+.thabat-fan__panel.is-open img { filter: brightness(.85) saturate(.9); transform: scale(1.03); }
+.thabat-fan__link::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13, 14, 16, 0) 45%, rgba(13, 14, 16, .85) 100%); }
+.thabat-fan__no { position: absolute; z-index: 1; inset-block-start: 1.1rem; inset-inline-start: 1.1rem; font-size: .8125rem; color: var(--thabat-brass); border-top: 1px solid var(--thabat-brass); padding-top: .35rem; }
+.thabat-fan__info { position: absolute; z-index: 1; inset-inline: 1.4rem; inset-block-end: 1.4rem; display: grid; gap: .15rem; opacity: 0; transform: translateY(.75rem); transition: opacity .4s .15s, transform .5s .15s; }
+.thabat-fan__panel.is-open .thabat-fan__info { opacity: 1; transform: none; }
+.thabat-fan__info b { font-family: var(--thabat-display); font-weight: 200; font-size: clamp(1.9rem, 3vw, 2.8rem); line-height: 1.2; }
+.thabat-fan__info small { font-size: .875rem; color: var(--thabat-brass); }
+.thabat-fan__info em { font-style: normal; font-size: .9375rem; color: var(--thabat-smoke); }
+
+/* ------------------------------------------------------------------ stance fit (the tool) */
+.thabat-st { background: var(--thabat-graphite); }
+.thabat-st__grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.thabat-range { display: grid; grid-template-columns: 1fr auto; gap: .4rem 1rem; align-items: baseline; padding-block: 1rem; border-top: 1px solid var(--thabat-rule); }
+.thabat-range span { font-size: .9375rem; color: var(--thabat-smoke); }
+.thabat-range output { font-family: var(--thabat-display); font-weight: 200; font-size: 2rem; line-height: 1.2; color: var(--thabat-bone); }
+.thabat-range input { grid-column: 1 / -1; inline-size: 100%; accent-color: var(--thabat-brass); block-size: 1.75rem; cursor: pointer; }
+.thabat-st__facts { display: grid; grid-template-columns: 1fr 1fr; margin: 1rem 0 0; border-top: 1px solid var(--thabat-rule); }
+.thabat-st__facts div { padding: 1rem 0 0; display: grid; gap: .1rem; }
+.thabat-st__facts div + div { border-inline-start: 1px solid var(--thabat-rule); padding-inline-start: 1.5rem; }
+.thabat-st__facts dt { font-size: .8125rem; color: var(--thabat-smoke); }
+.thabat-st__facts dd { margin: 0; font-family: var(--thabat-display); font-weight: 200; font-size: clamp(2.4rem, 4vw, 3.4rem); line-height: 1.15; color: var(--thabat-brass); }
+.thabat-st__panel { background: var(--thabat-night); border: 1px solid var(--thabat-rule); padding: clamp(1.25rem, 3vw, 2.5rem); }
+.thabat-st__draw { inline-size: 100%; block-size: auto; display: block; margin-bottom: 1.25rem; }
+.thabat-st__deck { fill: var(--thabat-graphite-2); stroke: var(--thabat-brass); stroke-width: 1; transition: x .4s, width .4s; }
+.thabat-st__axis { stroke: var(--thabat-rule); stroke-dasharray: 3 5; }
+.thabat-st__foot rect { fill: none; stroke: var(--thabat-bone); stroke-width: 1.2; }
+.thabat-st__foot { transition: transform .4s; }
+.thabat-st__dim { stroke: var(--thabat-brass); stroke-width: 1; marker-start: none; }
+.thabat-st__dimt { fill: var(--thabat-brass); font-family: var(--thabat-text); font-size: 13px; }
+.thabat-st__boards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--thabat-rule); }
+.thabat-st__board { display: grid; gap: .1rem; padding: .9rem .5rem .6rem; border-bottom: 1px solid transparent; color: var(--thabat-smoke); transition: color .3s, border-color .3s; }
+.thabat-st__board b { font-weight: 400; color: inherit; }
+.thabat-st__board span, .thabat-st__board small { font-size: .8125rem; }
+.thabat-st__board.is-on { color: var(--thabat-bone); border-bottom-color: var(--thabat-brass); }
+.thabat-st__board.is-on b { color: var(--thabat-brass); }
+.thabat-st__pick { margin: 1.25rem 0 0; display: flex; align-items: baseline; gap: .75rem; }
+.thabat-st__pick span { font-size: .875rem; color: var(--thabat-smoke); }
+.thabat-st__pick b { font-family: var(--thabat-display); font-weight: 200; font-size: 2.2rem; color: var(--thabat-bone); }
+.thabat-st__over { margin: .25rem 0 0; font-size: .875rem; color: var(--thabat-brass); }
+.thabat-st__go { margin-top: 1.25rem; }
+
+/* ------------------------------------------------------------------ craft */
+.thabat-craft { background: var(--thabat-night); }
+.thabat-craft__grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.thabat-craft__photos { position: relative; display: grid; grid-template-columns: repeat(6, 1fr); align-items: end; }
+.thabat-craft__photos figure { margin: 0; }
+.thabat-craft__tall { grid-column: 1 / span 4; grid-row: 1; }
+.thabat-craft__tall img { aspect-ratio: 4 / 5; inline-size: 100%; height: auto; object-fit: cover; }
+.thabat-craft__tall figcaption { font-size: .8125rem; color: var(--thabat-smoke); padding-top: .6rem; }
+.thabat-craft__wide { grid-column: 4 / span 3; grid-row: 1; margin-block-end: 18% !important; border: .5rem solid var(--thabat-night); position: relative; z-index: 1; }
+.thabat-craft__wide img { aspect-ratio: 4 / 3; inline-size: 100%; height: auto; object-fit: cover; }
+.thabat-quote { font-family: var(--thabat-display); font-weight: 100; font-size: clamp(1.7rem, 2.8vw, 2.4rem); line-height: 1.5; margin: 1.5rem 0; padding-inline-start: 1.25rem; border-inline-start: 1px solid var(--thabat-brass); color: var(--thabat-bone); }
+.thabat-steps { list-style: none; margin: 0 0 1.75rem; padding: 0; }
+.thabat-steps li { display: grid; grid-template-columns: 3rem 1fr; gap: 1rem; padding-block: 1rem; border-top: 1px solid var(--thabat-rule); }
+.thabat-steps b { color: var(--thabat-brass); font-weight: 400; font-size: .875rem; }
+
+@media (max-width: 900px) {
+  .thabat-st__grid, .thabat-craft__grid, .thabat-head--row { grid-template-columns: 1fr; }
+  .thabat-head--row .thabat-lead { justify-self: start; }
+  .thabat-hero__grid { grid-template-columns: 1fr; }
+  .thabat-fan { flex-direction: column; block-size: auto; }
+  .thabat-fan__panel { flex: none; block-size: 5rem; transition: block-size .5s; }
+  .thabat-fan__panel.is-open { block-size: 26rem; }
+}
+@media (max-width: 560px) {
+  .thabat-st__boards { grid-template-columns: repeat(2, 1fr); }
+  .thabat-st__facts { grid-template-columns: 1fr; }
+  .thabat-st__facts div + div { border-inline-start: 0; padding-inline-start: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .thabat-fan__panel, .thabat-fan__link img, .thabat-fan__info, .thabat-st__deck, .thabat-st__foot { transition: none; }
+}
