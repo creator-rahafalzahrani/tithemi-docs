@@ -5,7 +5,7 @@ All demo photos are from Unsplash under the Unsplash License (free for commercia
 | Use | Photographer | Unsplash photo |
 |---|---|---|
 | adj-1 (beige knitted mat) | la crafter | https://unsplash.com/photos/1543334270-24bb46642afe |
-| adj-2 (beige linen texture) | Annie Spratt | https://unsplash.com/photos/1528458909336-e7a0adfed0a5 |
+| adj-2 (hands cotton bolls) | Edhem SESE | https://unsplash.com/photos/1770122985572-ca890ef5ecf3 |
 | adj-3 (white textile lot) | Ethan Bodnar | https://unsplash.com/photos/1534639077088-d702bcf685e7 |
 | adj-4 (white textile on table) | Rue S | https://unsplash.com/photos/1594734415578-00fc9540929b |
 | age-1 (child purple dress meadow) | Den Mirov | https://unsplash.com/photos/1790726633997-9a8919067203 |
