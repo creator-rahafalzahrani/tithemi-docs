@@ -15,8 +15,8 @@ Rahaf's rule (16 Dec): only sharp, high-resolution photos, never the same photo 
 
 | slot | photo | photographer | source size |
 |---|---|---|---|
-| tf-hero-1 | [photo-1739829417987-28d43f9a6b49](https://images.unsplash.com/photo-1739829417987-28d43f9a6b49) | Abdul Raheem Kannath | 4672×7008 |
-| tf-hero-2 | [photo-1682195721373-93bf6c181938](https://images.unsplash.com/photo-1682195721373-93bf6c181938) | Mouaadh Tobok | 3840×5760 |
+| tf-hero-1 | [photo-1680835099030-9c7532f744f1](https://images.unsplash.com/photo-1680835099030-9c7532f744f1) | Arawark chen | 6048×4024 |
+| tf-hero-2 | [photo-1762605135012-56a59a059e60](https://images.unsplash.com/photo-1762605135012-56a59a059e60) | Mina Rad | 4931×7214 |
 | tf-hero-3 | [photo-1651085349238-75cac5c9258b](https://images.unsplash.com/photo-1651085349238-75cac5c9258b) | Andrew Kliatskyi | 2160×3840 |
 | tf-sizer | [photo-1728487235101-664d87965931](https://images.unsplash.com/photo-1728487235101-664d87965931) | Abdul Raheem Kannath | 5760×8640 |
 | tf-fab-crepe | [photo-1581362716668-90cdec6b4882](https://images.unsplash.com/photo-1581362716668-90cdec6b4882) | Mathias Reding | 3456×5184 |
