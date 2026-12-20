@@ -13,7 +13,6 @@ All demo photos are from Unsplash under the Unsplash License (free for commercia
 | stance (silhouette standing at sunset) | Gustavo Torres | https://unsplash.com/photos/1541757089-bc55ff4d0fec |
 | craft-1 (stack of wooden boards 2) | LUCIA LU | https://unsplash.com/photos/1690768162439-7ca7a1813038 |
 | craft-2 (stack of wooden boards) | Tim Meyer | https://unsplash.com/photos/1700973408133-b45276ec8feb |
-| night (full moon over ocean) | Gabriel Tovar | https://unsplash.com/photos/1593923416234-c99746aff9c8 |
 | p01 (black skateboard on concrete) | insung yoon | https://unsplash.com/photos/1615743029595-36815c8afd33 |
 | p02 (black skateboard on concrete 2) | krzhck | https://unsplash.com/photos/1622318543997-b79fa073ef97 |
 | p03 (skateboard on concrete) | Pia Kamp | https://unsplash.com/photos/1616667870981-b0550584498a |

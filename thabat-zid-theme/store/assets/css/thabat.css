@@ -82,6 +82,8 @@
 
 /* ------------------------------------------------------------------ stance fit (the tool) */
 .thabat-st { background: var(--thabat-graphite); }
+.thabat-st__bg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; opacity: .16; filter: grayscale(.4); pointer-events: none; }
+.thabat-st > .theme-container { position: relative; z-index: 1; }
 .thabat-st__grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
 .thabat-range { display: grid; grid-template-columns: 1fr auto; gap: .4rem 1rem; align-items: baseline; padding-block: 1rem; border-top: 1px solid var(--thabat-rule); }
 .thabat-range span { font-size: .9375rem; color: var(--thabat-smoke); }
