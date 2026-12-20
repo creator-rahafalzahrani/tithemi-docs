@@ -15,7 +15,7 @@ Rahaf's rule (16 Dec): only sharp, high-resolution photos, never the same photo 
 
 | slot | photo | photographer | source size |
 |---|---|---|---|
-| tf-hero-1 | [photo-1741635622071-0906bff17f4a](https://images.unsplash.com/photo-1741635622071-0906bff17f4a) | Abdul Raheem Kannath | full res, cropped below the chin, darker grade |
+| tf-hero-1 | [photo-1651085349238-75cac5c9258b](https://images.unsplash.com/photo-1651085349238-75cac5c9258b) | Andrew Kliatskyi | 2160×3840 (black fabric, was tf-hero-3) |
 | tf-hero-2 | [photo-1750190321721-422ce93c152d](https://images.unsplash.com/photo-1750190321721-422ce93c152d) | Abdul Raheem Kannath | full res, cropped below the chin, darker grade |
 | tf-hero-3 | [photo-1728487235905-0d7b1f2e4b44](https://images.unsplash.com/photo-1728487235905-0d7b1f2e4b44) | Abdul Raheem Kannath | full res, cropped below the chin, darker grade |
 | tf-sizer | [photo-1728487235101-664d87965931](https://images.unsplash.com/photo-1728487235101-664d87965931) | Abdul Raheem Kannath | 5760×8640 |
