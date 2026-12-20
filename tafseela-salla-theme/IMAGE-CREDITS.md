@@ -15,9 +15,9 @@ Rahaf's rule (16 Dec): only sharp, high-resolution photos, never the same photo 
 
 | slot | photo | photographer | source size |
 |---|---|---|---|
-| tf-hero-1 | [photo-1739829417987-28d43f9a6b49](https://images.unsplash.com/photo-1739829417987-28d43f9a6b49) | Abdul Raheem Kannath | 4672×7008 |
-| tf-hero-2 | [photo-1682195721373-93bf6c181938](https://images.unsplash.com/photo-1682195721373-93bf6c181938) | Mouaadh Tobok | 3840×5760 |
-| tf-hero-3 | [photo-1651085349238-75cac5c9258b](https://images.unsplash.com/photo-1651085349238-75cac5c9258b) | Andrew Kliatskyi | 2160×3840 |
+| tf-hero-1 | [photo-1651085349238-75cac5c9258b](https://images.unsplash.com/photo-1651085349238-75cac5c9258b) | Andrew Kliatskyi | 2160×3840 (black fabric, was tf-hero-3) |
+| tf-hero-2 | [photo-1750190321721-422ce93c152d](https://images.unsplash.com/photo-1750190321721-422ce93c152d) | Abdul Raheem Kannath | cut out (rembg) and composited on a generated dark studio backdrop (arch, warm key light, haze, grain) |
+| tf-hero-3 | [photo-1728487235905-0d7b1f2e4b44](https://images.unsplash.com/photo-1728487235905-0d7b1f2e4b44) | Abdul Raheem Kannath | cut out (rembg) and composited on a generated dark studio backdrop (arch, warm key light, haze, grain) |
 | tf-sizer | [photo-1728487235101-664d87965931](https://images.unsplash.com/photo-1728487235101-664d87965931) | Abdul Raheem Kannath | 5760×8640 |
 | tf-fab-crepe | [photo-1581362716668-90cdec6b4882](https://images.unsplash.com/photo-1581362716668-90cdec6b4882) | Mathias Reding | 3456×5184 |
 | tf-fab-nida | [photo-1686175600613-2093947b8639](https://images.unsplash.com/photo-1686175600613-2093947b8639) | Kateryna Hliznitsova | 4016×6016 |
