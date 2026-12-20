@@ -27,4 +27,4 @@
 | gf-note3 | stack folded sweaters | Katya Azimova | https://unsplash.com/photos/1760013531865-89ff324f83a6 (images.unsplash.com/photo-1760013531865-89ff324f83a6) |
 | gf-note4 | bedroom lamp | Franco Debartolo | https://unsplash.com/photos/1774578342100-f779e988c83d (images.unsplash.com/photo-1774578342100-f779e988c83d) |
 | gf-note5 | white bed linen door | Isaac Martin | https://unsplash.com/photos/1612152605347-f93296cb657d (images.unsplash.com/photo-1612152605347-f93296cb657d) |
-| gf-family | girl pink shirt plush | Gail Adams-Arnold | https://unsplash.com/photos/1603883436429-19509bedae92 (images.unsplash.com/photo-1603883436429-19509bedae92) |
+| gf-family | cream pajamas black trim hanging (neck label blurred) | otabek xatipov | https://unsplash.com/photos/1768696083097-600943ad9d05 (images.unsplash.com/photo-1768696083097-600943ad9d05) |
