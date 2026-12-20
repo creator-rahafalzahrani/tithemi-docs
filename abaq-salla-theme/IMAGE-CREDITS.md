@@ -33,3 +33,4 @@ All photos from Unsplash (Unsplash License: free for commercial use, no attribut
 | store/products/12-dahn-alanbar.jpg (1200x1500) | https://images.unsplash.com/photo-1738414808975-201966230c59 | Mohamed Fareed |
 
 Word-mark: lettered from Ruwudu Bold outlines (SIL Open Font License, SIL International) + hand-drawn smoke line; original to Abaq.
+| store/photos/hero/bottle.webp (800x1832, cut-out of the same photo as hero-photo.jpg) | https://images.unsplash.com/photo-1716857591457-7d7fa45199c6 | Masoud Nikookalam |
