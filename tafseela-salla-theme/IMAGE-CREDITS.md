@@ -15,9 +15,9 @@ Rahaf's rule (16 Dec): only sharp, high-resolution photos, never the same photo 
 
 | slot | photo | photographer | source size |
 |---|---|---|---|
-| tf-hero-1 | [photo-1680835099030-9c7532f744f1](https://images.unsplash.com/photo-1680835099030-9c7532f744f1) | Arawark chen | 6048×4024 |
-| tf-hero-2 | [photo-1762605135012-56a59a059e60](https://images.unsplash.com/photo-1762605135012-56a59a059e60) | Mina Rad | 4931×7214 |
-| tf-hero-3 | [photo-1651085349238-75cac5c9258b](https://images.unsplash.com/photo-1651085349238-75cac5c9258b) | Andrew Kliatskyi | 2160×3840 |
+| tf-hero-1 | [photo-1741635622071-0906bff17f4a](https://images.unsplash.com/photo-1741635622071-0906bff17f4a) | Abdul Raheem Kannath | full res, cropped below the chin, darker grade |
+| tf-hero-2 | [photo-1750190321721-422ce93c152d](https://images.unsplash.com/photo-1750190321721-422ce93c152d) | Abdul Raheem Kannath | full res, cropped below the chin, darker grade |
+| tf-hero-3 | [photo-1728487235905-0d7b1f2e4b44](https://images.unsplash.com/photo-1728487235905-0d7b1f2e4b44) | Abdul Raheem Kannath | full res, cropped below the chin, darker grade |
 | tf-sizer | [photo-1728487235101-664d87965931](https://images.unsplash.com/photo-1728487235101-664d87965931) | Abdul Raheem Kannath | 5760×8640 |
 | tf-fab-crepe | [photo-1581362716668-90cdec6b4882](https://images.unsplash.com/photo-1581362716668-90cdec6b4882) | Mathias Reding | 3456×5184 |
 | tf-fab-nida | [photo-1686175600613-2093947b8639](https://images.unsplash.com/photo-1686175600613-2093947b8639) | Kateryna Hliznitsova | 4016×6016 |
