@@ -1,0 +1,116 @@
+/*
+ * Wabar (وَبَر, soft fur): pet supplies store as a warm retro corner shop (library family L, retro-warm).
+ * Cream paper, chocolate ink, tomato / mustard / teal, arches and round stickers with thick outlines.
+ * Jomhuria for big signage type, Almarai for text. Logical properties only (RTL first).
+ */
+:root {
+  --wb-cream: #F5E9D3;
+  --wb-paper: #FBF4E6;
+  --wb-ink: #3A2418;
+  --wb-tomato: #D9472B;
+  --wb-mustard: #E9A93A;
+  --wb-teal: #2E6B66;
+  --wb-soft: #7A5E4C;
+  --wb-display: 'Jomhuria', var(--font-family, serif), serif;
+  --wb-font: 'Almarai', var(--font-family, sans-serif), sans-serif;
+}
+.wabar { background: var(--wb-cream); color: var(--wb-ink); font-family: var(--wb-font); padding-block: clamp(4rem, 8vw, 7.5rem); position: relative; overflow: hidden; }
+.wabar *, .wabar *::before, .wabar *::after { box-sizing: border-box; }
+.wabar img { display: block; max-width: 100%; }
+.wabar ul, .wabar ol { list-style: none; margin: 0; padding: 0; }
+.wabar h1, .wabar h2, .wabar h3, .wabar p, .wabar figure, .wabar dl, .wabar dd { margin: 0; }
+.wabar a { color: inherit; text-decoration: none; }
+.wabar :focus-visible { outline: 3px solid var(--wb-teal); outline-offset: 3px; }
+.wb-kicker { display: inline-block; font-weight: 800; font-size: .95rem; color: var(--wb-tomato); border: 2px solid currentColor; border-radius: 99px; padding: .35rem 1rem; margin-bottom: 1.25rem !important; }
+.wb-title { font-family: var(--wb-display); font-weight: 400; font-size: clamp(4rem, 8vw, 7.5rem); line-height: .8; }
+.wb-lead { font-size: clamp(1.02rem, 1.2vw, 1.15rem); line-height: 1.95; max-width: 32rem; margin-top: 1.25rem !important; color: var(--wb-soft); }
+.wb-note { font-size: .85rem; line-height: 1.8; color: var(--wb-soft); margin-top: 1.25rem !important; }
+.wb-head { text-align: center; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+.wb-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.wb-btn { display: inline-flex; align-items: center; justify-content: center; min-block-size: 3.4rem; padding: .6rem 1.8rem; border-radius: 99px; background: var(--wb-tomato); color: var(--wb-paper); font-weight: 800; font-size: 1.02rem; border: 2px solid var(--wb-ink); box-shadow: 0 4px 0 var(--wb-ink); transition: transform .15s, box-shadow .15s; }
+.wb-btn:hover { transform: translateY(2px); box-shadow: 0 2px 0 var(--wb-ink); }
+.wb-btn--ghost { background: var(--wb-paper); color: var(--wb-ink); }
+.wb-arch { border-radius: 999px 999px 24px 24px; overflow: hidden; border: 3px solid var(--wb-ink); background: var(--wb-paper); aspect-ratio: 4 / 5; }
+.wb-arch img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+.wb-sr { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* hero */
+.wb-hero { padding-block: clamp(2.5rem, 5vw, 4.5rem) 0; }
+.wb-hero__grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block-end: clamp(3rem, 5vw, 4.5rem); }
+.wb-hero__title { font-family: var(--wb-display); font-weight: 400; font-size: clamp(5.5rem, 12.5vw, 12rem); line-height: .72; color: var(--wb-ink); }
+.wb-hero__photo { position: relative; }
+.wb-hero__photo .wb-arch { background: #fff; }
+.wb-sticker { position: absolute; inset-inline-end: -1.5rem; inset-block-start: 12%; inline-size: 9.5rem; aspect-ratio: 1; border-radius: 50%; background: var(--wb-mustard); border: 3px solid var(--wb-ink); display: grid; place-items: center; text-align: center; padding: 1rem; transform: rotate(-10deg); }
+.wb-sticker span { font-weight: 800; font-size: 1rem; line-height: 1.35; }
+.wb-marquee { background: var(--wb-tomato); color: var(--wb-paper); border-block: 3px solid var(--wb-ink); overflow: hidden; padding-block: .9rem; }
+.wb-marquee__track { display: flex; gap: 2.5rem; inline-size: max-content; animation: wb-move 40s linear infinite; }
+.wb-marquee span { font-family: var(--wb-display); font-size: 2.6rem; line-height: .8; display: inline-flex; align-items: center; gap: 2.5rem; white-space: nowrap; }
+.wb-marquee span::after { content: '✻'; font-family: var(--wb-font); font-size: 1.1rem; color: var(--wb-mustard); }
+@keyframes wb-move { to { transform: translateX(50%); } }
+@media (prefers-reduced-motion: reduce) { .wb-marquee__track { animation: none; } }
+
+/* portion */
+.wb-portion { background: var(--wb-paper); }
+.wb-portion__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.wb-q { margin-top: 1.75rem; }
+.wb-q__label { font-weight: 800; font-size: 1rem; margin-bottom: .7rem !important; display: flex; justify-content: space-between; align-items: baseline; }
+.wb-weight { font-family: var(--wb-display); font-size: 2.6rem; line-height: .6; color: var(--wb-tomato); }
+.wb-seg { display: inline-flex; flex-wrap: wrap; border: 2px solid var(--wb-ink); border-radius: 99px; padding: 4px; gap: 4px; background: var(--wb-cream); }
+.wb-seg button { font: inherit; font-weight: 700; font-size: 1rem; padding: .6rem 1.25rem; border-radius: 99px; border: 0; background: transparent; color: var(--wb-ink); cursor: pointer; }
+.wb-seg button[aria-pressed="true"] { background: var(--wb-ink); color: var(--wb-paper); }
+.wb-range { -webkit-appearance: none; appearance: none; inline-size: 100%; block-size: 14px; border-radius: 99px; background: var(--wb-cream); border: 2px solid var(--wb-ink); }
+.wb-range::-webkit-slider-thumb { -webkit-appearance: none; inline-size: 30px; block-size: 30px; border-radius: 50%; background: var(--wb-mustard); border: 3px solid var(--wb-ink); cursor: pointer; }
+.wb-range::-moz-range-thumb { inline-size: 26px; block-size: 26px; border-radius: 50%; background: var(--wb-mustard); border: 3px solid var(--wb-ink); cursor: pointer; }
+.wb-ticket { position: relative; background: var(--wb-cream); border: 3px solid var(--wb-ink); border-radius: 28px; padding: clamp(1.75rem, 3vw, 2.5rem); box-shadow: 8px 8px 0 var(--wb-teal); }
+.wb-ticket__img { position: absolute; inset-inline-end: -1.5rem; inset-block-start: -1.5rem; inline-size: 8.5rem; block-size: 8.5rem; border-radius: 50%; border: 3px solid var(--wb-ink); object-fit: cover; }
+.wb-ticket__label { font-weight: 800; font-size: .95rem; color: var(--wb-tomato); }
+.wb-ticket__big { display: flex; align-items: baseline; gap: .75rem; margin-block: .25rem 1rem !important; }
+.wb-ticket__big b { font-family: var(--wb-display); font-weight: 400; font-size: clamp(6rem, 11vw, 9.5rem); line-height: .7; }
+.wb-ticket__big span { font-weight: 800; font-size: 1.3rem; }
+.wb-ticket__rows { display: grid; grid-template-columns: 1fr 1fr; border-block: 2px dashed var(--wb-ink); margin-block-end: 1.25rem !important; }
+.wb-ticket__rows div { padding: .9rem 0; }
+.wb-ticket__rows div:nth-child(n+3) { border-top: 2px dashed rgba(58, 36, 24, .25); }
+.wb-ticket__rows dt { font-size: .85rem; color: var(--wb-soft); }
+.wb-ticket__rows dd { font-weight: 800; font-size: 1.15rem; margin-top: .2rem; }
+.wb-bags { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .6rem; margin-top: .7rem !important; }
+.wb-bags a { display: grid; gap: .15rem; padding: .85rem 1rem; border-radius: 18px; background: var(--wb-paper); border: 2px solid var(--wb-ink); transition: background .15s; }
+.wb-bags a:hover { background: var(--wb-mustard); }
+.wb-bags b { font-family: var(--wb-display); font-weight: 400; font-size: 2.6rem; line-height: .75; color: var(--wb-teal); }
+.wb-bags span { font-weight: 800; font-size: .95rem; }
+.wb-bags small { font-size: .78rem; color: var(--wb-soft); text-decoration: underline; }
+
+/* aisles */
+.wb-aisles__row { display: grid; grid-template-columns: repeat(6, 1fr); gap: clamp(1rem, 2vw, 2rem); }
+.wb-aisle a { display: grid; justify-items: center; gap: .9rem; text-align: center; }
+.wb-aisle__disc { display: block; inline-size: 100%; aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 3px solid var(--wb-ink); background: var(--wb-mustard); box-shadow: 0 6px 0 var(--wb-tomato); transition: transform .2s; }
+.wb-aisle__disc img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+.wb-aisle a:hover .wb-aisle__disc { transform: translateY(-6px) rotate(-3deg); }
+.wb-aisle--2 .wb-aisle__disc, .wb-aisle--5 .wb-aisle__disc { box-shadow: 0 6px 0 var(--wb-mustard); }
+.wb-aisle--3 .wb-aisle__disc, .wb-aisle--6 .wb-aisle__disc { box-shadow: 0 6px 0 var(--wb-teal); }
+.wb-aisle b { font-family: var(--wb-display); font-weight: 400; font-size: 2.5rem; line-height: .8; }
+
+/* story */
+.wb-story { background: var(--wb-mustard); }
+.wb-story .wb-kicker { color: var(--wb-ink); }
+.wb-story__grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.wb-promises { margin-top: 2rem !important; display: grid; gap: 1.5rem; }
+.wb-promises li { display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; align-items: start; }
+.wb-badge { display: grid; place-items: center; inline-size: 4rem; block-size: 4rem; border-radius: 50%; background: var(--wb-paper); border: 3px solid var(--wb-ink); font-family: var(--wb-display); font-weight: 400; font-size: 3rem; line-height: 1; padding-top: .2rem; }
+.wb-promises li:nth-child(2) .wb-badge { background: var(--wb-tomato); color: var(--wb-paper); }
+.wb-promises li:nth-child(3) .wb-badge { background: var(--wb-teal); color: var(--wb-paper); }
+.wb-promises h3 { font-family: var(--wb-display); font-weight: 400; font-size: 2.9rem; line-height: .8; }
+.wb-promises p { font-size: 1.02rem; line-height: 1.85; margin-top: .3rem !important; }
+
+@media (max-width: 1023px) {
+  .wb-hero__grid, .wb-portion__grid, .wb-story__grid { grid-template-columns: 1fr; }
+  .wb-hero__photo { max-inline-size: 26rem; margin-inline: auto; }
+  .wb-aisles__row { grid-template-columns: repeat(3, 1fr); row-gap: 2rem; }
+  .wb-story__photo { max-inline-size: 24rem; }
+}
+@media (max-width: 640px) {
+  .wb-sticker { inline-size: 7.5rem; inset-inline-end: -.5rem; }
+  .wb-sticker span { font-size: .85rem; }
+  .wb-ticket__img { inline-size: 6rem; block-size: 6rem; inset-inline-end: -.5rem; }
+  .wb-ticket { box-shadow: 5px 5px 0 var(--wb-teal); }
+  .wb-aisle b { font-size: 2rem; }
+}

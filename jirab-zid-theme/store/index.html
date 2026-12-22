@@ -1,0 +1,193 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>جراب | متجر إكسسوارات جوال تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zain:wght@400;700;800;900&display=swap"><style>:root{--d-bg:#F3F1EC;--d-ink:#141414;--d-muted:#5E5E5E;--d-accent:#3049FF;--d-accent-ink:#FFFFFF;--d-accent-text:#3049FF;--d-card:#FFFFFF;--d-card-line:0;--d-line:#DDD9D0;--d-shop:#F3F1EC;--d-top:#F3F1EC;--d-top-ink:#141414;--d-top-line:0;--d-foot:#141414;--d-foot-ink:#FFFFFF;--d-radius:28px;--d-tag-radius:99px;--d-btn-radius:99px;--d-gap:12px;--d-logo-h:40px;--d-foot-logo-h:52px;--d-display:'Zain', sans-serif;--d-display-w:900;--d-body:'Zain', sans-serif;--font-family:var(--d-body)}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--d-body);background:var(--d-bg);color:var(--d-ink);line-height:1.8;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}ul,ol{list-style:none}img{max-width:100%;display:block}button{font:inherit}
+.theme-container{max-width:1400px;margin-inline:auto;padding-inline:40px}
+.top{background:var(--d-top);color:var(--d-top-ink);position:sticky;top:0;z-index:20;border-bottom:var(--d-top-line)}.top .theme-container{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:78px}.top nav{display:flex;gap:30px;font-weight:600}.top nav a:hover{color:var(--d-accent)}.top .logo img{height:var(--d-logo-h);width:auto}.top .tools{display:flex;gap:22px;justify-content:end}
+.shop{padding-block:clamp(72px,8vw,128px);background:var(--d-shop)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--d-gap)}
+.pc{display:flex;flex-direction:column;background:var(--d-card);border-radius:var(--d-radius);overflow:hidden;padding-bottom:20px;border:var(--d-card-line)}.pc__img{position:relative;display:block;aspect-ratio:1;overflow:hidden;margin-bottom:14px}.pc__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.pc:hover .pc__img img{transform:scale(1.04)}
+.pc__meta,.pc h3,.pc__price{padding-inline:20px}.pc__meta{font-size:13px;color:var(--d-muted)}.pc h3{font-size:17px;line-height:1.6;font-weight:700}.pc__price{font-size:16px;color:var(--d-muted)}.pc__price b{color:var(--d-ink)}.pc__price s,.price s{color:var(--d-muted);font-size:14px;margin-inline-start:6px}
+.tag{position:absolute;top:14px;inset-inline-start:14px;background:var(--d-accent);color:var(--d-accent-ink);font-size:13px;font-weight:700;padding:3px 12px;z-index:3;border-radius:var(--d-tag-radius)}.tag--out{background:var(--d-ink);color:var(--d-bg)}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:3rem}.sh h2{font-family:var(--d-display);font-weight:var(--d-display-w);font-size:clamp(40px,5vw,72px);line-height:1.15}.sh a{font-weight:700;color:var(--d-accent-text)}
+footer{background:var(--d-foot);color:var(--d-foot-ink);padding-block:80px 30px}footer .theme-container{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}footer img{height:var(--d-foot-logo-h);width:auto;margin-bottom:18px}footer p{max-width:26rem;opacity:.85}footer h4{font-weight:700;font-size:17px;margin-bottom:8px}footer li{line-height:2.2;opacity:.85}footer .legal{grid-column:1/-1;max-width:none;border-top:1px solid currentColor;padding-top:20px;margin-top:20px;font-size:13px;opacity:.6}
+.pp{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px);padding-block:56px 110px;align-items:center}.pp__img{margin:0;aspect-ratio:4/5;border-radius:var(--d-radius);overflow:hidden}.pp__img img{width:100%;height:100%;object-fit:cover}
+.pp__info{display:flex;flex-direction:column;gap:18px}.crumbs{font-size:14px;color:var(--d-muted)}.pp h1{font-family:var(--d-display);font-weight:var(--d-display-w);font-size:clamp(40px,4.6vw,68px);line-height:1.2}.price{font-size:24px}
+.opt{display:flex;flex-direction:column;gap:10px;font-weight:700}.opt div{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1.5px solid var(--d-line);border-radius:var(--d-tag-radius);padding:9px 20px;background:transparent;cursor:pointer;color:var(--d-ink);font-weight:600}.chip[aria-checked=true]{border-color:var(--d-ink);background:var(--d-ink);color:var(--d-bg)}
+.buy{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:var(--d-btn-radius);background:var(--d-accent);color:var(--d-accent-ink);font-weight:800;font-size:17px}.buy--out{background:var(--d-line);color:var(--d-ink)}.more{font-weight:700;color:var(--d-accent-text);text-decoration:underline;text-underline-offset:.35em;align-self:start}
+.notes li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-block:12px;border-top:1px solid var(--d-line)}.notes span{color:var(--d-muted)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.top nav,.top .tools span:first-child{display:none}.top .theme-container{display:flex;justify-content:space-between}.pp{grid-template-columns:1fr}footer .theme-container{grid-template-columns:1fr}.theme-container{padding-inline:20px}.pc__meta,.pc h3,.pc__price{padding-inline:14px}.pc h3{font-size:15px}}.pc h3{font-weight:800;font-size:1.25rem}.pc__img{border-radius:28px;overflow:hidden}body{font-size:1.1rem}</style><link rel="stylesheet" href="assets/css/jirab.css"></head><body><header class="top"><div class="theme-container"><nav><a href="index.html#shop">المنتجات</a><a href="index.html#jirab-phone">جوالي</a><a href="index.html#jirab-tiles">الأقسام</a><a href="index.html#jirab-know">قبل لا تشتري</a></nav><a class="logo" href="index.html"><img src="assets/images/jirab/logo.svg" alt="جراب"></a><div class="tools"><span>بحث</span><span>السلة ٠</span></div></div></header>
+<section section-id="jirab-hero" class="jirab jb-hero">
+  <div class="theme-container jb-hero__grid">
+    <div class="jb-tile jb-tile--blue jb-hero__copy">
+      <p class="jb-kicker">إكسسوارات الجوال</p>
+      <h1 class="jb-hero__title">لجوالك، بالمقاس.</h1>
+      <p class="jb-lead">كفرات وشواحن وكيابل وسماعات. اختر جوالك مرة وحدة، ونعرض لك اللي يركب عليه بس.</p>
+      <div class="jb-actions">
+        <a class="jb-btn jb-btn--lime" href="#jirab-phone">اختر جوالك<i aria-hidden="true">←</i></a>
+        <a class="jb-link" href="#shop">كل المنتجات</a>
+      </div>
+    </div>
+    <figure class="jb-tile jb-tile--photo jb-hero__big">
+      <img src="assets/images/jirab/hero.webp" alt="لجوالك، بالمقاس." width="1400" height="1400" fetchpriority="high" />
+    </figure>
+    <a class="jb-tile jb-tile--photo jb-hero__small" href="/products?q=كفر">
+      <img src="assets/images/jirab/case.webp" alt="كفرات بتصاميم" width="900" height="900" loading="lazy" />
+      <span class="jb-pill">كفرات بتصاميم<i aria-hidden="true">←</i></span>
+    </a>
+    
+    <div class="jb-tile jb-tile--lime jb-hero__stat">
+      <b>٢٤</b><span>ساعة، ويطلع طلبك</span>
+    </div>
+    
+  </div>
+</section>
+
+
+
+
+
+<section section-id="jirab-phone" id="jirab-phone" class="jirab jb-phone">
+  <script type="application/json" data-phones>[["\u0622\u064a\u0641\u0648\u0646", "16 \u0628\u0631\u0648", "USB-C", "MagSafe", "30", "6.3"], ["\u0622\u064a\u0641\u0648\u0646", "16", "USB-C", "MagSafe", "25", "6.1"], ["\u0622\u064a\u0641\u0648\u0646", "15", "USB-C", "MagSafe", "20", "6.1"], ["\u0622\u064a\u0641\u0648\u0646", "14", "Lightning", "MagSafe", "20", "6.1"], ["\u0622\u064a\u0641\u0648\u0646", "13", "Lightning", "MagSafe", "20", "6.1"], ["\u0633\u0627\u0645\u0633\u0648\u0646\u062c", "\u062c\u0627\u0644\u0643\u0633\u064a S24 \u0623\u0644\u062a\u0631\u0627", "USB-C", "Qi", "45", "6.8"], ["\u0633\u0627\u0645\u0633\u0648\u0646\u062c", "\u062c\u0627\u0644\u0643\u0633\u064a S24", "USB-C", "Qi", "25", "6.2"], ["\u0633\u0627\u0645\u0633\u0648\u0646\u062c", "\u062c\u0627\u0644\u0643\u0633\u064a A55", "USB-C", "\u0644\u0627", "25", "6.6"], ["\u0634\u0627\u0648\u0645\u064a", "\u0631\u064a\u062f\u0645\u064a \u0646\u0648\u062a 13 \u0628\u0631\u0648", "USB-C", "\u0644\u0627", "67", "6.67"], ["\u0647\u0648\u0627\u0648\u064a", "\u0646\u0648\u0641\u0627 12 \u0628\u0631\u0648", "USB-C", "\u0644\u0627", "100", "6.76"]]</script>
+  <script type="application/json" data-shop>[["\u0643\u0641\u0631\u0627\u062a", "\u0643\u0641\u0631 {model}"], ["\u062d\u0645\u0627\u064a\u0629 \u0627\u0644\u0634\u0627\u0634\u0629", "\u062d\u0645\u0627\u064a\u0629 {model}"], ["\u0634\u0648\u0627\u062d\u0646", "\u0634\u0627\u062d\u0646 {watt} \u0648\u0627\u0637"], ["\u0643\u064a\u0627\u0628\u0644", "\u0643\u064a\u0628\u0644 {port}"]]</script>
+  <div class="theme-container jb-phone__grid">
+    <div class="jb-tile jb-tile--paper jb-phone__ask">
+      <p class="jb-kicker">جوالي</p>
+      <h2 class="jb-title">وش جوالك؟</h2>
+      <p class="jb-lead">اختر الشركة والموديل، ونقول لك وش يناسبه: المنفذ، أعلى شحن، الشحن اللاسلكي، وروابط للكفرات والشواحن اللي تركب عليه.</p>
+      <div class="jb-chips" data-k="brand" role="group"></div>
+      <div class="jb-chips jb-chips--models" data-k="model" role="group"></div>
+      <p class="jb-note">نحفظ جوالك في جهازك عشان تلقاه جاهز المرة الجاية.</p>
+    </div>
+    <div class="jb-phone__card" aria-live="polite">
+      <div class="jb-tile jb-tile--ink jb-phone__name"><span data-brand></span><b data-model></b></div>
+      <div class="jb-tile jb-fact jb-fact--1" data-fact="0"><span>المنفذ</span><b></b></div><div class="jb-tile jb-fact jb-fact--2" data-fact="1"><span>أعلى شحن</span><b></b></div><div class="jb-tile jb-fact jb-fact--3" data-fact="2"><span>الشحن اللاسلكي</span><b></b></div><div class="jb-tile jb-fact jb-fact--4" data-fact="3"><span>الشاشة</span><b></b></div>
+      <ul class="jb-shop"><li><a class="jb-tile" data-shop-i="0" href="/products">كفرات<i aria-hidden="true">←</i></a></li><li><a class="jb-tile" data-shop-i="1" href="/products">حماية الشاشة<i aria-hidden="true">←</i></a></li><li><a class="jb-tile" data-shop-i="2" href="/products">شواحن<i aria-hidden="true">←</i></a></li><li><a class="jb-tile" data-shop-i="3" href="/products">كيابل<i aria-hidden="true">←</i></a></li></ul>
+      <a class="jb-btn jb-btn--blue jb-btn--block" data-all href="/products">كل اللي يركب على جوالك<i aria-hidden="true">←</i></a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="jirab-phone"]');
+      if (!root) return;
+      var phones = JSON.parse(root.querySelector('[data-phones]').textContent || '[]');
+      var shop = JSON.parse(root.querySelector('[data-shop]').textContent || '[]');
+      if (!phones.length) return;
+      var ar = function (s) { return String(s).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }).replace(/\./g, '٫'); };
+      var nm = function (s) { return /[A-Za-z]/.test(s) ? s : ar(s); };
+      var no = function (v) { return !v || /^(لا|no|-)$/i.test(v); };
+      var uniq = function (a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); };
+      var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+      var saved = {}; try { saved = JSON.parse(localStorage.getItem('jirab-phone') || '{}'); } catch (e) {}
+      var state = { brand: null, model: null };
+      var box = function (k) { return root.querySelector('[data-k="' + k + '"]'); };
+      function chips(k, vals, cur) {
+        box(k).innerHTML = vals.map(function (v) { return '<button type="button" class="jb-chip" aria-pressed="' + (v === cur) + '" data-v="' + esc(v) + '">' + esc(nm(v)) + '</button>'; }).join('');
+      }
+      function pick(brand, model) {
+        var brands = uniq(phones.map(function (p) { return p[0]; }));
+        state.brand = brands.indexOf(brand) > -1 ? brand : brands[0];
+        var models = phones.filter(function (p) { return p[0] === state.brand; }).map(function (p) { return p[1]; });
+        state.model = models.indexOf(model) > -1 ? model : models[0];
+        chips('brand', brands, state.brand); chips('model', models, state.model); draw();
+      }
+      function draw() {
+        var p = phones.filter(function (x) { return x[0] === state.brand && x[1] === state.model; })[0]; if (!p) return;
+        root.querySelector('[data-brand]').textContent = p[0];
+        root.querySelector('[data-model]').textContent = nm(p[1]);
+        var facts = [p[2], ar(p[4]) + ' واط', no(p[3]) ? 'ما يدعم' : p[3], ar(p[5]) + ' إنش'];
+        root.querySelectorAll('[data-fact]').forEach(function (f, i) { f.querySelector('b').textContent = facts[i]; f.classList.toggle('is-off', i === 2 && no(p[3])); });
+        var q = function (t) { return '/products?q=' + encodeURIComponent(t.replace('{model}', p[1]).replace('{port}', p[2]).replace('{watt}', p[4]).trim()); };
+        root.querySelectorAll('[data-shop-i]').forEach(function (a) { var s = shop[+a.getAttribute('data-shop-i')]; if (s) a.href = q(s[1]); });
+        var all = root.querySelector('[data-all]'); if (all) all.href = q(p[1]);
+        try { localStorage.setItem('jirab-phone', JSON.stringify({ brand: p[0], model: p[1] })); } catch (e) {}
+      }
+      root.addEventListener('click', function (e) {
+        var b = e.target.closest('.jb-chip'); if (!b) return;
+        var k = b.parentNode.getAttribute('data-k'), v = b.getAttribute('data-v');
+        if (k === 'brand') pick(v, null); else { state.model = v; chips('model', phones.filter(function (p) { return p[0] === state.brand; }).map(function (p) { return p[1]; }), v); draw(); }
+      });
+      pick(saved.brand, saved.model);
+    })();
+  </script>
+</section><section class="shop" id="shop"><div class="theme-container"><div class="sh"><h2>الأكثر طلبًا</h2><a href="#shop">كل المنتجات</a></div><div class="grid"><a class="pc" href="product.html?p=0"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/01-marble-case.jpg" alt="كفر بنقشة رخام أزرق" loading="lazy"></span><span class="pc__meta">كفرات</span><h3>كفر بنقشة رخام أزرق</h3><p class="pc__price"><b>٥٩ ر.س</b> <s>٧٩ ر.س</s></p></a><a class="pc" href="product.html?p=1"><span class="pc__img"><img src="products/02-strap-case.jpg" alt="كفر شفاف بعلاقة وحلقة مغناطيسية" loading="lazy"></span><span class="pc__meta">كفرات</span><h3>كفر شفاف بعلاقة وحلقة مغناطيسية</h3><p class="pc__price"><b>١١٩ ر.س</b></p></a><a class="pc" href="product.html?p=2"><span class="pc__img"><img src="products/03-wood-pad.jpg" alt="قاعدة شحن لاسلكي من الجوز" loading="lazy"></span><span class="pc__meta">شحن لاسلكي</span><h3>قاعدة شحن لاسلكي من الجوز</h3><p class="pc__price"><b>١٤٩ ر.س</b></p></a><a class="pc" href="product.html?p=3"><span class="pc__img"><img src="products/04-navy-case.jpg" alt="كفر سيليكون ناعم كحلي" loading="lazy"></span><span class="pc__meta">كفرات</span><h3>كفر سيليكون ناعم كحلي</h3><p class="pc__price"><b>٨٩ ر.س</b></p></a><a class="pc" href="product.html?p=4"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/05-hdmi.jpg" alt="كيبل HDMI عالي السرعة ٢ متر" loading="lazy"></span><span class="pc__meta">كيابل</span><h3>كيبل HDMI عالي السرعة ٢ متر</h3><p class="pc__price"><b>٤٥ ر.س</b> <s>٥٩ ر.س</s></p></a><a class="pc" href="product.html?p=5"><span class="pc__img"><span class="tag tag--out">نفدت الكمية</span><img src="products/06-red-cable.jpg" alt="كيبل USB-A مسطح أحمر" loading="lazy"></span><span class="pc__meta">كيابل</span><h3>كيبل USB-A مسطح أحمر</h3><p class="pc__price"><b>٣٥ ر.س</b></p></a><a class="pc" href="product.html?p=6"><span class="pc__img"><img src="products/07-cable-trio.jpg" alt="طقم ٣ كيابل شحن" loading="lazy"></span><span class="pc__meta">كيابل</span><h3>طقم ٣ كيابل شحن</h3><p class="pc__price"><b>٦٩ ر.س</b></p></a><a class="pc" href="product.html?p=7"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/08-powerbank-20k.jpg" alt="باور بانك ٢٠ ألف بكيابل مدمجة" loading="lazy"></span><span class="pc__meta">باور بانك</span><h3>باور بانك ٢٠ ألف بكيابل مدمجة</h3><p class="pc__price"><b>١٣٩ ر.س</b> <s>١٦٩ ر.س</s></p></a></div></div></section>
+
+
+
+<section section-id="jirab-tiles" id="jirab-tiles" class="jirab jb-tiles">
+  <div class="theme-container">
+    <div class="jb-head"><p class="jb-kicker">الأقسام</p><h2 class="jb-title">كل شي في مربعه.</h2></div>
+    <ul class="jb-tiles__grid">
+      
+      <li class="jb-tiles__i jb-tiles__i--1">
+        <a class="jb-tile jb-tile--photo" href="/products?q=كفر">
+          <img src="photos/col-1.jpg" alt="كفرات" width="1000" height="1000" loading="lazy" />
+          <span class="jb-tiles__label"><b>كفرات</b><small>سيليكون، جلد، وشفاف.</small><i aria-hidden="true">←</i></span>
+        </a>
+      </li>
+      
+      <li class="jb-tiles__i jb-tiles__i--2">
+        <a class="jb-tile jb-tile--photo" href="/products?q=باور">
+          <img src="photos/col-2.jpg" alt="باور بانك" width="1000" height="1000" loading="lazy" />
+          <span class="jb-tiles__label"><b>باور بانك</b><small>من ١٠ آلاف إلى ٢٠ ألف ملي أمبير.</small><i aria-hidden="true">←</i></span>
+        </a>
+      </li>
+      
+      <li class="jb-tiles__i jb-tiles__i--3">
+        <a class="jb-tile jb-tile--photo" href="/products?q=سماعة">
+          <img src="photos/col-3.jpg" alt="سماعات" width="1000" height="1000" loading="lazy" />
+          <span class="jb-tiles__label"><b>سماعات</b><small>لاسلكية بعلبة شحن.</small><i aria-hidden="true">←</i></span>
+        </a>
+      </li>
+      
+      <li class="jb-tiles__i jb-tiles__i--4">
+        <a class="jb-tile jb-tile--photo" href="/products?q=ستاند">
+          <img src="photos/col-4.jpg" alt="ستاندات وشواحن" width="1000" height="1000" loading="lazy" />
+          <span class="jb-tiles__label"><b>ستاندات وشواحن</b><small>للمكتب وجنب السرير.</small><i aria-hidden="true">←</i></span>
+        </a>
+      </li>
+      
+      <li class="jb-tiles__i jb-tiles__i--5">
+        <a class="jb-tile jb-tile--photo" href="/products?q=لاسلكي">
+          <img src="photos/col-5.jpg" alt="شحن لاسلكي" width="1000" height="1000" loading="lazy" />
+          <span class="jb-tiles__label"><b>شحن لاسلكي</b><small>قطع مغناطيسية وقواعد.</small><i aria-hidden="true">←</i></span>
+        </a>
+      </li>
+      
+      <li class="jb-tiles__i jb-tiles__i--6">
+        <a class="jb-tile jb-tile--photo" href="/products?q=كيبل">
+          <img src="photos/col-6.jpg" alt="كيابل" width="1000" height="1000" loading="lazy" />
+          <span class="jb-tiles__label"><b>كيابل</b><small>USB-C و Lightning، متر ومترين.</small><i aria-hidden="true">←</i></span>
+        </a>
+      </li>
+      
+    </ul>
+  </div>
+</section>
+
+
+
+<section section-id="jirab-know" id="jirab-know" class="jirab jb-know">
+  <div class="theme-container">
+    <div class="jb-head"><p class="jb-kicker">قبل لا تشتري</p><h2 class="jb-title">أربع أسئلة نسمعها كل يوم.</h2></div>
+    <ol class="jb-know__row">
+      
+      <li class="jb-tile jb-know__card jb-know__card--1">
+        <figure><img src="photos/kind-1.jpg" alt="" width="800" height="800" loading="lazy" /></figure>
+        <div><h3>كفر مغناطيسي ولا عادي؟</h3><p>المغناطيسي يمسك بشاحن MagSafe والستاند، والعادي أخف وأنحف.</p></div>
+      </li>
+      
+      <li class="jb-tile jb-know__card jb-know__card--2">
+        <figure><img src="photos/kind-2.jpg" alt="" width="800" height="800" loading="lazy" /></figure>
+        <div><h3>كم واط أحتاج؟</h3><p>خذ شاحن بنفس الواط اللي يقبله جوالك أو أعلى. الجوال ياخذ اللي يحتاجه بس.</p></div>
+      </li>
+      
+      <li class="jb-tile jb-know__card jb-know__card--3">
+        <figure><img src="photos/kind-3.jpg" alt="" width="800" height="800" loading="lazy" /></figure>
+        <div><h3>أي كيبل؟</h3><p>USB-C لـ USB-C للشحن السريع. خذ متر للشنطة ومترين جنب السرير.</p></div>
+      </li>
+      
+      <li class="jb-tile jb-know__card jb-know__card--4">
+        <figure><img src="photos/kind-4.jpg" alt="" width="800" height="800" loading="lazy" /></figure>
+        <div><h3>سماعات تعزل؟</h3><p>العزل يبدأ من مقاس السدادة. كل علبة فيها ثلاث مقاسات، جربها كلها.</p></div>
+      </li>
+      
+    </ol>
+  </div>
+</section><footer><div class="theme-container"><div><img src="assets/images/jirab/logo-light.svg" alt=""><p>كفرات وشواحن وكيابل وسماعات، ونقول لك وش يركب على جوالك قبل ما تطلب.</p></div><div><h4>المتجر</h4><ul><li>كفرات</li><li>باور بانك</li><li>سماعات</li><li>كيابل</li></ul></div><div><h4>المساعدة</h4><ul><li>كم واط يحتاج جوالي؟</li><li>الضمان</li><li>الشحن والاسترجاع</li></ul></div><p class="legal">متجر تجريبي لثيم جراب من TITHEMI. المنتجات والأسعار للعرض فقط. الصور من Unsplash (رخصة Unsplash).</p></div></footer></body></html>
