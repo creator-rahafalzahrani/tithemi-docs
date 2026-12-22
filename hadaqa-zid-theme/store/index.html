@@ -1,0 +1,309 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>حدقة | متجر نظارات تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Beiruti:wght@400;600;800;900&display=swap"><style>:root{--d-bg:#F7F6F3;--d-ink:#121212;--d-muted:#5F5F5F;--d-accent:#121212;--d-accent-ink:#F7F6F3;--d-accent-text:#121212;--d-card:#F7F6F3;--d-card-line:0;--d-line:#121212;--d-shop:#F7F6F3;--d-top:#F7F6F3;--d-top-ink:#121212;--d-top-line:2px solid #121212;--d-foot:#121212;--d-foot-ink:#F7F6F3;--d-radius:0;--d-tag-radius:0;--d-btn-radius:0;--d-gap:2px;--d-logo-h:38px;--d-foot-logo-h:52px;--d-display:'Beiruti', sans-serif;--d-display-w:900;--d-body:'Beiruti', sans-serif;--font-family:var(--d-body)}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--d-body);background:var(--d-bg);color:var(--d-ink);line-height:1.8;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}ul,ol{list-style:none}img{max-width:100%;display:block}button{font:inherit}
+.theme-container{max-width:1400px;margin-inline:auto;padding-inline:40px}
+.top{background:var(--d-top);color:var(--d-top-ink);position:sticky;top:0;z-index:20;border-bottom:var(--d-top-line)}.top .theme-container{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:78px}.top nav{display:flex;gap:30px;font-weight:600}.top nav a:hover{color:var(--d-accent)}.top .logo img{height:var(--d-logo-h);width:auto}.top .tools{display:flex;gap:22px;justify-content:end}
+.shop{padding-block:clamp(72px,8vw,128px);background:var(--d-shop)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--d-gap)}
+.pc{display:flex;flex-direction:column;background:var(--d-card);border-radius:var(--d-radius);overflow:hidden;padding-bottom:20px;border:var(--d-card-line)}.pc__img{position:relative;display:block;aspect-ratio:1;overflow:hidden;margin-bottom:14px}.pc__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.pc:hover .pc__img img{transform:scale(1.04)}
+.pc__meta,.pc h3,.pc__price{padding-inline:20px}.pc__meta{font-size:13px;color:var(--d-muted)}.pc h3{font-size:17px;line-height:1.6;font-weight:700}.pc__price{font-size:16px;color:var(--d-muted)}.pc__price b{color:var(--d-ink)}.pc__price s,.price s{color:var(--d-muted);font-size:14px;margin-inline-start:6px}
+.tag{position:absolute;top:14px;inset-inline-start:14px;background:var(--d-accent);color:var(--d-accent-ink);font-size:13px;font-weight:700;padding:3px 12px;z-index:3;border-radius:var(--d-tag-radius)}.tag--out{background:var(--d-ink);color:var(--d-bg)}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:3rem}.sh h2{font-family:var(--d-display);font-weight:var(--d-display-w);font-size:clamp(40px,5vw,72px);line-height:1.15}.sh a{font-weight:700;color:var(--d-accent-text)}
+footer{background:var(--d-foot);color:var(--d-foot-ink);padding-block:80px 30px}footer .theme-container{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}footer img{height:var(--d-foot-logo-h);width:auto;margin-bottom:18px}footer p{max-width:26rem;opacity:.85}footer h4{font-weight:700;font-size:17px;margin-bottom:8px}footer li{line-height:2.2;opacity:.85}footer .legal{grid-column:1/-1;max-width:none;border-top:1px solid currentColor;padding-top:20px;margin-top:20px;font-size:13px;opacity:.6}
+.pp{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px);padding-block:56px 110px;align-items:center}.pp__img{margin:0;aspect-ratio:4/5;border-radius:var(--d-radius);overflow:hidden}.pp__img img{width:100%;height:100%;object-fit:cover}
+.pp__info{display:flex;flex-direction:column;gap:18px}.crumbs{font-size:14px;color:var(--d-muted)}.pp h1{font-family:var(--d-display);font-weight:var(--d-display-w);font-size:clamp(40px,4.6vw,68px);line-height:1.2}.price{font-size:24px}
+.opt{display:flex;flex-direction:column;gap:10px;font-weight:700}.opt div{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1.5px solid var(--d-line);border-radius:var(--d-tag-radius);padding:9px 20px;background:transparent;cursor:pointer;color:var(--d-ink);font-weight:600}.chip[aria-checked=true]{border-color:var(--d-ink);background:var(--d-ink);color:var(--d-bg)}
+.buy{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:var(--d-btn-radius);background:var(--d-accent);color:var(--d-accent-ink);font-weight:800;font-size:17px}.buy--out{background:var(--d-line);color:var(--d-ink)}.more{font-weight:700;color:var(--d-accent-text);text-decoration:underline;text-underline-offset:.35em;align-self:start}
+.notes li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-block:12px;border-top:1px solid var(--d-line)}.notes span{color:var(--d-muted)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.top nav,.top .tools span:first-child{display:none}.top .theme-container{display:flex;justify-content:space-between}.pp{grid-template-columns:1fr}footer .theme-container{grid-template-columns:1fr}.theme-container{padding-inline:20px}.pc__meta,.pc h3,.pc__price{padding-inline:14px}.pc h3{font-size:15px}}.pc{outline:2px solid #121212}.pc h3{font-weight:800;font-size:1.25rem}body{font-size:1.1rem}.pc__img img{filter:grayscale(.15)}</style><link rel="stylesheet" href="assets/css/hadaqa.css"></head><body><header class="top"><div class="theme-container"><nav><a href="index.html#shop">الإطارات</a><a href="index.html#hadaqa-finder">شكل وجهي</a><a href="index.html#hadaqa-lens">العدسات</a><a href="index.html#hadaqa-visit">فحص النظر</a></nav><a class="logo" href="index.html"><img src="assets/images/hadaqa/logo.svg" alt="حدقة"></a><div class="tools"><span>بحث</span><span>السلة ٠</span></div></div></header>
+
+
+<section section-id="hadaqa-hero" class="hadaqa hq-hero">
+  <div class="theme-container">
+    <div class="hq-hero__top">
+      <p class="hq-kicker">نظارات طبية وشمسية</p>
+      <h1 class="hq-hero__title">شوف أوضح.</h1>
+      <div class="hq-hero__side">
+        <p class="hq-lead">إطارات مختارة بعناية، وعدسات تتركب في معملنا خلال ٤٨ ساعة. ابدأ بشكل وجهك، ونرشح لك الإطار.</p>
+        <div class="hq-actions">
+          <a class="hq-btn" href="#hadaqa-finder">وش يناسب وجهي؟<i aria-hidden="true">←</i></a>
+          <a class="hq-btn hq-btn--line" href="#shop">كل الإطارات</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hq-hero__band">
+      <img src="assets/images/hadaqa/hero.webp" alt="شوف أوضح." width="2000" height="1000" fetchpriority="high" />
+    </figure>
+    
+    <ul class="hq-facts"><li><b>٤٨</b><span>ساعة لتركيب العدسات</span></li><li><b>٣</b><span>مقاسات لكل إطار</span></li><li><b>١٤</b><span>يوم للاسترجاع</span></li><li><b>١</b><span>فحص نظر مجاني في المحل</span></li></ul>
+    
+  </div>
+</section>
+
+
+
+
+
+
+<section section-id="hadaqa-finder" id="hadaqa-finder" class="hadaqa hq-finder">
+  <div class="theme-container">
+    <div class="hq-head">
+      <p class="hq-kicker">مكتشف الإطار</p>
+      <h2 class="hq-title">اختر شكل وجهك.</h2>
+      <p class="hq-lead">قف قدام المراية وارسم حدود وجهك بإصبعك. أي شكل أقرب؟</p>
+    </div>
+    <div class="hq-faces" role="group">
+      
+      <button type="button" class="hq-face" data-face="round" aria-pressed="true">
+        <svg viewBox="0 0 100 120" aria-hidden="true"><circle cx="50" cy="60" r="38"/></svg>
+        <span>دائري</span>
+      </button>
+      
+      <button type="button" class="hq-face" data-face="oval" aria-pressed="false">
+        <svg viewBox="0 0 100 120" aria-hidden="true"><ellipse cx="50" cy="60" rx="32" ry="46"/></svg>
+        <span>بيضاوي</span>
+      </button>
+      
+      <button type="button" class="hq-face" data-face="square" aria-pressed="false">
+        <svg viewBox="0 0 100 120" aria-hidden="true"><rect x="14" y="20" width="72" height="80" rx="12"/></svg>
+        <span>مربع</span>
+      </button>
+      
+      <button type="button" class="hq-face" data-face="heart" aria-pressed="false">
+        <svg viewBox="0 0 100 120" aria-hidden="true"><path d="M12 34 Q12 14 50 14 Q88 14 88 34 Q88 70 50 106 Q12 70 12 34 Z"/></svg>
+        <span>قلب</span>
+      </button>
+      
+      <button type="button" class="hq-face" data-face="long" aria-pressed="false">
+        <svg viewBox="0 0 100 120" aria-hidden="true"><rect x="22" y="8" width="56" height="104" rx="26"/></svg>
+        <span>طويل</span>
+      </button>
+      
+    </div>
+    
+    <div class="hq-match" data-for="round">
+      <p class="hq-match__tip"><b>دائري</b>الخدود عريضة والطول قريب من العرض. الإطار الحاد يعطي الوجه زوايا.</p>
+      <ul class="hq-match__frames">
+        
+        
+        <li>
+          <a href="/products?q=%D9%85%D8%B3%D8%AA%D8%B7%D9%8A%D9%84">
+            <span class="hq-frame__img"><img src="photos/s-rect.jpg" alt="مستطيل" width="800" height="800" loading="lazy" /></span>
+            <b>مستطيل</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+        
+        <li>
+          <a href="/products?q=%D9%86%D8%B5%20%D8%A5%D8%B7%D8%A7%D8%B1%20%28%D8%A8%D8%B1%D8%A7%D9%88%D9%84%D8%A7%D9%8A%D9%86%29">
+            <span class="hq-frame__img"><img src="photos/s-brow.jpg" alt="نص إطار (براولاين)" width="800" height="800" loading="lazy" /></span>
+            <b>نص إطار (براولاين)</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="hq-match" data-for="oval" hidden>
+      <p class="hq-match__tip"><b>بيضاوي</b>أغلب الأشكال تناسبك. خذ إطار بعرض وجهك أو أعرض شوي.</p>
+      <ul class="hq-match__frames">
+        
+        
+        <li>
+          <a href="/products?q=%D9%85%D8%B3%D8%AA%D8%B7%D9%8A%D9%84">
+            <span class="hq-frame__img"><img src="photos/s-rect.jpg" alt="مستطيل" width="800" height="800" loading="lazy" /></span>
+            <b>مستطيل</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+        
+        <li>
+          <a href="/products?q=%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A">
+            <span class="hq-frame__img"><img src="photos/s-round.jpg" alt="دائري" width="800" height="800" loading="lazy" /></span>
+            <b>دائري</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+        
+        <li>
+          <a href="/products?q=%D8%B7%D9%8A%D9%91%D8%A7%D8%B1">
+            <span class="hq-frame__img"><img src="photos/s-avi.jpg" alt="طيّار" width="800" height="800" loading="lazy" /></span>
+            <b>طيّار</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="hq-match" data-for="square" hidden>
+      <p class="hq-match__tip"><b>مربع</b>الفك عريض وواضح. الإطار الدائري يلطّف الزوايا.</p>
+      <ul class="hq-match__frames">
+        
+        
+        <li>
+          <a href="/products?q=%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A">
+            <span class="hq-frame__img"><img src="photos/s-round.jpg" alt="دائري" width="800" height="800" loading="lazy" /></span>
+            <b>دائري</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+        
+        <li>
+          <a href="/products?q=%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D9%82%D8%B7%D8%A9">
+            <span class="hq-frame__img"><img src="photos/s-cat.jpg" alt="عين القطة" width="800" height="800" loading="lazy" /></span>
+            <b>عين القطة</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+        
+        <li>
+          <a href="/products?q=%D8%B7%D9%8A%D9%91%D8%A7%D8%B1">
+            <span class="hq-frame__img"><img src="photos/s-avi.jpg" alt="طيّار" width="800" height="800" loading="lazy" /></span>
+            <b>طيّار</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="hq-match" data-for="heart" hidden>
+      <p class="hq-match__tip"><b>قلب</b>الجبهة أعرض من الذقن. إطار خفيف من تحت يوازن الوجه.</p>
+      <ul class="hq-match__frames">
+        
+        
+        <li>
+          <a href="/products?q=%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A">
+            <span class="hq-frame__img"><img src="photos/s-round.jpg" alt="دائري" width="800" height="800" loading="lazy" /></span>
+            <b>دائري</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+        
+        <li>
+          <a href="/products?q=%D8%B7%D9%8A%D9%91%D8%A7%D8%B1">
+            <span class="hq-frame__img"><img src="photos/s-avi.jpg" alt="طيّار" width="800" height="800" loading="lazy" /></span>
+            <b>طيّار</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="hq-match" data-for="long" hidden>
+      <p class="hq-match__tip"><b>طويل</b>الوجه أطول من عرضه. إطار عميق بخط أعلى واضح يقصّر الطول.</p>
+      <ul class="hq-match__frames">
+        
+        
+        <li>
+          <a href="/products?q=%D9%86%D8%B5%20%D8%A5%D8%B7%D8%A7%D8%B1%20%28%D8%A8%D8%B1%D8%A7%D9%88%D9%84%D8%A7%D9%8A%D9%86%29">
+            <span class="hq-frame__img"><img src="photos/s-brow.jpg" alt="نص إطار (براولاين)" width="800" height="800" loading="lazy" /></span>
+            <b>نص إطار (براولاين)</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+        
+        <li>
+          <a href="/products?q=%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A">
+            <span class="hq-frame__img"><img src="photos/s-round.jpg" alt="دائري" width="800" height="800" loading="lazy" /></span>
+            <b>دائري</b>
+            <small>تسوّق هذا الشكل ←</small>
+          </a>
+        </li>
+        
+      </ul>
+    </div>
+    
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="hadaqa-finder"]');
+      if (!root) return;
+      function pick(k) {
+        var ok = false;
+        root.querySelectorAll('.hq-face').forEach(function (b) { var on = b.getAttribute('data-face') === k; b.setAttribute('aria-pressed', String(on)); ok = ok || on; });
+        if (!ok) return;
+        root.querySelectorAll('.hq-match').forEach(function (m) { m.hidden = m.getAttribute('data-for') !== k; });
+        try { localStorage.setItem('hadaqa-face', k); } catch (e) {}
+      }
+      root.addEventListener('click', function (e) { var b = e.target.closest('.hq-face'); if (b) pick(b.getAttribute('data-face')); });
+      try { var s = localStorage.getItem('hadaqa-face'); if (s) pick(s); } catch (e) {}
+    })();
+  </script>
+</section><section class="shop" id="shop"><div class="theme-container"><div class="sh"><h2>الإطارات</h2><a href="#shop">كل المنتجات</a></div><div class="grid"><a class="pc" href="product.html?p=0"><span class="pc__img"><img src="products/01-round-metal.jpg" alt="إطار دائري معدن أسود وذهبي" loading="lazy"></span><span class="pc__meta">إطارات طبية</span><h3>إطار دائري معدن أسود وذهبي</h3><p class="pc__price"><b>٤٢٠ ر.س</b></p></a><a class="pc" href="product.html?p=1"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/02-geo-gold.jpg" alt="إطار هندسي ذهبي" loading="lazy"></span><span class="pc__meta">إطارات طبية</span><h3>إطار هندسي ذهبي</h3><p class="pc__price"><b>٤٩٠ ر.س</b> <s>٥٦٠ ر.س</s></p></a><a class="pc" href="product.html?p=2"><span class="pc__img"><img src="products/03-tortoise-round.jpg" alt="إطار دائري سلحفائي" loading="lazy"></span><span class="pc__meta">إطارات طبية</span><h3>إطار دائري سلحفائي</h3><p class="pc__price"><b>٣٩٠ ر.س</b></p></a><a class="pc" href="product.html?p=3"><span class="pc__img"><img src="products/04-steel-oval.jpg" alt="إطار بيضاوي فولاذي" loading="lazy"></span><span class="pc__meta">إطارات طبية</span><h3>إطار بيضاوي فولاذي</h3><p class="pc__price"><b>٣٤٠ ر.س</b></p></a><a class="pc" href="product.html?p=4"><span class="pc__img"><img src="products/05-square-wood.jpg" alt="إطار مربع ذهبي بأذرع خشب" loading="lazy"></span><span class="pc__meta">إطارات طبية</span><h3>إطار مربع ذهبي بأذرع خشب</h3><p class="pc__price"><b>٦٨٠ ر.س</b></p></a><a class="pc" href="product.html?p=5"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/06-amber-round.jpg" alt="إطار دائري كهرماني" loading="lazy"></span><span class="pc__meta">إطارات طبية</span><h3>إطار دائري كهرماني</h3><p class="pc__price"><b>٣٢٠ ر.س</b> <s>٣٦٠ ر.س</s></p></a><a class="pc" href="product.html?p=6"><span class="pc__img"><img src="products/07-browline-sun.jpg" alt="نظارة شمسية نص إطار" loading="lazy"></span><span class="pc__meta">نظارات شمسية</span><h3>نظارة شمسية نص إطار</h3><p class="pc__price"><b>٤٥٠ ر.س</b></p></a><a class="pc" href="product.html?p=7"><span class="pc__img"><span class="tag tag--out">نفدت الكمية</span><img src="products/08-tortoise-sun.jpg" alt="نظارة شمسية دائرية سلحفائية" loading="lazy"></span><span class="pc__meta">نظارات شمسية</span><h3>نظارة شمسية دائرية سلحفائية</h3><p class="pc__price"><b>٤٢٠ ر.س</b></p></a></div></div></section>
+
+
+
+
+<section section-id="hadaqa-lens" id="hadaqa-lens" class="hadaqa hq-lens">
+  <script type="application/json" data-uses>[["\u0634\u0627\u0634\u0627\u062a \u0648\u0645\u0643\u062a\u0628", "\u062d\u0645\u0627\u064a\u0629 \u0627\u0644\u0636\u0648\u0621 \u0627\u0644\u0623\u0632\u0631\u0642", "\u062a\u062e\u0641\u0641 \u0644\u0645\u0639\u0629 \u0627\u0644\u0634\u0627\u0634\u0629 \u0648\u062a\u0639\u0628 \u0627\u0644\u0639\u064a\u0646 \u0622\u062e\u0631 \u0627\u0644\u064a\u0648\u0645.", "\u0639\u062f\u0633\u0627\u062a \u0636\u0648\u0621 \u0623\u0632\u0631\u0642"], ["\u062f\u0627\u062e\u0644 \u0648\u0628\u0631\u0627", "\u0641\u0648\u062a\u0648\u0643\u0631\u0648\u0645\u064a\u0643", "\u0634\u0641\u0627\u0641\u0629 \u062f\u0627\u062e\u0644 \u0627\u0644\u0628\u064a\u062a\u060c \u0648\u062a\u063a\u0645\u0642 \u0644\u062d\u0627\u0644\u0647\u0627 \u0641\u064a \u0627\u0644\u0634\u0645\u0633.", "\u0639\u062f\u0633\u0627\u062a \u0641\u0648\u062a\u0648\u0643\u0631\u0648\u0645\u064a\u0643"], ["\u0633\u0648\u0627\u0642\u0629", "\u0645\u0633\u062a\u0642\u0637\u0628\u0629 (\u0628\u0648\u0644\u0631\u0627\u064a\u0632\u062f)", "\u062a\u0642\u0637\u0639 \u0627\u0646\u0639\u0643\u0627\u0633 \u0627\u0644\u0634\u0645\u0633 \u0645\u0646 \u0627\u0644\u0625\u0633\u0641\u0644\u062a \u0648\u0627\u0644\u0632\u062c\u0627\u062c.", "\u0639\u062f\u0633\u0627\u062a \u0645\u0633\u062a\u0642\u0637\u0628\u0629"], ["\u0642\u0631\u0627\u0621\u0629 \u0648\u0628\u0639\u064a\u062f (\u0641\u0648\u0642 \u0664\u0660)", "\u0645\u062a\u0639\u062f\u062f\u0629 \u0627\u0644\u0628\u0624\u0631", "\u0642\u0631\u064a\u0628 \u0648\u0645\u062a\u0648\u0633\u0637 \u0648\u0628\u0639\u064a\u062f \u0641\u064a \u0639\u062f\u0633\u0629 \u0648\u062d\u062f\u0629\u060c \u0628\u062f\u0648\u0646 \u0646\u0638\u0627\u0631\u062a\u064a\u0646.", "\u0639\u062f\u0633\u0627\u062a \u0645\u062a\u0639\u062f\u062f\u0629 \u0627\u0644\u0628\u0624\u0631"]]</script>
+  <script type="application/json" data-powers>[["\u0628\u062f\u0648\u0646 \u0645\u0642\u0627\u0633", "1.50", "\u0639\u062f\u0633\u0629 \u0639\u0627\u062f\u064a\u0629 \u0628\u062f\u0648\u0646 \u0645\u0642\u0627\u0633."], ["\u062d\u062a\u0649 \u0662 \u062f\u0631\u062c\u0629", "1.56", "\u0633\u0645\u0627\u0643\u0629 \u0639\u0627\u062f\u064a\u0629\u060c \u062a\u0646\u0627\u0633\u0628 \u0623\u063a\u0644\u0628 \u0627\u0644\u0625\u0637\u0627\u0631\u0627\u062a."], ["\u0645\u0646 \u0662 \u0625\u0644\u0649 \u0664", "1.60", "\u0623\u0646\u062d\u0641 \u0628\u062d\u0648\u0627\u0644\u064a \u0662\u0660\u066a \u0648\u0623\u062e\u0641 \u0639\u0644\u0649 \u0627\u0644\u0623\u0646\u0641."], ["\u0641\u0648\u0642 \u0664", "1.67", "\u0623\u0646\u062d\u0641 \u0639\u062f\u0633\u0629 \u0639\u0646\u062f\u0646\u0627\u060c \u0645\u0627 \u062a\u0637\u0644\u0639 \u0633\u0645\u064a\u0643\u0629 \u0645\u0646 \u0627\u0644\u0637\u0631\u0641."]]</script>
+  <div class="theme-container hq-lens__grid">
+    <div class="hq-lens__ask">
+      <p class="hq-kicker">العدسة</p>
+      <h2 class="hq-title">عدسة على قد يومك.</h2>
+      <p class="hq-lead">سؤالين: وش تسوي أكثر شي، وكم مقاس نظرك. ونقول لك نوع العدسة وسماكتها.</p>
+      <p class="hq-q">وش تسوي أكثر شي؟</p>
+      <div class="hq-tabs" data-k="use"><button type="button" data-i="0" aria-pressed="true">شاشات ومكتب</button><button type="button" data-i="1" aria-pressed="false">داخل وبرا</button><button type="button" data-i="2" aria-pressed="false">سواقة</button><button type="button" data-i="3" aria-pressed="false">قراءة وبعيد (فوق ٤٠)</button></div>
+      <p class="hq-q">كم مقاس نظرك؟</p>
+      <div class="hq-tabs" data-k="power"><button type="button" data-i="0" aria-pressed="false">بدون مقاس</button><button type="button" data-i="1" aria-pressed="true">حتى ٢ درجة</button><button type="button" data-i="2" aria-pressed="false">من ٢ إلى ٤</button><button type="button" data-i="3" aria-pressed="false">فوق ٤</button></div>
+      <p class="hq-note">الاختيار النهائي بعد قياس النظر. ارفع وصفة الطبيب مع الطلب أو زورنا للفحص.</p>
+    </div>
+    <article class="hq-result" aria-live="polite">
+      <img class="hq-result__img" src="photos/lens.jpg" alt="" width="900" height="900" loading="lazy" />
+      <div class="hq-result__body">
+        <p class="hq-result__label">عدستك</p>
+        <p class="hq-result__type" data-type></p>
+        <p class="hq-result__why" data-why></p>
+        <dl class="hq-result__index"><div><dt>مقاس النظر</dt><dd data-range></dd></div><div><dt>معامل الانكسار</dt><dd data-index></dd></div></dl>
+        <a class="hq-btn hq-btn--hot" data-go href="/products">شوف هذي العدسات<i aria-hidden="true">←</i></a>
+      </div>
+    </article>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="hadaqa-lens"]');
+      if (!root) return;
+      var uses = JSON.parse(root.querySelector('[data-uses]').textContent || '[]');
+      var powers = JSON.parse(root.querySelector('[data-powers]').textContent || '[]');
+      if (!uses.length || !powers.length) return;
+      var s = { use: 0, power: Math.min(1, powers.length - 1) };
+      function draw() {
+        var u = uses[s.use], p = powers[s.power];
+        root.querySelector('[data-type]').textContent = u[1];
+        root.querySelector('[data-why]').textContent = u[2] + ' ' + p[2];
+        root.querySelector('[data-index]').textContent = p[1];
+        root.querySelector('[data-range]').textContent = p[0];
+        var go = root.querySelector('[data-go]'); if (go) go.href = '/products?q=' + encodeURIComponent(u[3]);
+        root.querySelectorAll('.hq-tabs').forEach(function (g) { var k = g.getAttribute('data-k'); g.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(+b.getAttribute('data-i') === s[k])); }); });
+      }
+      root.addEventListener('click', function (e) { var b = e.target.closest('.hq-tabs button'); if (!b) return; s[b.parentNode.getAttribute('data-k')] = +b.getAttribute('data-i'); draw(); });
+      draw();
+    })();
+  </script>
+</section>
+
+
+
+<section section-id="hadaqa-visit" id="hadaqa-visit" class="hadaqa hq-visit">
+  <div class="theme-container hq-visit__grid">
+    <figure class="hq-visit__photo"><img src="photos/wall.jpg" alt="" width="1400" height="1400" loading="lazy" /></figure>
+    <div class="hq-visit__copy">
+      <p class="hq-kicker">المحل</p>
+      <h2 class="hq-title">جرّبها على وجهك.</h2>
+      <ol class="hq-steps"><li><b>١</b><div><h3>احجز فحص</h3><p>فحص نظر مجاني ١٥ دقيقة مع أخصائي بصريات.</p></div></li><li><b>٢</b><div><h3>جرّب الإطارات</h3><p>أكثر من ٤٠٠ إطار على الجدار، ونعدّل المقاس على وجهك.</p></div></li><li><b>٣</b><div><h3>استلم خلال ٤٨ ساعة</h3><p>نركب العدسات في معملنا، ونرسلها لك أو تستلمها من المحل.</p></div></li></ol>
+      <dl class="hq-where">
+        <div><dt>العنوان</dt><dd>الرياض، حي العليا، شارع التحلية</dd></div>
+        <div><dt>الأوقات</dt><dd>كل يوم ١٠ الصبح إلى ١١ الليل</dd></div>
+      </dl>
+      <a class="hq-btn" href="https://wa.me/9665XXXXXXXX">احجز فحص النظر<i aria-hidden="true">←</i></a>
+    </div>
+  </div>
+</section><footer><div class="theme-container"><div><img src="assets/images/hadaqa/logo-light.svg" alt=""><p>نظارات طبية وشمسية، وعدسات تتركب في معملنا خلال ٤٨ ساعة.</p></div><div><h4>المتجر</h4><ul><li>إطارات طبية</li><li>نظارات شمسية</li><li>عدسات</li><li>إكسسوارات</li></ul></div><div><h4>المساعدة</h4><ul><li>كيف أرفع وصفة النظر؟</li><li>المقاسات</li><li>الاسترجاع</li></ul></div><p class="legal">متجر تجريبي لثيم حدقة من TITHEMI. المنتجات والأسعار للعرض فقط. الصور من Unsplash (رخصة Unsplash).</p></div></footer></body></html>

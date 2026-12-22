@@ -1,0 +1,189 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>وبر | متجر مستلزمات حيوانات أليفة تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Jomhuria&display=swap"><style>:root{--d-bg:#F5E9D3;--d-ink:#3A2418;--d-muted:#7A5E4C;--d-accent:#D9472B;--d-accent-ink:#FBF4E6;--d-accent-text:#D9472B;--d-card:#FBF4E6;--d-card-line:2px solid #3A2418;--d-line:#D9C7A8;--d-shop:#F5E9D3;--d-top:#F5E9D3;--d-top-ink:#3A2418;--d-top-line:3px solid #3A2418;--d-foot:#3A2418;--d-foot-ink:#F5E9D3;--d-radius:24px;--d-tag-radius:99px;--d-btn-radius:99px;--d-gap:20px;--d-logo-h:46px;--d-foot-logo-h:60px;--d-display:'Jomhuria', serif;--d-display-w:400;--d-body:'Almarai', sans-serif;--font-family:var(--d-body)}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--d-body);background:var(--d-bg);color:var(--d-ink);line-height:1.8;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}ul,ol{list-style:none}img{max-width:100%;display:block}button{font:inherit}
+.theme-container{max-width:1400px;margin-inline:auto;padding-inline:40px}
+.top{background:var(--d-top);color:var(--d-top-ink);position:sticky;top:0;z-index:20;border-bottom:var(--d-top-line)}.top .theme-container{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:78px}.top nav{display:flex;gap:30px;font-weight:600}.top nav a:hover{color:var(--d-accent)}.top .logo img{height:var(--d-logo-h);width:auto}.top .tools{display:flex;gap:22px;justify-content:end}
+.shop{padding-block:clamp(72px,8vw,128px);background:var(--d-shop)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--d-gap)}
+.pc{display:flex;flex-direction:column;background:var(--d-card);border-radius:var(--d-radius);overflow:hidden;padding-bottom:20px;border:var(--d-card-line)}.pc__img{position:relative;display:block;aspect-ratio:1;overflow:hidden;margin-bottom:14px}.pc__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.pc:hover .pc__img img{transform:scale(1.04)}
+.pc__meta,.pc h3,.pc__price{padding-inline:20px}.pc__meta{font-size:13px;color:var(--d-muted)}.pc h3{font-size:17px;line-height:1.6;font-weight:700}.pc__price{font-size:16px;color:var(--d-muted)}.pc__price b{color:var(--d-ink)}.pc__price s,.price s{color:var(--d-muted);font-size:14px;margin-inline-start:6px}
+.tag{position:absolute;top:14px;inset-inline-start:14px;background:var(--d-accent);color:var(--d-accent-ink);font-size:13px;font-weight:700;padding:3px 12px;z-index:3;border-radius:var(--d-tag-radius)}.tag--out{background:var(--d-ink);color:var(--d-bg)}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:3rem}.sh h2{font-family:var(--d-display);font-weight:var(--d-display-w);font-size:clamp(40px,5vw,72px);line-height:1.15}.sh a{font-weight:700;color:var(--d-accent-text)}
+footer{background:var(--d-foot);color:var(--d-foot-ink);padding-block:80px 30px}footer .theme-container{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}footer img{height:var(--d-foot-logo-h);width:auto;margin-bottom:18px}footer p{max-width:26rem;opacity:.85}footer h4{font-weight:700;font-size:17px;margin-bottom:8px}footer li{line-height:2.2;opacity:.85}footer .legal{grid-column:1/-1;max-width:none;border-top:1px solid currentColor;padding-top:20px;margin-top:20px;font-size:13px;opacity:.6}
+.pp{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px);padding-block:56px 110px;align-items:center}.pp__img{margin:0;aspect-ratio:4/5;border-radius:var(--d-radius);overflow:hidden}.pp__img img{width:100%;height:100%;object-fit:cover}
+.pp__info{display:flex;flex-direction:column;gap:18px}.crumbs{font-size:14px;color:var(--d-muted)}.pp h1{font-family:var(--d-display);font-weight:var(--d-display-w);font-size:clamp(40px,4.6vw,68px);line-height:1.2}.price{font-size:24px}
+.opt{display:flex;flex-direction:column;gap:10px;font-weight:700}.opt div{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1.5px solid var(--d-line);border-radius:var(--d-tag-radius);padding:9px 20px;background:transparent;cursor:pointer;color:var(--d-ink);font-weight:600}.chip[aria-checked=true]{border-color:var(--d-ink);background:var(--d-ink);color:var(--d-bg)}
+.buy{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:var(--d-btn-radius);background:var(--d-accent);color:var(--d-accent-ink);font-weight:800;font-size:17px}.buy--out{background:var(--d-line);color:var(--d-ink)}.more{font-weight:700;color:var(--d-accent-text);text-decoration:underline;text-underline-offset:.35em;align-self:start}
+.notes li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-block:12px;border-top:1px solid var(--d-line)}.notes span{color:var(--d-muted)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.top nav,.top .tools span:first-child{display:none}.top .theme-container{display:flex;justify-content:space-between}.pp{grid-template-columns:1fr}footer .theme-container{grid-template-columns:1fr}.theme-container{padding-inline:20px}.pc__meta,.pc h3,.pc__price{padding-inline:14px}.pc h3{font-size:15px}}.pc h3{font-weight:800}.pc__img{border-radius:20px 20px 0 0;overflow:hidden}.sec-title,.shop h2{font-size:clamp(3.6rem,7vw,6rem)!important;line-height:.8}</style><link rel="stylesheet" href="assets/css/wabar.css"></head><body><header class="top"><div class="theme-container"><nav><a href="index.html#shop">المنتجات</a><a href="index.html#wabar-portion">كم ياكل؟</a><a href="index.html#wabar-aisles">الأقسام</a><a href="index.html#wabar-story">وعودنا</a></nav><a class="logo" href="index.html"><img src="assets/images/wabar/logo.svg" alt="وبر"></a><div class="tools"><span>بحث</span><span>السلة ٠</span></div></div></header>
+
+
+<section section-id="wabar-hero" class="wabar wb-hero">
+  <div class="theme-container wb-hero__grid">
+    <div class="wb-hero__copy">
+      <p class="wb-kicker">أكل وألعاب وأسرّة</p>
+      <h1 class="wb-hero__title">كل اللي يحتاجه صاحبك</h1>
+      <p class="wb-lead">أكل بالوزن الصح، ألعاب تتحمل، وأسرّة ينام فيها مرتاح. للقطط والكلاب، من المستودع لبابك.</p>
+      <div class="wb-actions">
+        <a class="wb-btn" href="#wabar-portion">احسب كمية أكله</a>
+        <a class="wb-btn wb-btn--ghost" href="#shop">تسوّق الكل</a>
+      </div>
+    </div>
+    <figure class="wb-hero__photo">
+      <div class="wb-arch"><img src="assets/images/wabar/hero.webp" alt="كل اللي يحتاجه صاحبك" width="1400" height="1400" fetchpriority="high" /></div>
+      <figcaption class="wb-sticker"><span>توصيل مجاني فوق 200 ريال</span></figcaption>
+    </figure>
+  </div>
+  
+  <div class="wb-marquee" aria-hidden="true"><div class="wb-marquee__track"><span>أكل جاف ورطب</span><span>رمل قطط</span><span>ألعاب وعظام</span><span>أطواق وسيور</span><span>أسرّة وبطانيات</span><span>فيتامينات</span><span>أكل جاف ورطب</span><span>رمل قطط</span><span>ألعاب وعظام</span><span>أطواق وسيور</span><span>أسرّة وبطانيات</span><span>فيتامينات</span><span>أكل جاف ورطب</span><span>رمل قطط</span><span>ألعاب وعظام</span><span>أطواق وسيور</span><span>أسرّة وبطانيات</span><span>فيتامينات</span><span>أكل جاف ورطب</span><span>رمل قطط</span><span>ألعاب وعظام</span><span>أطواق وسيور</span><span>أسرّة وبطانيات</span><span>فيتامينات</span></div></div>
+  <ul class="wb-sr"><li>أكل جاف ورطب</li><li>رمل قطط</li><li>ألعاب وعظام</li><li>أطواق وسيور</li><li>أسرّة وبطانيات</li><li>فيتامينات</li></ul>
+  
+</section>
+
+
+<section section-id="wabar-portion" id="wabar-portion" class="wabar wb-portion" data-kcal="3600">
+  <div class="theme-container wb-portion__grid">
+    <div class="wb-portion__ask">
+      <p class="wb-kicker">حاسبة الأكل</p>
+      <h2 class="wb-title">كم ياكل في اليوم؟</h2>
+      <p class="wb-lead">أربع أسئلة، ونطلع لك كمية الأكل الجاف في اليوم بالجرام، وكم وجبة، وكم يكفيه الكيس.</p>
+      <div class="wb-q">
+        <p class="wb-q__label">صاحبك</p>
+        <div class="wb-seg" data-k="pet"><button type="button" data-v="dog" aria-pressed="true">كلب</button><button type="button" data-v="cat" aria-pressed="false">قطة</button></div>
+      </div>
+      <div class="wb-q">
+        <p class="wb-q__label">وزنه <output class="wb-weight" data-w>12 كيلو</output></p>
+        <input class="wb-range" type="range" min="1" max="60" step="0.5" value="12" data-k="kg" aria-label="الوزن بالكيلو" />
+      </div>
+      <div class="wb-q">
+        <p class="wb-q__label">عمره</p>
+        <div class="wb-seg" data-k="age"><button type="button" data-v="young" aria-pressed="false" data-dog="جرو" data-cat="صغير">جرو</button><button type="button" data-v="adult" aria-pressed="true">بالغ</button><button type="button" data-v="senior" aria-pressed="false">كبير بالعمر</button></div>
+      </div>
+      <div class="wb-q">
+        <p class="wb-q__label">نشاطه</p>
+        <div class="wb-seg" data-k="act"><button type="button" data-v="low" aria-pressed="false">هادي</button><button type="button" data-v="mid" aria-pressed="true">عادي</button><button type="button" data-v="high" aria-pressed="false">نشيط</button></div>
+      </div>
+    </div>
+    <article class="wb-ticket" aria-live="polite">
+      <img class="wb-ticket__img" src="photos/bowl.jpg" alt="" width="700" height="700" loading="lazy" />
+      <p class="wb-ticket__label">في اليوم</p>
+      <p class="wb-ticket__big"><b data-g>250</b><span>جرام</span></p>
+      <dl class="wb-ticket__rows">
+        <div><dt>عدد الوجبات</dt><dd data-meals></dd></div>
+        <div><dt>الوجبة الوحدة</dt><dd data-meal></dd></div>
+        <div><dt>بالكوب (100 جرام)</dt><dd data-cups></dd></div>
+        <div><dt>السعرات</dt><dd data-kc></dd></div>
+      </dl>
+      <p class="wb-ticket__label">كم يكفيه الكيس؟</p>
+      <ul class="wb-bags"><li><a href="/products" data-bag="2"><b data-days></b><span>كيس 2 كيلو</span><small>أكياس بهذا الحجم</small></a></li><li><a href="/products" data-bag="7"><b data-days></b><span>كيس 7 كيلو</span><small>أكياس بهذا الحجم</small></a></li><li><a href="/products" data-bag="12"><b data-days></b><span>كيس 12 كيلو</span><small>أكياس بهذا الحجم</small></a></li></ul>
+      <p class="wb-note">تقدير مبني على معادلة الطاقة المعروفة للحيوانات الأليفة. اتبع جدول الكيس ونصيحة البيطري، وعدّل حسب وزنه كل أسبوعين.</p>
+    </article>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="wabar-portion"]');
+      if (!root) return;
+      var kcalKg = +root.getAttribute('data-kcal') || 3600;
+      var ar = function (n) { return String(n); };
+      var days = function (n) { return n === 1 ? 'يوم' : n === 2 ? 'يومين' : n + (n <= 10 ? ' أيام' : ' يوم'); };
+      var F = { dog: { young: 2.5, adult: 1.6, senior: 1.4 }, cat: { young: 2.5, adult: 1.2, senior: 1.1 } }, A = { low: 0.9, mid: 1, high: 1.25 };
+      var MAX = { dog: 60, cat: 10 }, DEF = { dog: 12, cat: 4 };
+      var s = { pet: 'dog', kg: 12, age: 'adult', act: 'mid' };
+      try { var o = JSON.parse(localStorage.getItem('wabar-pet') || '{}'); if (o.pet) s = Object.assign(s, o); } catch (e) {}
+      var range = root.querySelector('[data-k="kg"]');
+      function sync() {
+        root.querySelectorAll('.wb-seg').forEach(function (g) { var k = g.getAttribute('data-k'); g.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-v') === s[k])); var t = b.getAttribute('data-' + s.pet); if (t) b.textContent = t; }); });
+        range.max = MAX[s.pet]; s.kg = Math.min(s.kg, MAX[s.pet]); range.value = s.kg;
+      }
+      function draw() {
+        var kc = 70 * Math.pow(s.kg, 0.75) * F[s.pet][s.age] * A[s.act];
+        var g = Math.round(kc * 1000 / kcalKg / 5) * 5, meals = s.age === 'young' ? 3 : 2;
+        root.querySelector('[data-w]').textContent = ar(s.kg) + ' كيلو';
+        root.querySelector('[data-g]').textContent = ar(g);
+        root.querySelector('[data-meals]').textContent = (meals === 2 ? 'وجبتين' : meals + ' وجبات');
+        root.querySelector('[data-meal]').textContent = ar(Math.round(g / meals)) + ' جرام';
+        root.querySelector('[data-cups]').textContent = ar(Math.round(g / 10) / 10) + ' كوب';
+        root.querySelector('[data-kc]').textContent = ar(Math.round(kc)) + ' سعرة';
+        root.querySelectorAll('[data-bag]').forEach(function (a) {
+          var kg = parseFloat(a.getAttribute('data-bag')) || 0;
+          a.querySelector('[data-days]').textContent = days(Math.max(1, Math.floor(kg * 1000 / g)));
+          a.href = '/products?q=' + encodeURIComponent((s.pet === 'cat' ? 'أكل قطط ' : 'أكل كلاب ') + kg + ' كيلو');
+        });
+        try { localStorage.setItem('wabar-pet', JSON.stringify(s)); } catch (e) {}
+      }
+      root.addEventListener('click', function (e) {
+        var b = e.target.closest('.wb-seg button'); if (!b) return;
+        var k = b.parentNode.getAttribute('data-k'), v = b.getAttribute('data-v');
+        if (k === 'pet' && v !== s.pet) s.kg = DEF[v];
+        s[k] = v; sync(); draw();
+      });
+      range.addEventListener('input', function () { s.kg = +range.value; draw(); });
+      sync(); draw();
+    })();
+  </script>
+</section><section class="shop" id="shop"><div class="theme-container"><div class="sh"><h2>رفّ الأكثر طلبًا</h2><a href="#shop">كل المنتجات</a></div><div class="grid"><a class="pc" href="product.html?p=0"><span class="pc__img"><img src="products/01-dry-food.jpg" alt="أكل كلاب جاف بالدجاج والرز" loading="lazy"></span><span class="pc__meta">الكلاب</span><h3>أكل كلاب جاف بالدجاج والرز</h3><p class="pc__price"><b>٨٩ ر.س</b></p></a><a class="pc" href="product.html?p=1"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/02-cat-food.jpg" alt="أكل قطط جاف بالسلمون" loading="lazy"></span><span class="pc__meta">القطط</span><h3>أكل قطط جاف بالسلمون</h3><p class="pc__price"><b>٦٥ ر.س</b> <s>٧٥ ر.س</s></p></a><a class="pc" href="product.html?p=2"><span class="pc__img"><img src="products/03-chews.jpg" alt="أعواد مضغ طبيعية ١٠ حبات" loading="lazy"></span><span class="pc__meta">المكافآت</span><h3>أعواد مضغ طبيعية ١٠ حبات</h3><p class="pc__price"><b>٤٥ ر.س</b></p></a><a class="pc" href="product.html?p=3"><span class="pc__img"><img src="products/04-ball.jpg" alt="كرة مطاط برتقالية" loading="lazy"></span><span class="pc__meta">الألعاب</span><h3>كرة مطاط برتقالية</h3><p class="pc__price"><b>٢٥ ر.س</b></p></a><a class="pc" href="product.html?p=4"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/05-plush-chicken.jpg" alt="دجاجة قطن تصفّر" loading="lazy"></span><span class="pc__meta">الألعاب</span><h3>دجاجة قطن تصفّر</h3><p class="pc__price"><b>٢٩ ر.س</b> <s>٣٩ ر.س</s></p></a><a class="pc" href="product.html?p=5"><span class="pc__img"><img src="products/06-plush-mouse.jpg" alt="فأر فرو بتنورة" loading="lazy"></span><span class="pc__meta">الألعاب</span><h3>فأر فرو بتنورة</h3><p class="pc__price"><b>٢٩ ر.س</b></p></a><a class="pc" href="product.html?p=6"><span class="pc__img"><img src="products/07-wand.jpg" alt="عصا ريش للقطط" loading="lazy"></span><span class="pc__meta">الألعاب</span><h3>عصا ريش للقطط</h3><p class="pc__price"><b>٣٥ ر.س</b></p></a><a class="pc" href="product.html?p=7"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/08-scratcher.jpg" alt="عمود خدش بالحبل" loading="lazy"></span><span class="pc__meta">القطط</span><h3>عمود خدش بالحبل</h3><p class="pc__price"><b>٩٩ ر.س</b> <s>١١٩ ر.س</s></p></a></div></div></section>
+
+
+
+<section section-id="wabar-aisles" id="wabar-aisles" class="wabar wb-aisles">
+  <div class="theme-container">
+    <div class="wb-head"><p class="wb-kicker">الأقسام</p><h2 class="wb-title">لفّة في المحل</h2></div>
+    <ul class="wb-aisles__row">
+      
+      <li class="wb-aisle wb-aisle--1">
+        <a href="/products?q=كلب">
+          <span class="wb-aisle__disc"><img src="photos/a-1.jpg" alt="" width="700" height="700" loading="lazy" /></span>
+          <b>الكلاب</b>
+        </a>
+      </li>
+      
+      <li class="wb-aisle wb-aisle--2">
+        <a href="/products?q=قطة">
+          <span class="wb-aisle__disc"><img src="photos/a-2.jpg" alt="" width="700" height="700" loading="lazy" /></span>
+          <b>القطط</b>
+        </a>
+      </li>
+      
+      <li class="wb-aisle wb-aisle--3">
+        <a href="/products?q=لعبة">
+          <span class="wb-aisle__disc"><img src="photos/a-3.jpg" alt="" width="700" height="700" loading="lazy" /></span>
+          <b>الألعاب</b>
+        </a>
+      </li>
+      
+      <li class="wb-aisle wb-aisle--4">
+        <a href="/products?q=سرير">
+          <span class="wb-aisle__disc"><img src="photos/a-4.jpg" alt="" width="700" height="700" loading="lazy" /></span>
+          <b>الأسرّة</b>
+        </a>
+      </li>
+      
+      <li class="wb-aisle wb-aisle--5">
+        <a href="/products?q=طوق">
+          <span class="wb-aisle__disc"><img src="photos/a-5.jpg" alt="" width="700" height="700" loading="lazy" /></span>
+          <b>السيور والأطواق</b>
+        </a>
+      </li>
+      
+      <li class="wb-aisle wb-aisle--6">
+        <a href="/products?q=مكافأة">
+          <span class="wb-aisle__disc"><img src="photos/a-6.jpg" alt="" width="700" height="700" loading="lazy" /></span>
+          <b>المكافآت</b>
+        </a>
+      </li>
+      
+    </ul>
+  </div>
+</section>
+
+
+
+<section section-id="wabar-story" id="wabar-story" class="wabar wb-story">
+  <div class="theme-container wb-story__grid">
+    <figure class="wb-story__photo"><div class="wb-arch"><img src="photos/story.jpg" alt="" width="1200" height="1200" loading="lazy" /></div></figure>
+    <div class="wb-story__copy">
+      <p class="wb-kicker">ليش وبر؟</p>
+      <h2 class="wb-title">نعامله كأنه حقنا.</h2>
+      <ol class="wb-promises">
+        <li><b class="wb-badge">١</b><div><h3>أكل طازج</h3><p>نجيب الأكل كل أسبوعين، وما نبيع كيس قرب ينتهي.</p></div></li><li><b class="wb-badge">٢</b><div><h3>نجرب الألعاب</h3><p>كل لعبة نعطيها لكلابنا وقططنا قبل ما تنزل المحل.</p></div></li><li><b class="wb-badge">٣</b><div><h3>ترجيع سهل</h3><p>ما عجبه الأكل؟ رجّع الكيس المفتوح خلال ٧ أيام.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section><footer><div class="theme-container"><div><img src="assets/images/wabar/logo-light.svg" alt=""><p>أكل وألعاب وأسرّة للقطط والكلاب، بالكمية الصح ومن المستودع لبابك.</p></div><div><h4>المتجر</h4><ul><li>الكلاب</li><li>القطط</li><li>الألعاب</li><li>الأسرّة</li></ul></div><div><h4>المساعدة</h4><ul><li>كم ياكل صاحبي؟</li><li>الترجيع خلال ٧ أيام</li><li>الشحن</li></ul></div><p class="legal">متجر تجريبي لثيم وبر من TITHEMI. المنتجات والأسعار للعرض فقط. الصور من Unsplash (رخصة Unsplash).</p></div></footer></body></html>
