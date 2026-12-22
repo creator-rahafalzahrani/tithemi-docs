@@ -1,0 +1,211 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>صهوة | متجر تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap"><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:#fff;color:#0D0D0D;line-height:1.8;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}ul,ol{list-style:none}img{max-width:100%;display:block}button{font:inherit}h3,b{font-weight:500}
+.theme-container{max-width:1480px;margin-inline:auto;padding-inline:40px}
+.top{background:#fff;position:sticky;top:0;z-index:5}.top .theme-container{display:flex;align-items:center;justify-content:space-between;height:84px}.top nav{display:flex;gap:36px;font-weight:500}.top nav a:hover{text-decoration:underline;text-underline-offset:.4em}.top .logo img{height:50px;width:auto}.top .tools{font-weight:500}
+.shop{padding-block:clamp(72px,9vw,140px)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:48px 16px}
+.pc{display:block}.pc__img{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;margin-bottom:14px;background:#E6E6E4}.pc__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.pc:hover .pc__img img{transform:scale(1.03)}
+.pc__meta{font-size:14px;color:#5E5E5C}.pc h3{font-size:18px;line-height:1.7}.pc__price s,.price s{color:#5E5E5C;font-size:14px;margin-inline-start:6px}
+.tag{position:absolute;top:0;inset-inline-start:0;background:#0D0D0D;color:#fff;font-size:14px;font-weight:500;padding:5px 14px;z-index:3}.tag--out{background:#fff;color:#0D0D0D}
+footer{background:#E6E6E4;padding-block:88px 32px}footer .theme-container{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}footer img{height:110px;width:auto;margin-bottom:18px}footer p{max-width:26rem}footer h4{font-weight:500;font-size:17px;margin-bottom:8px}footer li{line-height:2.2}footer .legal{grid-column:1/-1;max-width:none;border-top:1px solid #0D0D0D;padding-top:20px;margin-top:20px;font-size:14px}
+.pp{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,5vw,88px);padding-block:0 120px;align-items:end}.pp__img{margin:0;margin-inline-start:-40px;aspect-ratio:1/1.05;overflow:hidden}.pp__img img{width:100%;height:100%;object-fit:cover}
+.pp__info{display:flex;flex-direction:column;gap:20px}.crumbs{font-size:14px;color:#5E5E5C}.pp h1{font-family:'Nahid';font-weight:400;font-size:clamp(44px,5vw,78px);line-height:1.3}.price{font-size:24px}
+.opt{display:flex;flex-direction:column;gap:10px;font-weight:500}.opt div{display:flex}.chip{flex:1;border:1px solid #0D0D0D;margin-inline-end:-1px;padding:12px 16px;background:#fff;cursor:pointer;color:#0D0D0D}.chip[aria-checked=true]{background:#0D0D0D;color:#fff}.pp .sh-btn{width:100%}
+.notes li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-block:13px;border-top:1px solid #C9C9C6}.notes span{color:#5E5E5C}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:3.5rem}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);gap:28px 10px}.top nav{display:none}.pp{grid-template-columns:1fr}.pp__img{margin-inline:-20px}footer .theme-container{grid-template-columns:1fr}.theme-container{padding-inline:20px}.pc h3{font-size:16px}}</style><link rel="stylesheet" href="assets/css/sahwa.css"></head><body><header class="top"><div class="theme-container"><a class="logo" href="index.html"><img src="assets/images/sahwa/logo.svg" alt="صهوة"></a><nav><a href="index.html#shop">الشنط</a><a href="index.html#sahwa-trip">احسب رحلتك</a><a href="index.html#sahwa-roads">الطرق</a></nav><span class="tools">السلة ٠</span></div></header>
+
+
+<section section-id="sahwa-hero" class="sahwa sh-hero">
+  <div class="sh-hero__stage">
+    <img src="assets/images/sahwa/hero.webp" alt="" width="2560" height="1440" fetchpriority="high" />
+    <div class="theme-container sh-hero__text">
+      <h1>جهّز دراجتك للطريق الطويل</h1>
+      <div class="sh-hero__side">
+        <p>شنط وعدة سفر للدراجات النارية. احسب رحلتك وخذ على قدها.</p>
+        <div class="sh-actions">
+          <a class="sh-btn sh-btn--light" href="#sahwa-trip">احسب رحلتك</a>
+          <a class="sh-link" href="#shop">كل الشنط</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <ul class="theme-container sh-stats">
+    <li><b>٨</b><span>لتر أصغر شنطة</span></li><li><b>٥٠</b><span>لتر طقم الجوانب</span></li><li><b>٤</b><span>أحزمة تثبيت</span></li><li><b>١٤</b><span>يوم للاستبدال</span></li>
+  </ul>
+  
+</section>
+
+
+
+
+
+
+<section section-id="sahwa-trip" id="sahwa-trip" class="sahwa sh-trip" data-speed="100" data-day="700" data-over="أغراضك أكثر من الشنط، خفّف شوي.">
+  <img class="sh-trip__photo" src="photos/ride.jpg" alt="" width="2400" height="1200" loading="lazy" />
+  <div class="theme-container">
+    <div class="sh-head">
+      <h2 class="sh-title">كم مرة بتوقف؟</h2>
+      <p class="sh-lead">اختر المشوار وقل لنا عن دراجتك، ونعطيك وقفات البنزين وحجم الشنط.</p>
+    </div>
+    <div class="sh-trip__grid">
+      <div class="sh-trip__form">
+        
+        <fieldset class="sh-ask"><legend>وين رايح؟</legend>
+          <div class="sh-routes" data-group="route"><button type="button" aria-pressed="true" data-v="949"><span>الرياض إلى جدة</span><b>٩٤٩</b></button><button type="button" aria-pressed="false" data-v="700"><span>جدة إلى العلا</span><b>٧٠٠</b></button><button type="button" aria-pressed="false" data-v="625"><span>جدة إلى أبها</span><b>٦٢٥</b></button><button type="button" aria-pressed="false" data-v="560"><span>الطائف إلى أبها</span><b>٥٦٠</b></button><button type="button" aria-pressed="false" data-v="397"><span>الرياض إلى الدمام</span><b>٣٩٧</b></button></div>
+        </fieldset>
+        
+        <label class="sh-range"><span>المسافة</span><output class="sh-km-o"></output><input type="range" class="sh-km" min="50" max="1500" step="1" value="949" /></label>
+        <label class="sh-range"><span>خزان البنزين</span><output class="sh-tank-o"></output><input type="range" class="sh-tank" min="4" max="30" step="1" value="15" /></label>
+        <label class="sh-range"><span>صرفية كل ١٠٠ كم</span><output class="sh-use-o"></output><input type="range" class="sh-use" min="2" max="9" step="0.5" value="5" /></label>
+        <label class="sh-range"><span>كم ليلة؟</span><output class="sh-nights-o"></output><input type="range" class="sh-nights" min="0" max="10" step="1" value="2" /></label>
+        <fieldset class="sh-ask sh-ask--people"><legend>مين معك؟</legend>
+          <div class="sh-seg" data-group="people"><button type="button" aria-pressed="true" data-v="1">لحالي</button><button type="button" aria-pressed="false" data-v="2">معي راكب</button></div>
+        </fieldset>
+      </div>
+      <div class="sh-trip__out" aria-live="polite">
+        <p class="sh-trip__stops"><b class="sh-stops"></b><span class="sh-stops-t"></span></p>
+        <dl>
+          <div><dt>أول وقفة قبل</dt><dd class="sh-range-o"></dd></div>
+          <div><dt>ساعات القيادة</dt><dd class="sh-hours"></dd></div>
+          <div><dt>راحة للجسم</dt><dd class="sh-rests"></dd></div>
+          <div><dt>حجم الأغراض</dt><dd class="sh-litres"></dd></div>
+        </dl>
+        <h3>الشنط اللي تكفيك</h3>
+        <ul class="sh-pick"><li data-l="8"><a href="#shop"><span>شنطة تانكي</span><b>٨ لتر</b></a></li><li data-l="20"><a href="#shop"><span>شنطة ظهر</span><b>٢٠ لتر</b></a></li><li data-l="30"><a href="#shop"><span>شنطة ذيل</span><b>٣٠ لتر</b></a></li><li data-l="50"><a href="#shop"><span>طقم شنطتين جنب</span><b>٥٠ لتر</b></a></li></ul>
+        <p class="sh-over" hidden></p>
+      </div>
+    </div>
+    <p class="sh-note">نحسب الوقفة وباقي في الخزان ثلثه. الصرفية تزيد مع السرعة والهوا والحمولة، فتأكد من محطات طريقك قبل ما تطلع.</p>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="sahwa-trip"]');
+      if (!root) return;
+      var ar = function (n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }).replace('.', '٫'); };
+      var latin = function (s) { return String(s).replace(/[٠-٩]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.indexOf(d); }); };
+      var q = function (s) { return root.querySelector(s); };
+      var val = function (s) { return Number(q(s).value); };
+      var num = function (a, d) { return parseFloat(latin(root.getAttribute(a))) || d; };
+      var bags = Array.prototype.slice.call(root.querySelectorAll('.sh-pick li'));
+      // Arabic counting: 1 and 2 have their own words, 3 to 10 take the plural, 11 and up the singular
+      function count(n, none, one, two, few, many) { return n === 0 ? none : n === 1 ? one : n === 2 ? two : ar(n) + ' ' + (n <= 10 ? few : many); }
+      function pick(need) {
+        var best = null, all = 1 << bags.length;
+        for (var m = 1; m < all; m++) {
+          var sum = 0, c = 0;
+          for (var i = 0; i < bags.length; i++) if (m & (1 << i)) { sum += Number(bags[i].getAttribute('data-l')); c++; }
+          if (sum >= need && (!best || c < best.c || (c === best.c && sum < best.sum))) best = { m: m, c: c, sum: sum };
+        }
+        return best;
+      }
+      function draw() {
+        var km = val('.sh-km'), tank = val('.sh-tank'), use = val('.sh-use'), nights = val('.sh-nights');
+        var riders = Number(q('[data-group="people"] [aria-pressed="true"]').getAttribute('data-v'));
+        var range = Math.max(1, Math.floor(tank / use * 100 * 2 / 3)), stops = Math.max(0, Math.ceil(km / range) - 1);
+        var hours = km / num('data-speed', 100), half = Math.round(hours * 2) / 2, days = Math.ceil(km / num('data-day', 700));
+        var rests = Math.max(0, Math.ceil(hours / 2) - 1), litres = 5 + riders * (12 + 6 * Math.min(nights, 5)), best = pick(litres);
+        q('.sh-km-o').textContent = ar(km) + ' كم';
+        q('.sh-tank-o').textContent = ar(tank) + ' لتر';
+        q('.sh-use-o').textContent = ar(use) + ' لتر';
+        q('.sh-nights-o').textContent = count(nights, 'بدون مبيت', 'ليلة', 'ليلتين', 'ليالي', 'ليلة');
+        q('.sh-stops').textContent = ar(stops);
+        q('.sh-stops-t').textContent = stops === 0 ? 'ما تحتاج توقف للبنزين' : stops > 1 && stops < 11 ? 'وقفات بنزين' : 'وقفة بنزين';
+        q('.sh-range-o').textContent = stops ? ar(range) + ' كم' : 'توصل قبلها';
+        q('.sh-hours').textContent = count(half < 1 ? 1 : half, '', 'ساعة', 'ساعتين', 'ساعات', 'ساعة') + (days > 1 ? '، وزّعها على ' + count(days, '', '', 'يومين', 'أيام', 'يوم') : '');
+        q('.sh-rests').textContent = count(rests, 'ما تحتاج', 'مرة وحدة', 'مرتين', 'مرات', 'مرة');
+        q('.sh-litres').textContent = ar(litres) + ' لتر';
+        bags.forEach(function (b, i) { b.classList.toggle('is-on', !best || !!(best.m & (1 << i))); });
+        q('.sh-over').hidden = !!best || !bags.length;
+        q('.sh-over').textContent = root.getAttribute('data-over');
+        root.querySelectorAll('[data-group="route"] button').forEach(function (b) { b.setAttribute('aria-pressed', Number(b.getAttribute('data-v')) === km ? 'true' : 'false'); });
+      }
+      root.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-group] button');
+        if (!b) return;
+        if (b.parentNode.getAttribute('data-group') === 'route') q('.sh-km').value = b.getAttribute('data-v');
+        else b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        draw();
+      });
+      root.addEventListener('input', draw);
+      draw();
+    })();
+  </script>
+</section><section class="shop" id="shop"><div class="theme-container"><div class="sh"><h2 class="sh-title">الشنط والعدة</h2><a class="sh-link" href="#shop">كل المنتجات</a></div><div class="grid"><a class="pc" href="product.html?p=0"><span class="pc__img"><img src="products/01-leather-side.jpg" alt="شنطة جنب جلد" loading="lazy"></span><span class="pc__meta"><span>شنط جانبية</span></span><h3>شنطة جنب جلد</h3><p class="pc__price"><b>٥٤٩ ر.س</b></p></a><a class="pc" href="product.html?p=1"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/02-tail-bag.jpg" alt="شنطة ذيل ٣٠ لتر" loading="lazy"></span><span class="pc__meta"><span>شنطة ذيل</span></span><h3>شنطة ذيل ٣٠ لتر</h3><p class="pc__price"><b>٣٢٩ ر.س</b> <s>٣٨٩ ر.س</s></p></a><a class="pc" href="product.html?p=2"><span class="pc__img"><img src="products/03-roll-top.jpg" alt="شنطة ظهر بلفة" loading="lazy"></span><span class="pc__meta"><span>شنط ظهر</span></span><h3>شنطة ظهر بلفة</h3><p class="pc__price"><b>٣١٩ ر.س</b></p></a><a class="pc" href="product.html?p=3"><span class="pc__img"><img src="products/04-tank-bag.jpg" alt="شنطة تانكي" loading="lazy"></span><span class="pc__meta"><span>شنطة تانكي</span></span><h3>شنطة تانكي</h3><p class="pc__price"><b>٢٥٩ ر.س</b></p></a><a class="pc" href="product.html?p=4"><span class="pc__img"><img src="products/05-canvas-bag.jpg" alt="شنطة سفر قماش" loading="lazy"></span><span class="pc__meta"><span>شنطة ذيل</span></span><h3>شنطة سفر قماش</h3><p class="pc__price"><b>٢٧٩ ر.س</b></p></a><a class="pc" href="product.html?p=5"><span class="pc__img"><img src="products/06-light-pack.jpg" alt="شنطة ظهر خفيفة" loading="lazy"></span><span class="pc__meta"><span>شنط ظهر</span></span><h3>شنطة ظهر خفيفة</h3><p class="pc__price"><b>١٦٩ ر.س</b></p></a><a class="pc" href="product.html?p=6"><span class="pc__img"><img src="products/07-bedroll.jpg" alt="شنطة ظهر مع لفة نوم" loading="lazy"></span><span class="pc__meta"><span>شنط ظهر</span></span><h3>شنطة ظهر مع لفة نوم</h3><p class="pc__price"><b>٤٢٩ ر.س</b></p></a><a class="pc" href="product.html?p=7"><span class="pc__img"><span class="tag">تخفيض</span><img src="products/08-hard-cases.jpg" alt="طقم شنطتين صلبة" loading="lazy"></span><span class="pc__meta"><span>شنط جانبية</span></span><h3>طقم شنطتين صلبة</h3><p class="pc__price"><b>١٬٠٩٠ ر.س</b> <s>١٬٢٩٠ ر.س</s></p></a></div></div></section>
+
+
+<section section-id="sahwa-bags" id="sahwa-bags" class="sahwa sh-bags">
+  <div class="sh-bags__grid">
+    <img src="photos/bags.jpg" alt="" width="1400" height="1800" loading="lazy" />
+    <div class="sh-bags__list">
+      <h2 class="sh-title">كل شنطة لها مكان</h2>
+      <ul>
+        
+        <li><a href="#shop">
+          <h3>التانكي</h3>
+          <p>قدامك على طول. الجوال والمحفظة والماء.</p>
+          <span><b>٨</b>لتر</span>
+        </a></li>
+        
+        <li><a href="#shop">
+          <h3>الظهر</h3>
+          <p>تنزل معك وين ما وقفت.</p>
+          <span><b>٢٠</b>لتر</span>
+        </a></li>
+        
+        <li><a href="#shop">
+          <h3>الذيل</h3>
+          <p>على المقعد الخلفي، لملابس ليلتين.</p>
+          <span><b>٣٠</b>لتر</span>
+        </a></li>
+        
+        <li><a href="#shop">
+          <h3>الجوانب</h3>
+          <p>الثقيل ينزل تحت، فتبقى الدراجة ثابتة.</p>
+          <span><b>٥٠</b>لتر</span>
+        </a></li>
+        
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+
+<section section-id="sahwa-roads" id="sahwa-roads" class="sahwa sh-roads">
+  <div class="theme-container">
+    <div class="sh-head">
+      <h2 class="sh-title">طرق تستاهل</h2>
+      <p class="sh-lead">ثلاث رحلات من داخل المملكة، من ويكند قصير إلى أسبوع كامل.</p>
+    </div>
+    <ul>
+      
+      <li>
+        <img src="photos/road-1.jpg" alt="" width="1600" height="1200" loading="lazy" />
+        <div>
+          <p class="sh-roads__km"><b>٢٦٠</b> كم</p>
+          <h3>تبوك إلى العلا</h3>
+          <p>خط مفتوح بين الجبال، وينفع لويكند.</p>
+        </div>
+      </li>
+      
+      <li>
+        <img src="photos/road-2.jpg" alt="" width="1600" height="1200" loading="lazy" />
+        <div>
+          <p class="sh-roads__km"><b>٥٦٠</b> كم</p>
+          <h3>الطائف إلى أبها</h3>
+          <p>مرتفعات ومنعطفات. خذ معك طبقة دافية.</p>
+        </div>
+      </li>
+      
+      <li>
+        <img src="photos/road-3.jpg" alt="" width="1600" height="1200" loading="lazy" />
+        <div>
+          <p class="sh-roads__km"><b>٦٢٥</b> كم</p>
+          <h3>جدة إلى أبها</h3>
+          <p>تبدأ من البحر وتنتهي فوق السحاب.</p>
+        </div>
+      </li>
+      
+    </ul>
+  </div>
+</section><footer><div class="theme-container"><div><img src="assets/images/sahwa/logo.svg" alt=""><p>شنط وعدة سفر للدراجات النارية، على قد رحلتك.</p></div><div><h4>المتجر</h4><ul><li>شنط جانبية</li><li>شنط ذيل</li><li>شنط ظهر</li><li>عدة الطريق</li></ul></div><div><h4>المساعدة</h4><ul><li>كيف أثبّت الشنطة؟</li><li>وش آخذ معي؟</li><li>الشحن والاستبدال</li></ul></div><p class="legal">متجر تجريبي لثيم صهوة من TITHEMI. المنتجات والأسعار للعرض فقط، وصور الطرق تعبيرية. الصور من Unsplash (رخصة Unsplash).</p></div></footer></body></html>
