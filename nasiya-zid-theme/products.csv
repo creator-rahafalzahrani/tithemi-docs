@@ -1,0 +1,13 @@
+sku,name_ar,name_en,category,size,price_sar,sale_price_sar,stock,variants,image,description_ar,description_en,use,way
+NS-01,سيروم المفرق,Parting serum,أعتني,٣٠ مل، تكفي ٣٠ يوم,135,,20,الكمية: علبة / ٣ علب,01-parting-serum.jpg,قطّارة دقيقة توصل للفروة، مو للشعر.,"A fine dropper that reaches the scalp, not the hair.",مرة باليوم,care
+NS-02,غسول الحارة,Everyday shampoo,أعتني,٣٠٠ مل,75,,28,الكمية: حبة / حبتين,02-everyday-shampoo.jpg,للاستخدام اليومي، وبدون ريحة قوية.,"For every day, with only a faint scent.",كل يوم,care
+NS-03,بلسم خفيف,Light conditioner,أعتني,٣٠٠ مل,75,59,19,الكمية: حبة / حبتين,03-light-conditioner.jpg,على الأطراف بس، عشان ما يثقل الشعر الخفيف.,"For the ends only, so fine hair stays light.",مرتين بالأسبوع,care
+NS-04,واقي شمس الهامة,Crown sunscreen,أحلق,١٠٠ مل، حماية ٥٠,99,,23,الكمية: حبة / حبتين,04-crown-sunscreen.jpg,للراس المحلوق وللفراغ اللي تحت الشمس.,For a shaved head and for the gap that faces the sun.,قبل الطلعة,shave
+NS-05,كريم تغطية الفراغ,Scalp cover cream,أغطي,٤٠ مل,109,,14,اللون: أسود / رمادي,05-cover-cream.jpg,يخفف بياض الفروة عند خط الشعر، مكان ما الألياف ما تمسك.,"Tones down the scalp at the hairline, where fibres do not hold.",بالإصبع على فروة ناشفة,cover
+NS-06,مشطين خشب,Pair of wooden combs,أغطي,ضيق وعريض,55,,30,الكمية: حبة / حبتين,06-wooden-combs.jpg,العريض للشعر الرطب، والضيق ترسم فيه المفرق.,"Wide for damp hair, narrow to draw the parting.",كل يوم,cover
+NS-07,كاب أبيض,White cap,أحلق,مقاس يتعدل,65,,21,اللون: أبيض / أسود,07-white-cap.jpg,سادة وعالي من فوق، وما يلمس الفروة.,"Plain, high at the top, and clear of the scalp.",وقت الشمس,shave
+NS-08,بخاخ ماء ناعم,Fine mist sprayer,أغطي,٣٠٠ مل,35,,33,الكمية: حبة / حبتين,08-mist-sprayer.jpg,رذاذ خفيف يرتب الشعر بدون ما يبلله.,A light mist that settles hair without soaking it.,قبل التصفيف,cover
+NS-09,منشفتين قطن,Two cotton towels,أحلق,٥٠ × ٩٠ سم,89,69,16,اللون: عنابي وسماوي / أبيض,09-cotton-towels.jpg,طبطب، لا تفرك. تشرب الموية بسرعة.,"Pat, do not rub. They dry fast.",بعد كل غسلة,shave
+NS-10,شفرة أمان بيد خشب,Wooden safety razor,أحلق,مع ٥ شفرات,119,,12,الكمية: حبة / حبتين,10-safety-razor.jpg,وزنها يحلق عنك. خفف يدك وامش مع اتجاه الشعر.,"Its weight does the work. Go lightly, with the grain.",مرتين بالأسبوع,shave
+NS-11,مرطب بعد الحلاقة,After-shave balm,أحلق,٥٠ مل,79,,18,الكمية: حبة / حبتين,11-after-shave-balm.jpg,بدون كحول، ويهدي الاحمرار.,"Alcohol free, calms redness.",بعد كل حلاقة,shave
+NS-12,زيت قبل الغسيل,Pre-wash oil,أعتني,٥٠ مل,69,,0,الكمية: حبة / حبتين,12-pre-wash-oil.jpg,للفروة الناشفة، ينشطف مع الغسول. نفد ويرجع قريب.,"For a dry scalp, rinses out with shampoo. Sold out, back soon.",مرة بالأسبوع قبل الغسيل,care

@@ -1,0 +1,153 @@
+/*
+ * Nasiya (ناصية, the forelock, and the corner of a street): hair care for men as a map (library family U, map-led).
+ * Sea, land, park and road colours of a paper city map; street signs in ink. One bundled face, AQ Normal Sans, drawn for
+ * signs. Round corners belong to the app panel and the signs only.
+ */
+@font-face { font-family: 'Nasiya Sans'; src: url('../fonts/AQNormalSans-VF.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+:root {
+  --ns-ink: #1D2B3A;
+  --ns-sea: #9FD6E6;
+  --ns-land: #EFF2EA;
+  --ns-park: #BCE0B0;
+  --ns-road: #FFD257;
+  --ns-care: #17784A;
+  --ns-cover: #2A55D6;
+  --ns-shave: #D6392B;
+  --ns-font: 'Nasiya Sans', var(--font-family, sans-serif), sans-serif;
+}
+.nasiya { position: relative; color: var(--ns-ink); font-family: var(--ns-font); font-weight: 400; line-height: 1.75; }
+.nasiya *, .nasiya *::before, .nasiya *::after { box-sizing: border-box; }
+.nasiya ul, .nasiya ol { list-style: none; margin: 0; padding: 0; }
+.nasiya p, .nasiya h2 { margin: 0; }
+.nasiya button { font: inherit; color: inherit; cursor: pointer; }
+.nasiya [hidden] { display: none !important; }
+.ns-title { font-weight: 800; font-size: clamp(2.5rem, 5vw, 5.25rem); line-height: 1.25; text-wrap: balance; }
+.ns-small { font-size: .9375rem; }
+.nasiya .ns-btn { display: flex; align-items: center; justify-content: center; min-block-size: 3.5rem; padding: .5rem 2rem; border-radius: .875rem; background: var(--ns-way, var(--ns-ink)); color: #fff; font-weight: 700; font-size: 1.125rem; transition: filter .2s; }
+.nasiya .ns-btn:hover { filter: brightness(.86); }
+.nasiya :focus-visible { outline: 3px solid var(--ns-ink); outline-offset: 3px; }
+
+/* the map */
+.ns-map { --ns-way: var(--ns-care); background: var(--ns-sea); overflow: hidden; min-block-size: max(min(56rem, 60vw), min(68rem, 100svh - 6rem)); display: grid; align-items: center; }
+.ns-map[data-way=cover] { --ns-way: var(--ns-cover); }
+.ns-map[data-way=shave] { --ns-way: var(--ns-shave); }
+.ns-map[data-place=qafa] { --ns-way: var(--ns-ink); }
+.ns-map__sea { position: absolute; inset-block: 0; inset-inline: min(30vw, 30rem) 0; }
+.ns-map__turn { position: absolute; inset-block-start: 50%; left: 50%; inline-size: min(100%, 74.6vw, 74.5rem); aspect-ratio: 4 / 3; translate: -50% -50%; }
+.ns-map__turn img, .ns-map__turn svg { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; overflow: visible; }
+.ns-area { fill: var(--ns-way); opacity: 0; cursor: pointer; transition: opacity .2s; }
+.ns-area:hover { opacity: .14; }
+.ns-area.is-on { opacity: .3; }
+.ns-route path { fill: none; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; }
+.ns-route__case { stroke: #fff; stroke-width: 17; }
+.ns-route__line { stroke: var(--ns-way); stroke-width: 10; stroke-dasharray: 1; animation: ns-go 1.1s cubic-bezier(.5, 0, .2, 1) both; }
+@keyframes ns-go { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.ns-names { pointer-events: none; }
+.ns-names text { font: 800 27px var(--ns-font); fill: var(--ns-ink); stroke: #fff; stroke-width: 7px; stroke-linejoin: round; paint-order: stroke; text-anchor: middle; transform-box: fill-box; transform-origin: center; }
+.ns-names .is-on { font-size: 36px; }
+.ns-names .ns-names__small { font-weight: 500; font-size: 18px; stroke-width: 5px; stroke: rgba(255, 255, 255, .8); }
+.ns-here { fill: var(--ns-cover); stroke: #fff; stroke-width: 6; pointer-events: none; }
+.ns-pin { pointer-events: none; transition: transform .5s cubic-bezier(.3, 1.4, .5, 1); }
+.ns-pin path { fill: var(--ns-way); stroke: #fff; stroke-width: 4; }
+.ns-pin circle { fill: #fff; }
+.ns-panel { position: relative; inline-size: min(34vw, 29rem); margin: clamp(1.5rem, 3vw, 3rem); margin-inline-start: clamp(1.25rem, 3.4vw, 3.5rem); padding: clamp(1.5rem, 2.2vw, 2.25rem); display: grid; gap: 1.25rem; background: #fff; border-radius: 1.5rem; box-shadow: 0 1.25rem 3rem rgba(29, 43, 58, .22); }
+.ns-panel .ns-title { font-size: clamp(2.25rem, 3.5vw, 3.375rem); }
+.ns-places { display: flex; flex-wrap: wrap; gap: .375rem; }
+.ns-places button { flex: 1 0 auto; min-block-size: 2.75rem; padding: .25rem .5rem; font-size: 1rem; border: 0; border-radius: .75rem; background: var(--ns-land); font-weight: 600; }
+.ns-places button:not([aria-checked=true]):hover { background: var(--ns-sea); }
+.ns-places [aria-checked=true] { background: var(--ns-ink); color: #fff; }
+.ns-ways { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border-block-end: 2px solid var(--ns-land); }
+.ns-ways button { display: grid; padding: .5rem .25rem .625rem; border: 0; border-block-end: 4px solid transparent; margin-block-end: -2px; background: none; }
+.ns-ways b { font-weight: 800; font-size: 1.25rem; line-height: 1.5; }
+.ns-ways small { font-size: 1rem; }
+.ns-ways [aria-checked=true] { border-color: var(--ns-way); color: var(--ns-way); }
+.ns-ways button:disabled { opacity: .35; cursor: default; border-color: transparent; color: inherit; }
+.ns-answers { min-block-size: 19.5rem; }
+.ns-answer { display: grid; gap: 1.125rem; }
+.ns-answer__to strong { display: block; font-weight: 800; font-size: clamp(1.375rem, 1.8vw, 1.6875rem); line-height: 1.5; color: var(--ns-way); }
+.ns-answer li { position: relative; padding-block-end: .75rem; padding-inline-start: 2rem; line-height: 1.6; }
+.ns-answer li::before { content: ''; position: absolute; inset-inline-start: .1875rem; inset-block-start: .4em; inline-size: 1rem; block-size: 1rem; border: 4px solid var(--ns-way); border-radius: 50%; background: #fff; z-index: 1; }
+.ns-answer li:not(:last-child)::after { content: ''; position: absolute; inset-inline-start: .5625rem; inset-block: .9em -.6em; inline-size: 4px; background: var(--ns-way); }
+
+/* streets */
+.ns-streets { background: #fff; padding-block: clamp(4rem, 8vw, 8rem); }
+.ns-streets ul { display: grid; grid-template-columns: 1.05fr .75fr .75fr; grid-template-rows: repeat(2, clamp(16rem, 25vw, 27rem)); gap: 12px; margin-block-start: clamp(2rem, 4vw, 4rem); }
+.ns-streets li { position: relative; overflow: hidden; background: var(--ns-land); }
+.ns-streets li:nth-child(1) { grid-row: 1 / 3; }
+.ns-streets li:nth-child(2) { grid-column: 2 / 4; }
+.ns-streets [data-count='3'] li:nth-child(3), .ns-streets [data-count='2'] li:nth-child(2) { grid-column: 2 / 4; }
+.ns-streets [data-count='2'] li:nth-child(2) { grid-row: 1 / 3; }
+.ns-streets [data-count='1'] li { grid-column: 1 / 4; }
+.ns-streets img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+.ns-streets li:nth-child(1) img { object-position: 50% 60%; }
+.ns-sign { position: absolute; inset-block-end: 1.25rem; inset-inline-start: 1.25rem; max-inline-size: calc(100% - 2.5rem); padding: .75rem 1.5rem .875rem; border-radius: .75rem; background: var(--ns-ink); color: #fff; box-shadow: inset 0 0 0 4px var(--ns-ink), inset 0 0 0 6px #fff; }
+.ns-sign strong { display: block; font-weight: 800; font-size: clamp(1.5rem, 2.4vw, 2.5rem); line-height: 1.45; }
+.ns-sign span { display: block; line-height: 1.6; }
+
+/* the week line */
+.ns-week { --ns-way: var(--ns-care); background: var(--ns-land); padding-block: clamp(4rem, 8vw, 8rem); }
+.ns-week[data-line=cover] { --ns-way: var(--ns-cover); }
+.ns-week[data-line=shave] { --ns-way: var(--ns-shave); }
+.ns-week header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.5rem 3rem; }
+.ns-week header p { font-size: 1.1875rem; }
+.ns-lines { display: flex; gap: .5rem; }
+.ns-lines button { min-block-size: 3.25rem; padding: .25rem 1.75rem; border: 0; border-radius: 99px; background: #fff; font-weight: 700; font-size: 1.125rem; }
+.ns-lines [aria-selected=true] { background: var(--ns-way); color: #fff; }
+.ns-week svg { display: block; inline-size: 100%; block-size: auto; margin-block: clamp(2rem, 4vw, 4rem) 1.25rem; }
+.ns-week path { fill: none; stroke-width: 12; stroke-linejoin: round; }
+.ns-week circle { fill: #fff; stroke: var(--ns-ink); stroke-width: 6; opacity: 0; }
+.ns-week g { stroke: var(--ns-care); opacity: .22; transition: opacity .2s; }
+.ns-week g[data-line=cover] { stroke: var(--ns-cover); }
+.ns-week g[data-line=shave] { stroke: var(--ns-shave); }
+.ns-week[data-line=care] g[data-line=care], .ns-week[data-line=cover] g[data-line=cover], .ns-week[data-line=shave] g[data-line=shave] { opacity: 1; }
+.ns-week[data-line=care] g[data-line=care] circle, .ns-week[data-line=cover] g[data-line=cover] circle, .ns-week[data-line=shave] g[data-line=shave] circle { opacity: 1; }
+.ns-week ol { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); text-align: center; }
+.ns-week li { padding-inline: .5rem; }
+.ns-week li strong { display: inline-block; font-weight: 800; font-size: clamp(1.125rem, 1.7vw, 1.625rem); padding-inline: .75rem; border-radius: .5rem; }
+.ns-week li span { display: block; line-height: 1.6; }
+.ns-week .is-off strong { font-weight: 400; }
+.ns-week [aria-current] strong { background: var(--ns-road); }
+
+/* the turn */
+.ns-turn { background: var(--ns-road); overflow: hidden; }
+.ns-turn__rail { block-size: clamp(3.5rem, 6vw, 6rem); background: var(--ns-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23FFD257' d='M62 0H98L48 50L98 100H62L12 50Z'/%3E%3C/svg%3E") center / auto 100% repeat-x; }
+.ns-turn__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, .85fr); gap: clamp(2rem, 4vw, 5rem); align-items: center; padding-block: clamp(3rem, 6vw, 6rem); }
+.ns-turn svg { inline-size: 100%; block-size: auto; }
+.ns-turn rect { fill: var(--ns-road); stroke: var(--ns-ink); stroke-width: 12; }
+.ns-turn path { fill: none; stroke: var(--ns-ink); stroke-width: 26; stroke-linejoin: miter; }
+.ns-turn .ns-turn__tip { fill: var(--ns-ink); stroke: none; }
+.ns-turn ul { margin-block-start: 1.25rem; font-weight: 600; font-size: clamp(1.1875rem, 1.6vw, 1.5rem); }
+.ns-turn li { padding-block: .625rem; }
+.ns-turn li + li { border-block-start: 2px solid var(--ns-ink); }
+.nasiya .ns-turn__fact { font-weight: 700; font-size: clamp(1.375rem, 2vw, 2rem); line-height: 1.55; align-self: end; }
+.ns-turn__fact small { display: block; font-weight: 400; font-size: 1rem; margin-block-start: .75rem; }
+
+@media (max-width: 900px) {
+  .ns-map { display: block; }
+  /* a phone holds the map with the face up; the names turn back to be read */
+  .ns-map__sea { position: relative; inset: auto; aspect-ratio: 390 / 500; }
+  .ns-map__turn { inline-size: 131%; rotate: 90deg; }
+  .ns-names text { rotate: -90deg; font-size: 38px; stroke-width: 9px; }
+  .ns-names .is-on { font-size: 48px; }
+  .ns-names .ns-names__small { font-size: 27px; }
+  .ns-names .ns-names__ear { translate: 40px 0; }
+  .ns-names [data-place=hama] { translate: 60px 0; }
+  .ns-pin path, .ns-pin circle { rotate: -90deg; scale: 1.25; }
+  .ns-panel { inline-size: auto; margin: 0; padding: 1.75rem 1.25rem 2rem; border-radius: 1.5rem 1.5rem 0 0; box-shadow: none; }
+  .ns-panel .ns-title { font-size: 2.5rem; }
+  .ns-answers { min-block-size: 0; }
+  .ns-streets ul { display: grid; grid-template-columns: 1fr; grid-template-rows: none; }
+  .ns-streets li:nth-child(n) { grid-column: 1; grid-row: auto; aspect-ratio: 1; }
+  .ns-sign { inset-block-end: .875rem; inset-inline-start: .875rem; }
+  .ns-lines { inline-size: 100%; }
+  .ns-lines button { flex: 1; padding-inline: .5rem; }
+  .ns-week svg { display: none; }
+  .ns-week ol { grid-template-columns: 1fr; text-align: start; margin-block-start: 2rem; }
+  .ns-week li { position: relative; display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; min-block-size: 3.5rem; padding-inline: 2.75rem 0; }
+  .ns-week li strong { justify-self: start; margin-inline-start: -.5rem; padding-inline: .5rem; }
+  .ns-week li::before { content: ''; position: absolute; inset-block: 0; inset-inline-start: .5rem; inline-size: 8px; background: var(--ns-way); }
+  .ns-week li:not(.is-off)::after { content: ''; position: absolute; inset-inline-start: 0; inset-block-start: calc(50% - .75rem); inline-size: 1.5rem; block-size: 1.5rem; border-radius: 50%; border: 5px solid var(--ns-ink); background: #fff; }
+  .ns-turn__in { grid-template-columns: 1fr; gap: 1.5rem; }
+  .ns-turn svg { inline-size: 11rem; }
+}
+@media (prefers-reduced-motion: reduce) { .nasiya *, .ns-route__line { animation: none !important; transition: none !important; } }
