@@ -1,0 +1,210 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مهاد | متجر تجريبي</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600&display=swap"><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Vazirmatn',system-ui,sans-serif;background:#E4E8E6;color:#1F2D36;line-height:1.9;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}ul,ol{list-style:none}img{max-width:100%;display:block}button{font:inherit}h3{font-weight:400}b{font-weight:600}
+.theme-container{max-width:1472px;margin-inline:auto;padding-inline:44px}
+.top{position:absolute;inset-inline:0;top:0;z-index:5}.top .theme-container{display:flex;align-items:flex-end;gap:40px;height:104px}.top nav{display:flex;gap:36px;font-size:17px;padding-bottom:2px}.top nav a:hover{border-bottom:1px solid}.top .logo img{height:62px;width:auto}.top .tools{margin-inline-start:auto;font-weight:600;border-bottom:1px solid}
+.shop{padding-block:clamp(80px,9vw,144px)}.sh{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:clamp(36px,4vw,64px)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:64px 28px;padding-bottom:168px}.pc:nth-child(4n+2){transform:translateY(56px)}.pc:nth-child(4n+3){transform:translateY(112px)}.pc:nth-child(4n){transform:translateY(168px)}
+.pc{display:block}.pc__img{display:block;aspect-ratio:4/5;overflow:hidden;margin-bottom:14px;border-bottom:1px solid #1F2D36}.pc__img img{width:100%;height:100%;object-fit:cover;transition:transform .9s}.pc:hover .pc__img img{transform:scale(1.04)}
+.pc h3{font-size:19px;line-height:1.7}.pc__price b{font-weight:600}.pc__price s,.price s{white-space:nowrap;color:#52626B;font-size:15px;margin-inline-start:6px}.tag{margin-inline-start:12px;background:#E8F25A;padding:1px 10px;font-weight:600;font-size:15px}.tag--out{background:#1F2D36;color:#fff}
+footer{background:#1F2D36;color:#fff;padding-block:clamp(56px,6vw,96px) 32px}footer .theme-container{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}footer img{height:110px;width:auto;margin-bottom:20px}footer h4{font-weight:600;font-size:17px;margin-bottom:8px}footer li{line-height:2.2}footer .legal{grid-column:1/-1;padding-top:32px;font-size:15px;color:#C3CFD3}
+.inner .top{position:static;background:#E4E8E6}.pp{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,104px);align-items:end;padding-block:40px clamp(64px,7vw,110px)}.pp__img{aspect-ratio:1.02;overflow:hidden}.pp__img img{width:100%;height:100%;object-fit:cover}
+.pp__info{display:flex;flex-direction:column;gap:18px}.crumbs{font-size:15px;color:#52626B}.pp h1{font-family:'Sepehr';font-weight:100;font-size:clamp(48px,5.6vw,92px);line-height:1.35}.price{font-size:24px}
+.opt{display:flex;flex-direction:column;gap:8px;font-weight:600}.opt div{display:flex;flex-wrap:wrap;gap:24px}.chip{border:0;border-bottom:1px solid transparent;padding:8px 0;min-height:44px;background:none;cursor:pointer;color:#1F2D36;font-weight:400}.chip[aria-checked=true]{border-color:#1F2D36;font-weight:600}
+.notes li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-block:9px;border-top:1px solid #AEBABC}.notes span{color:#52626B}
+@media(max-width:900px){.theme-container{padding-inline:20px}.grid{grid-template-columns:repeat(2,1fr);gap:36px 14px;padding-bottom:40px}.pc:nth-child(n){transform:none}.pc:nth-child(even){transform:translateY(40px)}.top nav{display:none}.top .theme-container{height:80px}.top .logo img{height:48px}.mhd-hero__text{padding-top:88px!important}.pp{grid-template-columns:1fr;padding-top:16px}footer .theme-container{grid-template-columns:1fr}.pc h3{font-size:17px}}</style><link rel="stylesheet" href="assets/css/mihad.css"></head><body><header class="top"><div class="theme-container"><a class="logo" href="index.html"><img src="assets/images/mihad/logo.svg" alt="مهاد"></a><nav><a href="index.html#shop">القطع</a><a href="index.html#mihad-range">المقاسات</a><a href="index.html#mihad-ascent">يكبر معه</a><a href="index.html#mihad-forest">الخشب</a></nav><span class="tools">السلة</span></div></header>
+
+
+
+<section section-id="mihad-hero" id="mihad-hero" class="mihad mhd-hero">
+  <div class="mhd-wall">
+    
+    <img src="assets/images/mihad/hero.webp" alt="" width="2880" height="1920" fetchpriority="high" />
+    
+    <div class="mhd-hero__text">
+      <h1>كم طوله اليوم؟</h1>
+      <p>اسحب الخط لين طوله، ونقول لك ارتفاع كرسيه ومكتبه وطول سريره.</p>
+    </div>
+    
+    <div class="mhd-scale">
+      <div class="mhd-line mhd-line--seat"><span>الكرسي</span><b></b></div>
+      <div class="mhd-line mhd-line--desk"><span>المكتب</span><b></b></div>
+      <div class="mhd-line mhd-line--child" role="slider" tabindex="0" aria-orientation="vertical" aria-label="طوله" aria-valuemin="80" aria-valuemax="180"><span>طوله</span><b></b><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 9l5-5 5 5M7 15l5 5 5-5" /></svg></i></div>
+    </div>
+    
+  </div>
+  
+  <div class="mhd-floor">
+    <div class="theme-container">
+      <dl aria-live="polite">
+        <div><dt>طول سريره</dt><dd class="mhd-bed"></dd></div>
+        <div><dt>المقاس اللي بعده</dt><dd class="mhd-next"></dd></div>
+      </dl>
+      <p class="mhd-note">الأرقام تقريبية من جدول أثاث المدارس الأوروبي EN 1729. الصح إن رجوله كاملة على الأرض وكوعه بمستوى المكتب.</p>
+      <a class="mhd-btn" href="#shop">شوف القطع</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="mihad-hero"]');
+      if (!root) return;
+      var SIZES = [[80, 21, 40], [94, 26, 46], [112, 31, 53], [120, 35, 59], [138, 38, 64], [153, 43, 71], [167, 46, 76]], BEDS = [120, 140, 160, 200], GROWTH = Math.max(1, 6.0), MIN = 80, MAX = 180, TOP = 200;
+      SIZES.sort(function (a, b) { return a[0] - b[0]; }); BEDS.sort(function (a, b) { return a - b; });
+      var q = function (s) { return root.querySelector(s); };
+      var scale = q('.mhd-scale'), child = q('.mhd-line--child');
+      var ar = function (n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+      var cm = function (n) { return ar(n) + ' سم'; };
+      function span(m) {
+        var y = Math.floor(m / 12), r = m % 12, out = [];
+        if (y) out.push(y === 1 ? 'سنة' : y === 2 ? 'سنتين' : ar(y) + ' سنوات');
+        if (r) out.push(r === 1 ? 'شهر' : r === 2 ? 'شهرين' : ar(r) + (r < 11 ? ' شهور' : ' شهر'));
+        return out.join(' و');
+      }
+      var h = 0;
+      function put(sel, n) { var el = q(sel); el.style.bottom = n / TOP * 100 + '%'; el.querySelector('b').textContent = cm(n); }
+      function set(n) {
+        h = Math.min(MAX, Math.max(MIN, Math.round(n)));
+        var i = 0; while (i < SIZES.length - 1 && h >= SIZES[i + 1][0]) i++;
+        var bed = BEDS.filter(function (b) { return b >= h + 20; })[0] || BEDS[BEDS.length - 1], next = SIZES[i + 1];
+        put('.mhd-line--child', h); put('.mhd-line--desk', SIZES[i][2]); put('.mhd-line--seat', SIZES[i][1]);
+        child.setAttribute('aria-valuenow', h); child.setAttribute('aria-valuetext', cm(h));
+        q('.mhd-bed').textContent = bed ? cm(bed) : '';
+        q('.mhd-bed').parentNode.hidden = !bed;
+        q('.mhd-next').textContent = next ? 'بعد ' + span(Math.max(1, Math.round((next[0] - h) / GROWTH * 12))) + ' تقريباً' : 'هذا آخر مقاس';
+      }
+      var at = function (e) { var r = scale.getBoundingClientRect(); return (r.bottom - e.clientY) / r.height * TOP; }, off = null;
+      child.addEventListener('pointerdown', function (e) { off = h - at(e); child.setPointerCapture(e.pointerId); child.classList.add('is-held'); });
+      child.addEventListener('pointermove', function (e) { if (off !== null) set(at(e) + off); });
+      ['pointerup', 'pointercancel'].forEach(function (n) { child.addEventListener(n, function () { off = null; child.classList.remove('is-held'); }); });
+      child.addEventListener('keydown', function (e) {
+        var step = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1, PageUp: 10, PageDown: -10, Home: MIN - h, End: MAX - h }[e.key];
+        if (step === undefined) return;
+        e.preventDefault(); set(h + step);
+      });
+      set(112);
+    })();
+  </script>
+  
+</section><section class="shop" id="shop"><div class="theme-container"><div class="sh"><h2 class="mhd-title">قطع تكبر معه</h2><a class="mhd-link" href="#shop">كل القطع</a></div><div class="grid"><a class="pc" href="product.html?p=0"><span class="pc__img"><img src="products/01-extending-bed.jpg" alt="سرير مهاد الممتد" loading="lazy"></span><h3>سرير مهاد الممتد</h3><p class="pc__price"><b>٢٬٨٩٠ ر.س</b></p></a><a class="pc" href="product.html?p=1"><span class="pc__img"><img src="products/02-crib-to-bed.jpg" alt="مهد يصير سرير صغير" loading="lazy"></span><h3>مهد يصير سرير صغير</h3><p class="pc__price"><b>١٬٨٩٠ ر.س</b> <s>٢٬١٩٠ ر.س</s><span class="tag">تخفيض</span></p></a><a class="pc" href="product.html?p=2"><span class="pc__img"><img src="products/03-rising-desk.jpg" alt="مكتب يرتفع معه" loading="lazy"></span><h3>مكتب يرتفع معه</h3><p class="pc__price"><b>١٬٨٩٠ ر.س</b></p></a><a class="pc" href="product.html?p=3"><span class="pc__img"><img src="products/04-moving-seat-chair.jpg" alt="كرسي بمقعد متحرك" loading="lazy"></span><h3>كرسي بمقعد متحرك</h3><p class="pc__price"><b>٦٩٠ ر.س</b></p></a><a class="pc" href="product.html?p=4"><span class="pc__img"><img src="products/05-play-table.jpg" alt="طاولة لعب مع كرسيين" loading="lazy"></span><h3>طاولة لعب مع كرسيين</h3><p class="pc__price"><b>٩٩٠ ر.س</b></p></a><a class="pc" href="product.html?p=5"><span class="pc__img"><img src="products/06-open-shelf.jpg" alt="رف مفتوح أبيض" loading="lazy"></span><h3>رف مفتوح أبيض</h3><p class="pc__price"><b>١٬١٥٠ ر.س</b></p></a><a class="pc" href="product.html?p=6"><span class="pc__img"><img src="products/07-hamper.jpg" alt="سلة تخزين بمقابض خشب" loading="lazy"></span><h3>سلة تخزين بمقابض خشب</h3><p class="pc__price"><b>٢١٠ ر.س</b> <s>٢٦٠ ر.س</s><span class="tag">تخفيض</span></p></a><a class="pc" href="product.html?p=7"><span class="pc__img"><img src="products/08-round-stool.jpg" alt="كرسي صغير دائري" loading="lazy"></span><h3>كرسي صغير دائري</h3><p class="pc__price"><b>٢٤٠ ر.س</b></p></a></div></div></section>
+
+
+<section section-id="mihad-ascent" id="mihad-ascent" class="mihad mhd-ascent">
+  
+  <img class="mhd-back" src="assets/images/mihad/ascent.webp" alt="" width="2000" height="3000" loading="lazy" />
+  
+  <div class="theme-container mhd-ascent__in">
+    <div class="mhd-ascent__head">
+      <h2 class="mhd-title">كل ما طلع، طلعت معه</h2>
+      <p class="mhd-lead">ابدأ من تحت: أول يوم له في البيت، وفوق كل محطة، محطة أطول.</p>
+    </div>
+    <ol reversed>
+      
+      <li class="mhd-stop">
+        <p class="mhd-stop__height"><b>١٥٠</b><span>سم</span></p>
+        <div class="mhd-stop__body">
+          <img src="photos/step-4.jpg" alt="سرير دورين" width="1500" height="1300" loading="lazy" />
+          <h3>سرير دورين</h3>
+          <p>نفس الألواح، فوقها دور ثاني لأخوه.</p>
+        </div>
+      </li>
+      
+      <li class="mhd-stop">
+        <p class="mhd-stop__height"><b>١٢٠</b><span>سم</span></p>
+        <div class="mhd-stop__body">
+          <img src="photos/step-3.jpg" alt="أول مكتب" width="1500" height="1300" loading="lazy" />
+          <h3>أول مكتب</h3>
+          <p>سطحه على ٥٩ سم، ويرتفع درجة كل ما طال.</p>
+        </div>
+      </li>
+      
+      <li class="mhd-stop">
+        <p class="mhd-stop__height"><b>٩٠</b><span>سم</span></p>
+        <div class="mhd-stop__body">
+          <img src="photos/step-2.jpg" alt="سرير صغير" width="1500" height="1300" loading="lazy" />
+          <h3>سرير صغير</h3>
+          <p>ينشال الجنب ويصير يطلع وينزل لحاله.</p>
+        </div>
+      </li>
+      
+      <li class="mhd-stop">
+        <p class="mhd-stop__height"><b>٥٠</b><span>سم</span></p>
+        <div class="mhd-stop__body">
+          <img src="photos/step-1.jpg" alt="مهد" width="1500" height="1300" loading="lazy" />
+          <h3>مهد</h3>
+          <p>قاعدته عالية، تاخذه وتنزّله بدون ما تنحني.</p>
+        </div>
+      </li>
+      
+    </ol>
+  </div>
+</section>
+
+
+
+<section section-id="mihad-range" id="mihad-range" class="mihad mhd-range">
+  
+  <img class="mhd-back" src="assets/images/mihad/range.webp" alt="" width="2880" height="1920" loading="lazy" />
+  
+  <div class="theme-container mhd-range__in">
+    <div class="mhd-range__head">
+      <h2 class="mhd-title">كل المقاسات</h2>
+      <p class="mhd-lead">لقيت طوله؟ تحته ارتفاع كرسيه ومكتبه بالسنتيمتر.</p>
+    </div>
+    <ul>
+      
+      <li style="--mhd-h:0.519">
+        <p class="mhd-peak"><b>٨٠</b><span>إلى ٩٤ سم</span></p>
+        <p class="mhd-foot"><span>الكرسي</span><b>٢١</b></p>
+        <p class="mhd-foot"><span>المكتب</span><b>٤٠</b></p>
+      </li>
+      
+      <li style="--mhd-h:0.619">
+        <p class="mhd-peak"><b>٩٤</b><span>إلى ١١٢ سم</span></p>
+        <p class="mhd-foot"><span>الكرسي</span><b>٢٦</b></p>
+        <p class="mhd-foot"><span>المكتب</span><b>٤٦</b></p>
+      </li>
+      
+      <li style="--mhd-h:0.663">
+        <p class="mhd-peak"><b>١١٢</b><span>إلى ١٢٠ سم</span></p>
+        <p class="mhd-foot"><span>الكرسي</span><b>٣١</b></p>
+        <p class="mhd-foot"><span>المكتب</span><b>٥٣</b></p>
+      </li>
+      
+      <li style="--mhd-h:0.762">
+        <p class="mhd-peak"><b>١٢٠</b><span>إلى ١٣٨ سم</span></p>
+        <p class="mhd-foot"><span>الكرسي</span><b>٣٥</b></p>
+        <p class="mhd-foot"><span>المكتب</span><b>٥٩</b></p>
+      </li>
+      
+      <li style="--mhd-h:0.845">
+        <p class="mhd-peak"><b>١٣٨</b><span>إلى ١٥٣ سم</span></p>
+        <p class="mhd-foot"><span>الكرسي</span><b>٣٨</b></p>
+        <p class="mhd-foot"><span>المكتب</span><b>٦٤</b></p>
+      </li>
+      
+      <li style="--mhd-h:0.923">
+        <p class="mhd-peak"><b>١٥٣</b><span>إلى ١٦٧ سم</span></p>
+        <p class="mhd-foot"><span>الكرسي</span><b>٤٣</b></p>
+        <p class="mhd-foot"><span>المكتب</span><b>٧١</b></p>
+      </li>
+      
+      <li style="--mhd-h:1.0">
+        <p class="mhd-peak"><b>١٦٧</b><span>إلى ١٨١ سم</span></p>
+        <p class="mhd-foot"><span>الكرسي</span><b>٤٦</b></p>
+        <p class="mhd-foot"><span>المكتب</span><b>٧٦</b></p>
+      </li>
+      
+    </ul>
+  </div>
+</section>
+
+
+<section section-id="mihad-forest" id="mihad-forest" class="mihad mhd-forest">
+  
+  <img class="mhd-back" src="assets/images/mihad/forest.webp" alt="" width="2400" height="1600" loading="lazy" />
+  
+  <div class="theme-container mhd-forest__in">
+    <ul>
+      <li><h3>بلوط وزان</h3><p>خشب صلب من غابات تنزرع من جديد، بدون نشارة مضغوطة.</p></li><li><h3>صبغ مائي</h3><p>على أساس ماء، ريحته خفيفة وتختفي بسرعة.</p></li><li><h3>حواف مدورة</h3><p>كل زاوية منعّمة باليد، حتى اللي ما تشوفها.</p></li><li><h3>براغي محسوبة</h3><p>تكفي كل الأطوال، ومعها مفتاح واحد.</p></li>
+    </ul>
+    <h2 class="mhd-title">وش فيه وش ما فيه</h2>
+  </div>
+</section><footer><div class="theme-container"><div><img src="assets/images/mihad/logo-light.svg" alt=""><p>مكاتب وأسرّة على قد طوله.</p></div><div><h4>القطع</h4><ul><li>أسرّة</li><li>مكاتب</li><li>كراسي</li><li>تخزين</li></ul></div><div><h4>المساعدة</h4><ul><li>كيف أقيس طوله؟</li><li>قطع بديلة</li><li>التوصيل والاسترجاع</li></ul></div><p class="legal">متجر تجريبي لثيم مهاد من TITHEMI. المنتجات والأسعار للعرض فقط. الصور من Unsplash (رخصة Unsplash).</p></div></footer></body></html>
