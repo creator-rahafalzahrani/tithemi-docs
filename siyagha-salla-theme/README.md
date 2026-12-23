@@ -14,7 +14,7 @@
 | العنصر | وش يسوي | أهم الإعدادات |
 |---|---|---|
 | صياغة: الواجهة | جملة كبيرة، وكل `[ ]` فيها يصير صورة على شكل نقطة الحرف | الجملة، صورتين صغار، الصورة العريضة، الزر |
-| صياغة: اكتب كلمتك (الأداة) | العميل يكتب كلمة ويختار الخط والعرض والعيار، ويشوفها بالذهب مع الوزن والقطع واللحامات | الكلمة الأولى، السماكة، سعر الجرام، المصنعية، الملاحظة |
+| صياغة: اكتب كلمتك (الأداة) | العميل يكتب كلمة ويختار الخط والمقاس والعيار، ويشوفها بالذهب مع الوزن والقطع واللحامات | الكلمة الأولى، السماكة، سعر الجرام، المصنعية، الملاحظة |
 | صياغة: أربعة خطوط | نفس الاسم بالرقعة والنسخ والنستعليق والكوفي | الاسم، صورة ونص لكل خط |
 | صياغة: من الورق للذهب | صورة طولية و٣ خطوات من الورشة | الصور، الخطوات |
 
@@ -36,5 +36,5 @@
 ## English
 
 **Siyagha** (1.0.0, "goldsmithing", and also "phrasing") is an editorial Salla theme (Raed React) for Arabic calligraphy jewelry.
-Blocks: **Opening sentence** (each `[ ]` opens a photo cut like the dot of a letter), **Your word in gold** (word, script, width, karat -> live preview, approximate weight, loose pieces, welds, optional price), **One name, four scripts**, **From paper to gold**.
+Blocks: **Opening sentence** (each `[ ]` opens a photo cut like the dot of a letter), **Your word in gold** (word, script, size, karat -> live preview, approximate weight, loose pieces, welds, optional price), **One name, four scripts**, **From paper to gold**.
 Weight = inked area x thickness x density, without the chain: an estimate. The price stays hidden until the store enters its gram rate. The word is a preview and is not sent with the order; shoppers copy the order line. Fonts: Behdad and four script fonts (bundled, OFL), Vazirmatn. The gold pieces in the demo are original 3D renders, see IMAGE-CREDITS.md.
