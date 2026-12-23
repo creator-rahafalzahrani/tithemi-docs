@@ -1,0 +1,160 @@
+/*
+ * Jeed (جِيد, the neck, in poems; and with the same letters: good): gold words as a scrapbook (library family M, creator).
+ * School paper, navy pen ink, torn colour sheets, pressed flowers and real cloth. Gold belongs to the pieces only.
+ * All text: Dastkhat (bundled, variable); pen notes: Aref Ruqaa. No boxes with round corners, no brown.
+ */
+@font-face { font-family: 'Dastkhat'; src: url('../fonts/Dastkhat-VF.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+:root {
+  --jd-ink: #1E2A5A;
+  --jd-paper: #F7F5EE;
+  --jd-line: #CFE0EE;
+  --jd-rose: #F2B6C3;
+  --jd-pink: #E0567A;
+  --jd-leaf: #B9CF7A;
+  --jd-sky: #C9DDF1;
+  --jd-butter: #F6EBB8;
+  --jd-font: 'Dastkhat', var(--font-family, sans-serif), sans-serif;
+  --jd-pen: 'Aref Ruqaa', 'Dastkhat', serif;
+  --jd-grid: linear-gradient(var(--jd-line) 1px, transparent 1px) 0 0 / 34px 34px, linear-gradient(90deg, var(--jd-line) 1px, transparent 1px) 0 0 / 34px 34px;
+}
+.jeed { position: relative; overflow: hidden; color: var(--jd-ink); font-family: var(--jd-font); font-weight: 400; line-height: 1.9; }
+.jeed *, .jeed *::before, .jeed *::after { box-sizing: border-box; }
+.jeed ul { list-style: none; margin: 0; padding: 0; }
+.jeed p, .jeed h1, .jeed h2, .jeed h3, .jeed figure { margin: 0; }
+.jeed button { font: inherit; color: inherit; cursor: pointer; }
+.jd-title { font-weight: 700; font-size: clamp(2.75rem, 5.8vw, 6rem); line-height: 1.3; text-wrap: balance; }
+.jd-lead { font-size: clamp(1.125rem, 1.45vw, 1.375rem); max-inline-size: 30rem; }
+.jd-hand { font-family: var(--jd-pen); font-size: clamp(1.375rem, 2vw, 2rem); line-height: 1.6; }
+.jd-small { font-size: 1rem; max-inline-size: 30rem; }
+.jeed .jd-btn { display: inline-flex; align-items: center; justify-content: center; min-block-size: 3.75rem; padding: .5rem 2.5rem; background: var(--jd-ink); color: #fff; font-weight: 700; font-size: 1.125rem; border: 0; rotate: -1deg; transition: rotate .2s, background .2s; }
+.jeed .jd-btn:hover { rotate: 1deg; background: #33448A; }
+.jeed :focus-visible { outline: 3px solid var(--jd-pink); outline-offset: 4px; }
+
+/* hero: the open page. The board is a stage in percent, so it scales as one picture. */
+.jd-hero { background: var(--jd-grid), var(--jd-paper); padding-block-end: clamp(3rem, 5vw, 5rem); }
+.jd-board { position: relative; inline-size: 100%; aspect-ratio: 1440 / 690; max-block-size: 62rem; margin-inline: auto; direction: ltr; }
+.jd-board > * { position: absolute; max-inline-size: none; block-size: auto; }
+.jd-bit { cursor: grab; user-select: none; filter: drop-shadow(2px 5px 5px rgba(30, 42, 90, .28)); transition: filter .2s, scale .2s; z-index: 3; }
+.jd-bit:hover { scale: 1.02; }
+.jd-bit.is-held { cursor: grabbing; scale: 1.04; filter: drop-shadow(8px 18px 14px rgba(30, 42, 90, .3)); }
+.jd-still { pointer-events: none; }
+.jd-still--rose { inline-size: 62%; left: 19%; top: 9%; rotate: -2.5deg; filter: drop-shadow(1px 4px 6px rgba(30, 42, 90, .22)); z-index: 1; }
+.jd-still--gold { inline-size: 72%; left: 14%; top: -7%; filter: drop-shadow(5px 9px 5px rgba(110, 30, 60, .42)); z-index: 2; }
+.jd-bit--cloth { inline-size: 19%; left: 78%; top: 5%; rotate: 7deg; z-index: 1; }
+.jd-bit--leaf { inline-size: 8.4%; left: 72%; top: 51%; rotate: 24deg; }
+.jd-bit--red { inline-size: 25%; left: -1.5%; top: 24%; rotate: -14deg; }
+.jd-bit--daisy { inline-size: 21%; left: 79%; top: 52%; rotate: -6deg; }
+.jd-bit--blue { inline-size: 9%; left: 20%; top: 3%; rotate: -38deg; }
+.jeed .jd-bit--note { inline-size: 23%; aspect-ratio: 1100 / 560; left: 1.5%; top: 6%; rotate: -5deg; display: grid; place-items: center; text-align: center; direction: rtl; padding: 1rem 2rem; background: url('../images/jeed/torn-butter.webp') center / 100% 100% no-repeat; font-size: clamp(1.125rem, 2vw, 2.125rem); }
+.jd-hero__text { position: relative; z-index: 4; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 4rem; pointer-events: none; }
+.jd-hero__text > * { pointer-events: auto; }
+.jd-hero h1 { font-weight: 800; font-size: clamp(3.5rem, 9.2vw, 11rem); line-height: 1.25; white-space: nowrap; }
+.jd-hero__text > div { display: grid; justify-items: start; gap: 1.25rem; max-inline-size: 24rem; font-size: clamp(1.125rem, 1.4vw, 1.375rem); }
+
+/* where will it sit: the drawing is in centimetres */
+.jd-neck { background: var(--jd-sky); }
+.jd-neck__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(2rem, 4vw, 5rem); align-items: center; }
+.jd-neck__stage { position: relative; order: 2; align-self: end; margin-block-start: clamp(1.5rem, 4vw, 4rem); }
+.jd-neck__stage svg { display: block; inline-size: 100%; block-size: auto; overflow: visible; }
+.jd-neck__stage .jd-neck__top { position: absolute; inset: 0; }
+.jd-dress { opacity: 0; transition: opacity .3s; filter: drop-shadow(.1px .25px .3px rgba(30, 42, 90, .35)); }
+.jd-dress.is-on { opacity: 1; }
+.jd-pencil path { stroke: var(--jd-ink); stroke-width: .13; stroke-linecap: round; opacity: .75; }
+.jd-tape rect { fill: var(--jd-butter); filter: drop-shadow(.05px .15px .15px rgba(30, 42, 90, .3)); }
+.jd-tape path { stroke: var(--jd-ink); stroke-width: .07; }
+.jd-tape text { font: 700 1.05px var(--jd-font); fill: var(--jd-ink); text-anchor: middle; }
+.jd-level { stroke: var(--jd-pink); stroke-width: .12; stroke-dasharray: .1 .38; stroke-linecap: round; }
+.jd-chain { fill: none; stroke: #D9A53F; stroke-width: .27; stroke-dasharray: .01 .33; stroke-linecap: round; filter: drop-shadow(.06px .14px .06px rgba(40, 20, 30, .55)); }
+.jd-pendant { filter: drop-shadow(.06px .18px .1px rgba(40, 20, 30, .5)); }
+.jd-grab { position: absolute; inset-inline: 36%; block-size: 11%; cursor: grab; touch-action: none; }
+.is-pulled .jd-grab { cursor: grabbing; }
+.jeed .jd-neck__hint { position: absolute; right: 3%; top: 3%; rotate: 5deg; pointer-events: none; transition: opacity .3s; }
+.is-pulled .jd-neck__hint { opacity: 0; }
+.jd-neck__say { display: grid; justify-items: start; gap: clamp(1rem, 1.6vw, 1.5rem); padding-block: clamp(3rem, 6vw, 6rem); }
+.jd-cuts { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+.jd-cuts button { display: grid; justify-items: center; gap: .35rem; padding: 0 .25rem .25rem; border: 0; border-block-end: 3px solid transparent; background: none; font-size: 1.125rem; }
+.jd-cuts i { inline-size: 6.5rem; block-size: 5.2rem; background-size: 100% auto; background-repeat: no-repeat; filter: drop-shadow(1px 3px 3px rgba(30, 42, 90, .3)); }
+.jd-cuts [aria-checked=true] { border-color: var(--jd-pink); font-weight: 700; }
+.jd-size { display: flex; align-items: center; gap: .75rem; font-size: 1.1875rem; }
+.jd-size button { inline-size: 2.75rem; block-size: 2.75rem; border: 2px solid var(--jd-ink); background: none; font-size: 1.5rem; line-height: 1; display: grid; place-items: center; }
+.jd-size button:hover { background: var(--jd-ink); color: #fff; }
+.jd-size output { min-inline-size: 4.5rem; text-align: center; font-weight: 700; }
+.jd-answer { inline-size: 100%; max-inline-size: 34rem; padding: clamp(1.5rem, 2.6vw, 2.5rem) clamp(1.75rem, 3.4vw, 3.25rem); background: url('../images/jeed/torn-white.webp') center / 100% 100% no-repeat; rotate: -1.2deg; filter: drop-shadow(1px 4px 5px rgba(30, 42, 90, .22)); }
+.jd-answer__len { font-weight: 800; font-size: clamp(2.25rem, 4vw, 4.25rem); line-height: 1.35; white-space: nowrap; }
+.jd-answer__where { font-size: 1.1875rem; min-block-size: 3.8em; }
+.jd-answer[data-where=edge] .jd-answer__where { text-decoration: underline; text-decoration-color: var(--jd-pink); text-decoration-thickness: 3px; text-underline-offset: 7px; }
+
+/* index book */
+.jd-words { background: var(--jd-paper); padding-block: clamp(4rem, 8vw, 8rem); }
+.jd-words header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 3rem; margin-block-end: clamp(2rem, 4vw, 4rem); }
+.jd-tabs { display: flex; gap: .5rem; padding-inline: clamp(.75rem, 4vw, 4rem); }
+.jd-tabs button { flex: 0 1 auto; padding: .7rem clamp(1rem, 2.6vw, 2.75rem) 1rem; border: 0; background: var(--jd-rose); font-size: clamp(1.0625rem, 1.5vw, 1.4375rem); font-weight: 500; clip-path: polygon(.6rem 0, calc(100% - .6rem) 0, 100% 100%, 0 100%); translate: 0 .6rem; transition: translate .2s; }
+.jd-tabs button:nth-child(2) { background: var(--jd-butter); }
+.jd-tabs button:nth-child(3) { background: var(--jd-leaf); }
+.jd-tabs button:nth-child(4) { background: var(--jd-sky); }
+.jd-tabs button:hover { translate: 0 .25rem; }
+.jd-tabs [aria-selected=true] { font-weight: 800; translate: 0 0; }
+.jeed .jd-tabs button:focus-visible { outline-offset: -5px; }
+.jd-page { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); grid-template-rows: 1fr auto; align-items: center; gap: 0 clamp(2rem, 5vw, 6rem); padding: clamp(2rem, 4.5vw, 5rem) clamp(1.5rem, 5vw, 5.5rem); background: var(--jd-rose); min-block-size: clamp(30rem, 42vw, 44rem); }
+.jd-page[hidden] { display: none; }
+[data-page='2'] .jd-page { background: var(--jd-butter); }
+[data-page='3'] .jd-page { background: var(--jd-leaf); }
+[data-page='4'] .jd-page { background: var(--jd-sky); }
+.jd-page__gold { grid-row: 1 / 3; order: 2; justify-self: end; position: relative; inline-size: 100%; padding: 6% 5%; background: url('../images/jeed/torn-white.webp') center / 100% 100% no-repeat; rotate: -2.5deg; filter: drop-shadow(2px 6px 8px rgba(30, 42, 90, .22)); }
+.jd-page__gold::before { content: ''; position: absolute; inset-block-start: -1rem; inset-inline-start: 40%; inline-size: 20%; block-size: 2.25rem; background: rgba(224, 86, 122, .55); rotate: 3deg; }
+.jd-page__gold img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 4 / 3; object-fit: contain; filter: drop-shadow(4px 8px 4px rgba(60, 40, 40, .4)); }
+.jd-page ul { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 clamp(1.25rem, 2.6vw, 3rem); }
+.jd-page li { font-weight: 500; font-size: clamp(1.75rem, 3.3vw, 3.75rem); line-height: 1.6; white-space: nowrap; }
+.jd-page li:first-child { flex: 1 0 100%; font-weight: 800; font-size: clamp(4rem, 9vw, 10rem); line-height: 1.35; }
+.jd-page li:nth-child(3) { font-weight: 300; }
+.jd-page li:nth-child(4) { font-weight: 700; }
+
+/* the box */
+.jd-box { background: linear-gradient(var(--jd-line) 1.5px, transparent 1.5px) 0 1.25rem / 100% 3rem, var(--jd-paper); padding-block: clamp(4rem, 8vw, 8rem); }
+.jd-box__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .95fr) minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 3.5rem); align-items: center; }
+.jd-box h2 { grid-column: 1 / -1; }
+.jd-box figure { grid-column: 2; grid-row: 2; position: relative; padding: 1rem 1rem 3.5rem; background: #fff; rotate: 2.5deg; box-shadow: 2px 8px 18px rgba(30, 42, 90, .2); }
+.jd-box figure::before, .jd-box figure::after { content: ''; position: absolute; inline-size: 7rem; block-size: 2.25rem; background: rgba(185, 207, 122, .8); inset-block-start: -1rem; inset-inline-start: -2.25rem; rotate: 38deg; }
+.jd-box figure::after { inset-inline: auto -2.25rem; rotate: -38deg; }
+.jd-box figure img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.jd-box ul { display: contents; }
+.jd-box li { position: relative; grid-row: 2; grid-column: 1; align-self: start; padding-block-start: 3.75rem; }
+.jd-box li:nth-child(n + 3) { grid-column: 3; }
+.jd-box li:nth-child(even) { align-self: end; }
+.jd-box li h3 { font-weight: 800; font-size: clamp(1.625rem, 2.5vw, 2.625rem); line-height: 1.5; }
+.jd-box li p { font-size: 1.1875rem; max-inline-size: 19rem; }
+.jd-box svg { position: absolute; inset-block-start: 0; inset-inline-end: 0; inline-size: 7.5rem; block-size: 3.75rem; fill: none; stroke: var(--jd-pink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; scale: -1 1; }
+.jd-box li:nth-child(n + 3) svg { inset-inline: 0 auto; scale: none; }
+
+@media (max-width: 900px) {
+  .jd-board { aspect-ratio: 390 / 430; }
+  .jd-still--rose { inline-size: 108%; left: -4%; top: 22%; }
+  .jd-still--gold { inline-size: 142%; left: -21%; top: -8%; }
+  .jd-bit { pointer-events: none; }
+  .jd-bit--cloth { inline-size: 34%; left: 69%; top: 2%; }
+  .jd-bit--red { inline-size: 35%; left: -13%; top: 71%; rotate: 8deg; }
+  .jd-bit--daisy { inline-size: 40%; left: 62%; top: 68%; }
+  .jd-bit--blue { inline-size: 14%; left: 42%; top: 66%; rotate: 62deg; }
+  .jd-bit--leaf { display: none; }
+  .jeed .jd-bit--note { inline-size: 50%; left: 2%; top: 3%; padding: .5rem 1rem; font-size: 1.1875rem; }
+  .jd-hero__text { flex-direction: column; align-items: stretch; padding-block-start: 1rem; }
+  .jd-hero h1 { font-size: 12.6vw; }
+  .jeed .jd-btn { inline-size: 100%; }
+  .jd-neck__in { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .jd-neck__stage { order: 0; margin-inline: -1rem; }
+  .jd-neck__say { padding-block: 2rem 4rem; }
+  .jd-cuts { gap: .5rem; justify-content: space-between; inline-size: 100%; }
+  .jd-cuts i { inline-size: 5.75rem; block-size: 4.6rem; }
+  .jd-tabs { padding: 0; gap: .2rem; margin-inline: -.5rem; }
+  .jd-tabs button { flex: 1 1 auto; padding-inline: .6rem; white-space: nowrap; }
+  .jd-words .jd-book { margin-inline: -1.25rem; }
+  .jd-page { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 1.25rem; min-block-size: 0; }
+  .jd-page__gold { grid-row: auto; order: 0; }
+  .jd-box__in { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .jd-box figure { grid-column: 1; margin: 1.5rem 1rem 0; }
+  .jd-box ul { display: grid; gap: 1.25rem; padding-block-start: 1rem; }
+  .jd-box li:nth-child(n) { grid-column: 1; grid-row: auto; padding-block-start: 0; }
+  .jd-box svg { display: none; }
+}
+@media (max-width: 420px) { .jd-tabs button { font-size: .9375rem; } }
+@media (prefers-reduced-motion: reduce) { .jeed *, .jeed .jd-btn { transition: none !important; } }
