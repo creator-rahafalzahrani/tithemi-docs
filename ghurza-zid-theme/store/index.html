@@ -1,0 +1,167 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>غُرزة | متجر تجريبي</title><link rel="stylesheet" href="assets/css/ghurza.css"><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--gz-text);background:var(--gz-wool);color:var(--gz-ink);line-height:1.8;font-size:18px;-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;display:block}button{font:inherit;color:inherit}
+.theme-container{max-width:1600px;margin-inline:auto;padding-inline:clamp(20px,3.2vw,52px)}
+.top{background:var(--gz-wool) url(assets/images/ghurza/felt.webp);position:relative}.top::after{content:'';position:absolute;inset:auto 0 0;border-bottom:3px dashed var(--gz-red)}
+.top .theme-container{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:104px}.top .logo img{height:66px;width:auto}.top nav{display:flex;gap:32px;font-weight:600}.top nav a:hover{text-decoration:underline dashed 2px var(--gz-red);text-underline-offset:8px}.top .tools{font-weight:700;justify-self:end}
+.shop{padding-block:clamp(48px,6vw,104px) clamp(80px,10vw,176px)}.shop h2{font-size:clamp(44px,6vw,104px);margin-bottom:clamp(24px,3vw,48px)!important}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3.4vw,56px) clamp(14px,1.8vw,30px)}
+.pc:nth-child(even){translate:0 72px}
+.sw{display:block;filter:drop-shadow(0 8px 10px rgba(28,36,54,.35));transition:translate .25s}.pc:hover .sw{translate:0 -6px}
+.sw img,.pp__img img{aspect-ratio:1;--z:14px;-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/var(--z) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/var(--z) 51% repeat-x;mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/var(--z) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/var(--z) 51% repeat-x}
+.pc h3{font-weight:700;font-size:21px;line-height:1.6;padding-top:14px}.pc p{font-size:18px}.pc b{font-weight:500}.pc s,.price s{font-size:16px;opacity:.7;margin-inline-start:6px}.pc em{font-style:normal;font-weight:700;color:var(--gz-red);margin-inline-start:8px}
+footer{background:var(--gz-ink) url(assets/images/ghurza/felt.webp);background-blend-mode:multiply;color:#fff;padding-block:clamp(40px,5vw,72px) 32px}footer .theme-container{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;align-items:center}footer img{height:112px;width:auto}footer li{line-height:2.2}footer p{grid-column:1/-1;font-size:16px;color:#d9d4c6}
+.pp{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,88px);align-items:center;padding-block:clamp(28px,4vw,64px)}.pp__img{filter:drop-shadow(0 14px 18px rgba(28,36,54,.4))}
+.pp__info{display:grid;gap:20px;justify-items:start}.pp h1{font-family:var(--gz-sewn);font-weight:400;font-size:clamp(44px,5vw,84px);line-height:1.35}.price{font-size:28px}.price b{font-weight:700}
+.opt{display:grid;gap:8px;font-weight:700}.opt div{display:flex;flex-wrap:wrap;gap:10px}.chip{border:2px dashed rgba(28,36,54,.45);border-radius:8px;background:var(--gz-satin);padding:7px 22px;cursor:pointer;font-weight:600}.chip[aria-checked=true]{background:var(--gz-green);border-color:var(--gz-gold);color:#fff}
+.pp .gz-tag{width:100%;padding:18px 34px}.pp .gz-tag div{display:grid;grid-template-columns:110px 1fr;padding-block:6px}.pp .gz-tag div+div{border-top:1.5px solid rgba(28,36,54,.18)}.pp .gz-tag b{font-weight:500}.pp .gz-tag i{font-style:normal;font-weight:700}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.pc:nth-child(even){translate:0 36px}.pc h3{font-size:18px}.top .theme-container{grid-template-columns:auto 1fr;height:84px}.top .logo{order:-1}.top .logo img{height:54px}.top nav{display:none}.pp{grid-template-columns:1fr}footer .theme-container{grid-template-columns:1fr 1fr}footer img{grid-column:1/-1}}
+</style></head><body><header class="top"><div class="theme-container"><nav><a href="index.html#ghurza-flip">اقلبها</a><a href="index.html#ghurza-quilt">الحرف</a><a href="index.html#shop">القطع</a></nav><a class="logo" href="index.html"><img src="assets/images/ghurza/logo.svg" alt="غُرزة"></a><span class="tools">السلة</span></div></header>
+
+
+
+
+
+<section section-id="ghurza-flip" id="ghurza-flip" class="ghurza gz-flip">
+  <div class="theme-container">
+    <header>
+      <h2 class="gz-satin">اقلبها قبل ما تشتري</h2>
+      <p>ثلاث قطع تتشابه من قدام. اسحب طرف كل وحدة وشوف قفاها، وبعدها قل لنا أي وحدة انحاكت باليد.</p>
+    </header>
+    <div class="gz-verdict" aria-live="polite"><p hidden></p><button type="button" class="gz-link" hidden>أعيدها من أول</button></div>
+    <ul class="gz-cloths" data-count="3">
+      
+      
+      <li class="gz-cloth" data-n="1">
+        <div class="gz-cloth__piece">
+          <div class="gz-cloth__front"><img src="assets/images/ghurza/machine-front.webp" alt="" /></div>
+          <div class="gz-cloth__fold"><div><img src="assets/images/ghurza/machine-back.webp" alt="" /></div></div>
+          <input type="range" dir="ltr" min="0" max="100" value="16" aria-label="اسحب الطرف واقلب القطعة 1" />
+        </div>
+        <button type="button" class="gz-btn">هذي شغل يد</button>
+        <div class="gz-tag" hidden><strong>شغل مكينة</strong><span>كل الغرز نفس الطول ونفس الشدة</span><span>قفاها بطانة ملصوقة تخبي الخيوط</span></div>
+      </li>
+      
+      
+      <li class="gz-cloth" data-n="2">
+        <div class="gz-cloth__piece">
+          <div class="gz-cloth__front"><img src="assets/images/ghurza/hand-front.webp" alt="" /></div>
+          <div class="gz-cloth__fold"><div><img src="assets/images/ghurza/hand-back.webp" alt="" /></div></div>
+          <input type="range" dir="ltr" min="0" max="100" value="16" aria-label="اسحب الطرف واقلب القطعة 2" />
+        </div>
+        <button type="button" class="gz-btn">هذي شغل يد</button>
+        <div class="gz-tag" hidden><strong>شغل يد</strong><span>الخطوط تميل شوي واللون يتدرج</span><span>قفاها يحمل نفس الخطوط وفيه خيوط سايبة</span></div>
+      </li>
+      
+      
+      <li class="gz-cloth" data-n="3">
+        <div class="gz-cloth__piece">
+          <div class="gz-cloth__front"><img src="assets/images/ghurza/print-front.webp" alt="" /></div>
+          <div class="gz-cloth__fold"><div><img src="assets/images/ghurza/print-back.webp" alt="" /></div></div>
+          <input type="range" dir="ltr" min="0" max="100" value="16" aria-label="اسحب الطرف واقلب القطعة 3" />
+        </div>
+        <button type="button" class="gz-btn">هذي شغل يد</button>
+        <div class="gz-tag" hidden><strong>طباعة</strong><span>حبر فوق قماش سادة</span><span>قفاها باهت والرسمة بالكاد تبان</span></div>
+      </li>
+      
+    </ul>
+  </div>
+  <script>
+    (function () {
+      var root = document.querySelector('[section-id="ghurza-flip"]');
+      if (!root) return;
+      var ANSWER = "2", YES = "\u0635\u062d \u0639\u0644\u064a\u0643\u060c \u0627\u0644\u0642\u0641\u0627 \u0645\u0627 \u064a\u0643\u0630\u0628.", NO = "\u0642\u0631\u064a\u0628\u0629\u060c \u0628\u0633 \u0634\u063a\u0644 \u0627\u0644\u064a\u062f \u0647\u064a {n}. \u0634\u0648\u0641 \u0642\u0641\u0627\u0647\u0627.";
+      var ORDER = ['الأولى', 'الثانية', 'الثالثة'];
+      var cloths = Array.prototype.slice.call(root.querySelectorAll('.gz-cloth'));
+      var line = root.querySelector('.gz-verdict p'), again = root.querySelector('.gz-verdict button'), lead = root.querySelector('header p');
+      function fold(cloth) {
+        var piece = cloth.querySelector('.gz-cloth__piece'), v = +cloth.querySelector('input').value / 100;
+        // the corner folds along a 45 degree line, so it can travel as far as the shorter side
+        piece.style.setProperty('--a', Math.round(v * Math.min(piece.clientWidth, piece.clientHeight) * 0.97) + 'px');
+      }
+      function set(cloth, v) { cloth.querySelector('input').value = v; fold(cloth); }
+      function show(picked) {
+        var done = !!picked;
+        root.classList.toggle('is-done', done);
+        cloths.forEach(function (c) {
+          c.classList.toggle('is-hand', done && c.getAttribute('data-n') === ANSWER);
+          c.classList.toggle('is-miss', done && c === picked && c.getAttribute('data-n') !== ANSWER);
+          c.querySelector('.gz-btn').hidden = done; c.querySelector('.gz-tag').hidden = !done;
+          set(c, done ? 88 : 16);
+        });
+        line.hidden = again.hidden = !done; if (lead) lead.hidden = done;
+        if (!done) return;
+        var at = cloths.map(function (c) { return c.getAttribute('data-n'); }).indexOf(ANSWER);
+        line.textContent = picked.getAttribute('data-n') === ANSWER ? YES : NO.replace('{n}', ORDER[at] || '');
+      }
+      cloths.forEach(function (c) {
+        c.querySelector('input').addEventListener('input', function () { c.classList.add('is-held'); fold(c); });
+        c.querySelector('input').addEventListener('change', function () { c.classList.remove('is-held'); });
+        c.querySelector('.gz-btn').addEventListener('click', function () { show(c); again.focus({ preventScroll: true }); });
+        fold(c);
+      });
+      again.addEventListener('click', function () { show(null); cloths[0].querySelector('input').focus({ preventScroll: true }); });
+      window.addEventListener('resize', function () { cloths.forEach(fold); });
+    })();
+  </script>
+</section>
+
+
+
+
+
+<section section-id="ghurza-quilt" id="ghurza-quilt" class="ghurza gz-quilt">
+  <div class="theme-container">
+    <div class="gz-quilt__grid" data-count="4">
+      <div class="gz-patch gz-patch--title"><h2 class="gz-satin">كل رقعة وراها يد</h2></div>
+      
+      
+      <a class="gz-patch gz-pocket gz-pocket--1" href="#shop">
+        <img src="assets/images/ghurza/loom.webp" alt="" loading="lazy" />
+        <span class="gz-tag"><strong>سدو ونسيج</strong><span>خيط على خيط، من طرف لطرف</span></span>
+      </a>
+      
+      
+      <a class="gz-patch gz-pocket gz-pocket--2" href="#shop">
+        <img src="assets/images/ghurza/palm.webp" alt="" loading="lazy" />
+        <span class="gz-tag"><strong>خوص</strong><span>سعف أخضر يتجدل وهو طري</span></span>
+      </a>
+      
+      
+      <a class="gz-patch gz-pocket gz-pocket--3" href="#shop">
+        <img src="assets/images/ghurza/wool.webp" alt="" loading="lazy" />
+        <span class="gz-tag"><strong>صوف</strong><span>ينغزل قبل ينصبغ</span></span>
+      </a>
+      
+      
+      <a class="gz-patch gz-pocket gz-pocket--4" href="#shop">
+        <img src="assets/images/ghurza/clay.webp" alt="" loading="lazy" />
+        <span class="gz-tag"><strong>فخار</strong><span>يدور على الدولاب ثم الفرن</span></span>
+      </a>
+      
+      <i class="gz-patch gz-tri gz-tri--1" aria-hidden="true"></i><i class="gz-patch gz-tri gz-tri--2" aria-hidden="true"></i><i class="gz-patch gz-tri gz-tri--3" aria-hidden="true"></i><i class="gz-patch gz-tri gz-tri--4" aria-hidden="true"></i><i class="gz-patch gz-tri gz-tri--5" aria-hidden="true"></i><i class="gz-patch gz-tri gz-tri--6" aria-hidden="true"></i>
+    </div>
+  </div>
+</section>
+<section class="ghurza shop" id="shop"><div class="theme-container"><h2 class="gz-satin">قطع من القرى</h2><div class="grid"><a class="pc" href="product.html?p=0"><span class="sw"><img src="products/01-diamond-kilim.jpg" alt="كليم الجوهرة" loading="lazy"></span><h3>كليم الجوهرة</h3><p><b>٦٩٠ ر.س</b></p></a><a class="pc" href="product.html?p=1"><span class="sw"><img src="products/02-tassel-runner.jpg" alt="ممشى بشراشيب ملونة" loading="lazy"></span><h3>ممشى بشراشيب ملونة</h3><p><b>٣٦٠ ر.س</b> <s>٤٢٠ ر.س</s></p></a><a class="pc" href="product.html?p=2"><span class="sw"><img src="products/03-striped-cushion.jpg" alt="مسند مخطط" loading="lazy"></span><h3>مسند مخطط</h3><p><b>٢٦٠ ر.س</b></p></a><a class="pc" href="product.html?p=3"><span class="sw"><img src="products/04-two-handled-jar.jpg" alt="جرة بأذنين" loading="lazy"></span><h3>جرة بأذنين</h3><p><b>٢٣٠ ر.س</b></p></a><a class="pc" href="product.html?p=4"><span class="sw"><img src="products/05-wool-shawl.jpg" alt="شال صوف مطرز" loading="lazy"></span><h3>شال صوف مطرز</h3><p><b>٣٤٠ ر.س</b></p></a><a class="pc" href="product.html?p=5"><span class="sw"><img src="products/06-water-jug.jpg" alt="شربة موية" loading="lazy"></span><h3>شربة موية</h3><p><b>١٣٥ ر.س</b></p></a><a class="pc" href="product.html?p=6"><span class="sw"><img src="products/07-old-pattern-rug.jpg" alt="بساط قديم الرسمة" loading="lazy"></span><h3>بساط قديم الرسمة</h3><p><b>٨٩٠ ر.س</b></p></a><a class="pc" href="product.html?p=7"><span class="sw"><img src="products/08-fringed-placemat.jpg" alt="قاعدة بشراشيب" loading="lazy"></span><h3>قاعدة بشراشيب</h3><p><b>٧٥ ر.س</b></p></a><a class="pc" href="product.html?p=8"><span class="sw"><img src="products/09-dyed-wool.jpg" alt="لفات صوف مصبوغ" loading="lazy"></span><h3>لفات صوف مصبوغ</h3><p><b>١٢٥ ر.س</b> <s>١٥٠ ر.س</s></p></a><a class="pc" href="product.html?p=9"><span class="sw"><img src="products/10-three-bowls.jpg" alt="ثلاث زبادي" loading="lazy"></span><h3>ثلاث زبادي</h3><p><b>١٩٥ ر.س</b></p></a><a class="pc" href="product.html?p=10"><span class="sw"><img src="products/11-red-pot.jpg" alt="قدر أحمر" loading="lazy"></span><h3>قدر أحمر</h3><p><b>١٦٠ ر.س</b></p></a><a class="pc" href="product.html?p=11"><span class="sw"><img src="products/12-round-jug.jpg" alt="جرة مدورة" loading="lazy"></span><h3>جرة مدورة</h3><p><b>٢١٠ ر.س</b> <em>نفدت</em></p></a></div></div></section>
+
+
+
+
+
+<section section-id="ghurza-label" id="ghurza-label" class="ghurza gz-label">
+  <div class="theme-container">
+    <div class="gz-label__cloth">
+      <div class="gz-label__who">
+        <p>حاكتها</p>
+        <h2>أم فهد</h2>
+        <dl><div><dt>المكان</dt><dd>بيتها في القرية</dd></div><div><dt>الوقت</dt><dd>٣٢ ساعة على خمس أيام</dd></div><div><dt>الخيط</dt><dd>صوف مصبوغ</dd></div><div><dt>القطعة</dt><dd>رقم ١٨ من هالسنة</dd></div></dl>
+      </div>
+      
+      <ul class="gz-label__care">
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 15l5 3 5-3 5 3 5-3 5 3 5-3 5 3 5-3M4 12l6 28h28l6-28" /></svg><span>موية باردة وباليد</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7L43 40H5ZM9 9l30 33M39 9L9 42" /></svg><span>بدون مبيض</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 20c4 0 6-6 12-6h14c6 0 8 6 12 6v8c-4 0-6 6-12 6H17c-6 0-8-6-12-6ZM17 14l14 20M9 7l30 34M39 7L9 41" /></svg><span>لا تعصرها، لفها بمنشفة</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 7h34v34H7ZM7 21L21 7M7 31L31 7M15 30h18" /></svg><span>تنشف مفرودة وبالظل</span></li>
+      </ul>
+      
+    </div>
+    <p class="gz-label__note">هالبطاقة تنخاط داخل كل قطعة، فتعرف من اشتغل عليها.</p>
+  </div>
+</section>
+<footer><div class="theme-container"><img src="assets/images/ghurza/logo-light.svg" alt=""><ul><li>من يحوكها</li><li>كيف تحافظ عليها</li></ul><ul><li>التوصيل والاسترجاع</li><li>تواصل معنا</li></ul><p>متجر تجريبي لثيم غُرزة من TITHEMI. القطع والأسعار والأسماء للعرض فقط، وصور القطع من Unsplash، وقطع اللعبة مرسومة بالكود.</p></div></footer></body></html>
