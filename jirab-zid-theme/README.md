@@ -1,38 +1,67 @@
-# جِراب (Jirab): ثيم زد لمتاجر إكسسوارات الجوال
+# جِراب (Jirab): ثيم زد لإكسسوارات الجوال
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/jirab-zid-theme/store/) | ![QR](qr.png) | الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**جِراب** ثيم بأسلوب مربعات البنتو الملونة: كل محتوى في مربع بزوايا دائرية، أزرق كهربائي وأخضر ليموني وأسود وأبيض، وخط Zain العريض. الأداة المميزة "وش جوالك؟": العميل يختار الشركة ثم الموديل، ويطلع له المنفذ وأعلى شحن بالواط والشحن اللاسلكي ومقاس الشاشة، مع روابط تفتح الكفرات والشواحن والكيابل اللي تركب على جواله. مبني على **Vitrin** (growth-theme) من زد.
+جرابك يمر تحت الأشعة. العميل يختار جواله مرة وحدة، والمتجر يعلّم له اللي يركب عليه.
 
-### التثبيت
-1. ارفعي ملف `jirab-zid-theme.zip` من حساب شركاء زد (أو اختاري **جراب** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: جراب: الواجهة، جراب: جوالي، المنتجات، جراب: مربعات الأقسام، جراب: قبل لا تشتري. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. الأقسام تشتغل بدون أي إعداد، وتقدر تغير كل نص وصورة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| جراب: الواجهة | مربع أزرق كبير فيه العنوان والأزرار، صورة طويلة، صورة صغيرة عليها نص، ومربع أخضر فيه رقم كبير | العنوان، الوصف، الزرين، الصورتين، نص ورابط الصورة الصغيرة، الرقم ونصه |
-| جراب: جوالي (الأداة) | أزرار للشركة ثم للموديل، وبطاقة فيها المنفذ وأعلى شحن والشحن اللاسلكي والشاشة، وأربع روابط تسوق مبنية على الجوال. تتذكر جوال العميل في جهازه | قائمة الجوالات (سطر لكل جوال)، أسماء المربعات، روابط التسوق بكلمات البحث |
-| جراب: مربعات الأقسام | ست مربعات بأحجام مختلفة، صورة ولافتة ملونة فيها الاسم وسطر | الأقسام (الاسم | الوصف | الرابط)، صورة لكل قسم |
-| جراب: قبل لا تشتري | أربع بطاقات ملونة: صورة وسؤال وجواب قصير | البطاقات (السؤال | الجواب)، صورة لكل بطاقة |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| السير | قطع تمشي على سير، وجهاز أشعة يسحبه العميل. تقدر تحط صورك (خلفية شفافة) |
+| بطاقة الجوال | المنفذ والشاحن السريع والشاشة، وروابط للي يركب عليه |
+| الصواني | منتجات تختارها، شبكة أو صف |
+| البوابات | تصنيفاتك على شكل لوحات المطار |
+| يطلع معك الطيارة؟ | يحسب الباوربانك من mAh إلى Wh، ومعه القواعد |
+| قبل ما تمر | أسئلة وأجوبة قصيرة |
 
-- قائمة الجوالات: كل سطر `الشركة | الموديل | المنفذ | الشحن اللاسلكي | أعلى شحن بالواط | الشاشة بالإنش`. اكتبي `لا` إذا الجوال ما يدعم الشحن اللاسلكي. الأرقام الجاهزة أمثلة من مواصفات الشركات: راجعيها قبل النشر.
-- روابط التسوق: كل سطر `الاسم | كلمة البحث`، و`{model}` يتبدل باسم الموديل، `{port}` بالمنفذ، `{watt}` بالواط. الروابط تفتح `/products?q=`، فخلّي اسم الموديل مكتوب في اسم المنتج أو وصفه.
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام جراب.
+### الجوالات
+من **فوق: الشعار وجوال العميل > الجوالات**. جوال في كل سطر:
+`الشركة | الموديل | المنفذ | اللاسلكي (أو -) | الشاحن السريع بالواط | الشاشة`. اكتب الاسم بالعربي / بالإنجليزي. راجع الأرقام من موقع الشركة.
 
-### الخط والألوان
-- الخط **Zain** (Google Fonts، رخصة OFL): ExtraBlack للعناوين و Regular للنص.
-- الألوان: خلفية #F3F1EC، حبر #141414، أزرق كهربائي #3049FF، أخضر ليموني #D4F53C، أبيض #FFFFFF.
+### كيف يعرف "يركب" و"ما يركب"؟
+يقرأ اسم المنتج ووصفه القصير وخياراته. اكتب فيها اسم الجوال، مثل "آيفون 16 برو"، أو المنفذ، مثل USB-C. واللي ما فيه اسم جوال ولا منفذ ما يطلع عليه شي.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد وخيارات) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### نصائح
+- قواعد الطيران مكتوبة حسب السعودية، مايو 2026، وتتغير. راجعها وعدّلها من القسم.
+- صور الأشعة على السير رسم، مو أشعة حقيقية.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Jirab** (1.0.0, pouch) is a bento colour-block Zid theme (Vitrin, growth-theme) for phone accessories stores: rounded tiles in electric blue, lime, ink and white, set in Zain. Sections: **Hero** (bento headline tile, big photo, labelled photo, lime number tile), **My phone** (brand chips -> model chips from the merchant's own list -> port, max charging watts, wireless charging and screen size, plus shop tiles that search the store for cases, screen protectors, chargers and cables for that phone; remembered on the device), **Category tiles** (six bento tiles of different sizes), **Before you buy** (four short answers on coloured cards). Merchant text is escaped. Phone data are examples for the merchant to check.
-Fonts: Zain (Google Fonts, OFL), Black for headings and Regular for text. Photos are from Unsplash, see IMAGE-CREDITS.md. Demo: https://creator-rahafalzahrani.github.io/tithemi-docs/jirab-zid-theme/store/
+Your pouch goes through the scanner. Shoppers pick their phone once and the store marks what fits it.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every section works with no settings, and every word and picture can be changed.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Belt | Things ride a belt under a scanner the shopper can drag. Use your own pictures with a clear background |
+| Phone pass | Port, fast charger and screen, with links to what fits |
+| Trays | Products you pick, as a grid or a row |
+| Gates | Your categories as airport signs |
+| Will it fly? | Power banks from mAh to Wh, with the rules |
+| Before you go through | Short questions and answers |
+
+### Phones
+Under **Top: logo and the shopper's phone > Phones**, one phone per line:
+`brand | model | port | wireless (or -) | fast charger watts | screen`. Write names as Arabic / English and check the numbers with the maker.
+
+### How does it know what fits?
+It reads the product's name, short text and choices. Write the phone there, such as "iPhone 16 Pro", or the plug, such as USB-C. A product that names neither gets no mark.
+
+### Tips
+- The flight rules are for Saudi Arabia, May 2026, and they change. Check and edit them in the section.
+- The scans on the belt are drawings, not real X-rays.
+
+### Support
+From the theme's page in the Zid theme store.

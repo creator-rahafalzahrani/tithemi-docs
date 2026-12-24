@@ -1,24 +1,11 @@
-# Image credits: جِراب / Jirab demo
+# Image credits: جِراب / Jirab, version 2
 
-All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used once, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes (none reused). No visible faces and no brand logos.
+All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used for one product. No faces and no brand logos. Backgrounds were cleaned to one light grey, and the wood on product 3 was turned grey.
 
-**Shipped inside the theme files:** the hero cable photo and the case photo (assets/images/jirab/hero.webp, case.webp). Everything else is used only in the static demo store, screenshots and demo products.
+**Shipped inside the theme files:** cut-outs of products 2, 4, 5, 8, 9, 11 and 12. The scans beside them are drawings by TITHEMI, not real X-rays.
 
-| Use | Photographer | Description | Unsplash photo |
+| Product | Photographer | Description | Unsplash photo |
 |---|---|---|---|
-| hero | Lucian Alexe | orange USB cables | https://unsplash.com/photos/1572721546624-05bf65ad7679 |
-| tile-a | Jascent Leung | a phone case sitting on top of a wooden table | https://unsplash.com/photos/1623393884989-cb3663e431c5 |
-| tile-b | Matteo Grobberio | white round device on brown wooden table | https://unsplash.com/photos/1591290619618-904f6dd935e3 |
-| kind-1 | Cristina Ong | a group of four cell phones sitting on top of a table | https://unsplash.com/photos/1692780256774-198bc0a3bbf0 |
-| kind-2 | Mike Winkler | white charger adapter on brown wooden table | https://unsplash.com/photos/1627886107121-b7daaede3974 |
-| kind-3 | Alex de Koning | Gray usb-c cable connector on a light surface | https://unsplash.com/photos/1781094934894-35ab8d39d226 |
-| kind-4 | TheRegisti | black and gray bluetooth earbuds | https://unsplash.com/photos/1606220945770-b5b6c2c55bf1 |
-| col-1 | Grysell Alvarez | four assorted-color iPhone X cases | https://unsplash.com/photos/1535157412991-2ef801c1748b |
-| col-2 | I'M ZION | black smartphone and green powerbank close-up photography | https://unsplash.com/photos/1566554738544-d962991c3fee |
-| col-3 | Roger Cai | black wireless earphones | https://unsplash.com/photos/1578319439584-104c94d37305 |
-| col-4 | TechieTech Tech | a cell phone and a charger on a table | https://unsplash.com/photos/1681382659831-2f3b16748a64 |
-| col-5 | Pontus Wellgraf | black and white iphone case | https://unsplash.com/photos/1598978465764-7db2b679c694 |
-| col-6 | TheRegisti | black and blue bluetooth earbuds | https://unsplash.com/photos/1606220588913-b3aacb4d2f46 |
 | p01 | Jascent Leung | a cell phone sitting on top of a blue cloth | https://unsplash.com/photos/1623393937972-4b3102ba8c23 |
 | p02 | I'M ZION | Smartphone case with camera lens and strap | https://unsplash.com/photos/1775544265981-9db0ea58687f |
 | p03 | Daniel Korpai | smartphone on wireless charging case | https://unsplash.com/photos/1545235616-db3cd822ad8c |
