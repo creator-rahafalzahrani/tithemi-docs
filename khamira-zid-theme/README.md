@@ -1,39 +1,59 @@
-# خَميرة (Khamira): ثيم زد للمخابز البيتية والأسر المنتجة
+# خَميرة (Khamira): ثيم زد للمخابز المنزلية
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/khamira-zid-theme/store/) | ![QR](qr.png) | الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**خَميرة** ثيم بأسلوب بوستر مخبز ريترو: ورق كريمي، أحمر كرز، وردي حلاوة، أصفر زبدة، نعناعي، وبني شوكولاتة، وخط Lalezar العريض بظل شوكولاتة مع Almarai للنص. الواجهة فيها شمس وردية ورا صورة الكيكة بإطار قوس، وختم دائري، وشريط تذكرة. أداة "رتب طلبك": مؤشر عدد الضيوف يختار مقاس الكيكة من قائمة التاجر ويرسمه بالحجم، وبعدها أيام الاستلام (تبدأ بعد أقل مدة وتتخطى يوم الإجازة) وأوقات الاستلام، وتذكرة فيها الملخص مع زر نسخ للصقه في ملاحظة الطلب ورابط لمنتج المقاس. مبني على **Vitrin** (growth-theme) من زد.
+كيكة كبيرة من فوق، وكل قطعة منها تفتح قسم. والعميل يقول كم ضيف جاي، ويطلع له المقاس.
 
-### التثبيت
-1. ارفعي ملف `khamira-zid-theme.zip` من حساب شركاء زد (أو اختاري **خميرة** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: خميرة: الواجهة، خميرة: رتب طلبك، المنتجات، خميرة: المنيو، خميرة: من مطبخنا. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. الأقسام تشتغل بدون أي إعداد، وتقدر تغير كل نص وصورة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| خميرة: الواجهة | عنوان عملاق بظل، صورة كيكة بإطار قوس فوق شمس وردية، ختم دائري، صورة صغيرة، وشريط تذكرة | السطر الصغير، العنوان، الوصف، الزرين، الختم، شريط التذكرة، الصورتين |
-| خميرة: رتب طلبك (الأداة) | عدد الضيوف يختار المقاس ويرسمه، أيام الاستلام، الأوقات، وتذكرة الملخص بزر نسخ ورابط المقاس | المقاسات، أكثر عدد ضيوف، أقل مدة قبل الاستلام، كم يوم يُعرض، يوم الإجازة، الأوقات، الملاحظة، الصورة |
-| خميرة: المنيو | لوحة منيو كريمية بإطار مزدوج وأسعار بنقاط، وثلاث صور دائرية | السطر الصغير، العنوان، الأصناف، العملة، ثلاث صور |
-| خميرة: من مطبخنا | صورة دائرية، جملة كبيرة، وثلاث شارات مثل أختام المخبز | السطر الصغير، الجملة، الشارات، الصورة |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| الكيكة المقسمة | من ٣ إلى ٨ قطع، كل قطعة لها اسم ورابط. تقدر تحط صورة كيكتك من فوق |
+| كم ضيف جاي؟ | يختار المقاس، ويوري القص والكتابة، ويعرض أيام الاستلام |
+| رف منتجات | منتجات تختارها، واقفة على رف |
+| مواعيد الفرن | وش يطلع ومتى |
+| الطريق للبيت | نصايح توصيل الكيكة |
 
-- المقاسات: رتبيها من الأصغر للأكبر، وكل سطر `الاسم | القطر سم | أقل عدد | أكثر عدد | السعر يبدأ من | الرابط`. الأداة تختار أول مقاس يكفي عدد الضيوف.
-- يوم الإجازة وأقل مدة قبل الاستلام تتحكم في الأيام اللي تطلع للعميل.
-- الملخص ما ينضاف للطلب تلقائيا: العميل ينسخه ويلصقه في ملاحظة الطلب. خلي حقل الملاحظة مفعل في السلة.
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام خميرة.
+### إعداد "كم ضيف جاي؟"
+- **المقاسات:** القطر، ويكفي كم شخص، ورابط المنتج. الجاهز محسوب بقطع الحفلات الصغيرة: 15 سم لـ12، و20 لـ20، و25 لـ28، و30 لـ40. غيّرها حسب قصّك.
+- **قبل كم يوم** و**يوم إجازتكم:** الأيام اللي ما تقدرون فيها ما تطلع للعميل.
+- **مهم:** المقاس والكتابة واليوم يبقون عند العميل، ويقدر ينسخهم من صفحة المنتج والسلة. ما يوصلونك لحالهم. عشان توصلك الكتابة واليوم مع الطلب، أضف خانة نص في منتج الكيك من لوحة زد.
 
-### الخط والألوان
-- **Lalezar** للعناوين و**Almarai** للنص (Google Fonts، رخصة OFL).
-- الألوان: كريمي #FFF1DC، أحمر كرز #D7263D، وردي #F7A9C4، أصفر زبدة #FFC857، نعناعي #9ED9C6، بني شوكولاتة #3B1E14.
-
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد وخيارات) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### صور المنتجات
+صورة بخلفية شفافة تخلي الكيكة واقفة على الرف. والصورة العادية تشتغل بعد.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Khamira** (1.0.0, leaven) is a retro bakery poster Zid theme (Vitrin, growth-theme) for home bakeries: cream paper, cherry red, candy pink, butter, mint and chocolate, Lalezar poster words with a chocolate offset shadow and Almarai. Sections: **Hero** (giant headline, cake photo in an arched frame over a pink sunburst, round stamp, ticket strip), **Plan your order** (guest slider → cake size from the merchant's list drawn to scale, pickup day chips after the shortest notice skipping the day off, pickup slots, a ticket summary with copy button and size link, saved in localStorage), **Menu board** (cream board with dotted price leaders and round photo stickers) and **From our kitchen** (round photo, big line, three stamp badges).
-Fonts: Lalezar for headings and Almarai for text (Google Fonts, OFL). Photos are from Unsplash, see IMAGE-CREDITS.md. Demo: https://creator-rahafalzahrani.github.io/tithemi-docs/khamira-zid-theme/store/
+One big cake seen from above, and every slice opens a category. Shoppers say how many are coming and get the size.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every section works with no settings, and every word and picture can be changed.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| The sliced cake | 3 to 8 slices, each with a name and a link. Use your own cake seen from above |
+| How many are coming? | Picks the size, shows the cutting and the writing, offers pick-up days |
+| A shelf of products | Products you pick, standing on a shelf |
+| Oven times | What comes out, and when |
+| The way home | Tips for carrying a cake |
+
+### Setting up "How many are coming?"
+- **Sizes:** width, how many it feeds, product link. The built-in ones count small party slices: 15 cm for 12, 20 for 20, 25 for 28, 30 for 40. Change them to match how you cut.
+- **Days of notice** and **Day you are closed:** days you cannot make are not offered.
+- **Important:** the size, writing and day stay with the shopper, who can copy them from the product page and the cart. They do not reach you by themselves. To get them with the order, add a text field to your cake products in Zid.
+
+### Product photos
+A photo with a clear background makes the cake stand on the shelf. Ordinary photos work too.
+
+### Support
+From the theme's page in the Zid theme store.
