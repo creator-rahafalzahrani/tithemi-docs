@@ -1,4 +1,42 @@
-# Image credits: Ithq + Saaf v1.2.0 demos and screenshots (photo kit v2, high-res)
+# Image credits: Saaf 2.0.0
+
+All photos are from Unsplash under the Unsplash License (free for commercial use, no permission needed). The links open the original. No people and no brands.
+
+**In the theme files (`assets/images`).** These are cut out of their background by `tools/art/fruit.py`. `cup.svg` is drawn by TITHEMI.
+
+| File | Photographer | Description | Photo |
+|---|---|---|---|
+| bunch-green | Antony Thomas | Green dates hanging from a palm trunk | https://images.unsplash.com/photo-1790547933738-442e2a31769b |
+| bunch-yellow | Dishant Clicks | Large cluster of ripening dates | https://images.unsplash.com/photo-1783926066477-fde525140691 |
+| bunch-dark | Alireza Dashtestani | A bunch hanging from a tree | https://images.unsplash.com/photo-1642073537056-20608544f111 |
+| date-barhi | Evie Fjord | Yellow dates on white table | https://images.unsplash.com/photo-1620218183636-233b1f2a0404 |
+| frond | Sébastien Noël | Palm leaf on white | https://images.unsplash.com/photo-1598035305555-99d7be61509b |
+| leaf | Jonathan J. Castellon | Leaf on white | https://images.unsplash.com/photo-1586211354108-eb1c14310641 |
+| date-ajwa | Rauf Alvi | White table with dates | https://images.unsplash.com/photo-1633678009583-e062e3cc83c6 |
+| date-long-1 to 4 | Beyza Yurtkuran | Four dates on a white towel | https://images.unsplash.com/photo-1710228010206-934856204165 |
+| date-sukkari, date-amber | Rauf Alvi | Dates in a bowl and prayer beads | https://images.unsplash.com/photo-1633677658580-2535af0cfb00 |
+| farm | Luise and Nic | Looking up at a palm trunk and fronds | https://images.unsplash.com/photo-1759351483270-0b6a64e44d32 |
+
+**Sample products only (not shipped with the theme).** The variety names are examples: nobody has confirmed which variety is in each photo.
+
+| Product | Photographer | Description | Photo |
+|---|---|---|---|
+| 01-sukkari | Husien Bisky | dried dates wrinkled | https://images.unsplash.com/photo-1775453585199-7605c46d6da1 |
+| 02-ajwa | Florentina Tilvic | pile of dates on a table | https://images.unsplash.com/photo-1679949499517-1ce03d17f20b |
+| 03-khudri | engin akyurt | close up of a pile of dates | https://images.unsplash.com/photo-1691657917109-c6e027eac44a |
+| 04-safawi | engin akyurt | dried dates at a local market | https://images.unsplash.com/photo-1784043437522-ec6761bdb1c2 |
+| 05-mabroom | engin akyurt | pile of dates on a table | https://images.unsplash.com/photo-1692954121123-2cf93d5bc0b5 |
+| 06-two-tone | Mustafa akın | dried dates, two shades | https://images.unsplash.com/photo-1771231591559-d19c89ad118a |
+| 07-barhi | Arno Senoner | Many small round dates | https://images.unsplash.com/photo-1663101387440-5a42fe9e51a1 |
+| 08-whole-bunch | Raushan Raj | large cluster of yellow dates on a palm | https://images.unsplash.com/photo-1789468656790-e458feabf929 |
+| 12-farm-visit | Timur Gibadullin | ripe orange dates on a palm | https://images.unsplash.com/photo-1785531191261-2207cb51381d |
+| 09, 10 and 11 (boxes) | TITHEMI | drawn from the single dates above | |
+
+Some of these photos were already in Saaf 1.x (the piles of dates, and the source photos of bunch-dark, date-barhi and date-ajwa). No photo appears twice in version 2, except as the single dates inside the drawn boxes.
+
+---
+
+Version 1 (the old demo page):
 
 Rahaf's rule (16 Dec): only sharp, high-resolution photos, and never the same photo twice. Kit v2 replaces the
 v1 Openverse kit (low-res ~1024 px snapshots, palm photo reused) completely.

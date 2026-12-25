@@ -1,33 +1,65 @@
-# سَعَف (Saaf): ثيم زد لمتاجر التمور
+# سَعَف (Saaf): ثيم زد للتمور والمزارع
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/saaf-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.2.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**سَعَف** ثيم بأسلوب البلوكات الملوّنة (Bento): مربعات بزوايا دائرية بألوان زعفراني وعنابي وكريمي وفحمي، صور حقيقية للتمر والنخيل، وعناوين كبيرة بخط ميرزا. مبني على محرك زد الجديد **Vitrin**.
+تفتح الصفحة وأنت تحت النخلة. اسحب العذق ويقول لك وش طعمه.
 
-### التثبيت
-1. من سوق ثيمات زد اختر **سَعَف**.
-2. من **محرر الثيم** أضف الأقسام: سَعَف: واجهة البلوكات، دليل النضج، بلوكات الأنواع، كوّن علبتك، ثم قسم المنتجات.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. الأقسام تشتغل بدون أي إعداد، وتقدر تغير كل نص وصورة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| سَعَف: واجهة البلوكات | أربع بلوكات: البلوك الرئيسي (عنوان وأزرار وصورة مقصوصة)، بلوك صورة، بلوك منتج مميز، وبلوك ختم ورقم | السطر الصغير، العنوان، الوصف، الزرين، الصورة المقصوصة، صورة البلوك وتعليقها ورابطها، المنتج المميز (اسم وسطر وصورة ورابط)، نص الختم والرقم |
-| سَعَف: دليل النضج | ثلاث بلوكات ملوّنة: خلال، رطب، تمر، لكل واحد صورة ورقم | المراحل: صورة، لون البلوك (زعفراني، كريمي، عنابي)، الاسم، الموسم، الطعم، يناسب، زر |
-| سَعَف: بلوكات الأنواع | بلوك كبير للنوع الأول وبلوكات أصغر للباقي | الأنواع: صورة، الاسم، المنطقة، سطر، رابط |
-| سَعَف: كوّن علبتك | اختيار ٩ / ١٦ / ٢٤ وتعبئة الخانات بصور الأنواع | روابط منتجات العلب الثلاث، صورة لكل نوع، نص الزر، ملاحظة |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| النخلة من تحت | ثلاثة عذوق تنسحب، ولكل واحد كلامه ورابطه |
+| منتجات على السعفة | منتجات تختارها، يمين ويسار ساق خضرا. يطلع بعد ما تختار المنتجات |
+| رصّ علبتك | العميل يختار التمرة ويمررها على الخانات |
+| كم كبرها؟ | تمور جنب بعض بمقياس واحد |
+| صورة عريضة | صورة لمزرعتك وعليها سطر وزر |
 
-إذا تركت القوائم أو الصور فارغة، القسم يعرض محتوى ورسومات جاهزة بالعربي.
+### إعداد "رصّ علبتك"
+- **أنواع التمر:** الاسم وصورة تمرة وحدة بخلفية شفافة. بدون صورة يطلع رسم جاهز من صورنا.
+- **مقاسات العلب:** كم حبة، ورابط منتج العلبة.
+- **مهم:** الترتيب يبقى عند العميل. عشان يوصلك مع الطلب، أضف خانة نص في منتج العلبة من لوحة زد. يطلع للعميل زر "اكتبها في خانة الطلب"، ويعبّيها بضغطة.
 
-### الألوان والخط
-- النص IBM Plex Sans Arabic، والعناوين ميرزا (Mirza). الألوان من **إعدادات الثيم** (الأساسي عنابي #7A1E2C، الثانوي كريمي #F6EFE3، الخلفية #FBF8F2، زوايا دائرية ١٤).
-- صور العرض عالية الدقة من Unsplash، كل صورة في مكان واحد فقط، ومصادرها في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### "كم كبرها؟"
+الأطوال الجاهزة متوسطات من دراسة على تمور سعودية (BMC Plant Biology 2022، جدول 5). غيّرها بمقاس تمرك، وحط صورته.
+
+### ميزان السلة
+يشتغل لما تفعّل قاعدة التوصيل المجاني في زد. بدونها ما يطلع.
+
+### الدعم
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Saaf** is a bento-block Zid theme (Vitrin engine) for premium date stores: rounded colour tiles in saffron, oxblood, cream and ink,
-real date and palm photos, and big Mirza headlines.
-Sections: Bento hero (main tile with a cut-out, photo tile, featured pick, stamp and number), Ripeness guide (three colour tiles with photos),
-Varieties bento (one big tile + smaller tiles), Box builder (9 / 16 / 24 with photo picks). Empty lists or images fall back to ready Arabic content and drawings.
-Fonts: IBM Plex Sans Arabic body, Mirza headings. Colours from the theme settings. Demo photos are high-resolution Unsplash photos, each used once, see IMAGE-CREDITS.md.
+The page opens under the palm. Pull a bunch down and it says how it tastes.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every section works with no settings, and every word and picture can be changed.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Under the palm | Three bunches to pull, each with its own words and link |
+| Products on the frond | Products you pick, on either side of a green rib. It shows once you have picked some |
+| Lay your own box | Shoppers pick a date and paint the cups |
+| How big is it? | Dates side by side, drawn to one scale |
+| Wide photo | A photo of your farm with a line and a button |
+
+### Setting up "Lay your own box"
+- **Kinds of dates:** a name and a photo of one date with a clear background. Without a photo you get one of ours.
+- **Box sizes:** how many dates, and the link to that box.
+- **Important:** the layout stays with the shopper. To get it with the order, add a text field to the box product in Zid. The shopper then sees "Write it in the order field" and fills it with one press.
+
+### "How big is it?"
+The built-in lengths are averages from a study of Saudi dates (BMC Plant Biology 2022, table 5). Change them to match your own crop, and add its photo.
+
+### The basket scale
+It works when you turn on a free delivery rule in Zid. Without one it does not show.
+
+### Support
+From the theme's page in the Zid theme store.
