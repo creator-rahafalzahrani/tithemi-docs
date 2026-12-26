@@ -1,4 +1,28 @@
-# Image credits: أترجّة / Utrujja demo
+# Image credits: Utrujja 2.0.0
+
+All photos are from Unsplash, under the Unsplash License (free for commercial use). They were already in version 1 of this theme.
+`assets/images/blocks.webp` ships with the theme. The others are for the sample shop only. The sail car and the rocket were cut from their backgrounds (`tools/art/photos.py`).
+
+| Picture | Photographer | Photo |
+|---|---|---|
+| 01-rings | Erwan B | https://images.unsplash.com/photo-1641563817292-d2085b953e78 |
+| 02-abacus | Crissy Jarvis | https://images.unsplash.com/photo-1548690596-f1722c190938 |
+| 03-sail-cars | Baby Natur | https://images.unsplash.com/photo-1560859251-d563a49c5e4a |
+| 04-lacing | Haseeb Modi | https://images.unsplash.com/photo-1769783664941-635bc57fe507 |
+| 05-tower | La-Rel Easter | https://images.unsplash.com/photo-1541692641319-981cc79ee10a |
+| 06-train | Jerry Wang | https://images.unsplash.com/photo-1596461404969-9ae70f2830c1 |
+| 07-crayons | Katie Rainbow | https://images.unsplash.com/photo-1628713235496-75909de1a06b |
+| 08-letters | Susan Holt Simpson | https://images.unsplash.com/photo-1558907353-ceb54f3882ed |
+| 09-blocks, assets/images/blocks.webp | Michal Bozek | https://images.unsplash.com/photo-1575364289437-fb1479d52732 |
+| 10-rocket | Random Thinking | https://images.unsplash.com/photo-1712771155644-9ce7c22790d8 |
+| 11-pencils | Lucas George Wendt | https://images.unsplash.com/photo-1787580116825-2e83592457ad |
+| 12-plush | Raychan | https://images.unsplash.com/photo-1622473541183-ddae2b015b9d |
+
+The wires, beads and icon are drawn in code. Fonts: Lemonada and Mada, SIL Open Font License 1.1.
+
+---
+
+Version 1 (the old demo page):
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo store and screenshots, not inside the theme files. Each photo is used once (across both TITHEMI themes of the day). No faces.
 
