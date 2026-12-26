@@ -1,34 +1,67 @@
-# طَرحة (Tarha) 1.1.0: ثيم زد لمتاجر العبايات
+# طَرحة (Tarha): ثيم زد لمتاجر العبايات
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/tarha-zid-theme/store/) · ![QR](qr.png)
+الإصدار 2.0.0
 
 ## بالعربي
 
-**طَرحة** ثيم معماري هادي بالأبيض والأسود: صور بزوايا دائرية، أرقام المتجر بخط كبير (Zain)، وقوائم مرقمة بخطوط رفيعة. مبني على Vitrin (نظام ثيمات زد الجديد).
+أول شي تشوفه العميلة عباية من الكتف إلى الأرض، تسحب حافتها وتعرف طولها.
 
-### التثبيت
-1. من متجر ثيمات زد اختاري **طَرحة**.
-2. من **تخصيص الثيم** أضيفي الأقسام ورتّبيها.
+### التركيب
+1. فعّلي الثيم من متجر ثيمات زد.
+2. افتحي **تخصيص الثيم**. الأقسام تشتغل بدون أي إعداد، وتقدرين تغيرين كل نص وصورة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| طَرحة: الواجهة | صورة عريضة بزوايا دائرية، عنوان وزر، ونبذة مع أرقام المتجر | الصورة (2400 بكسل عرض)، العنوان، الوصف، الزر ورابطه، عنوان ونص النبذة، الأرقام (رقم + وصف) |
-| طَرحة: كتالوج القصّات | سلايدر قصّات مرقمة | القصّات: الصورة، الاسم، سطر، رابط |
-| طَرحة: مقاس الطول | العميلة تضغط على طولها (وتختار الكعب) ويطلع لها طول العباية | الصورة، أقل وأعلى طول، الأطوال اللي تبيعينها (أرقام بينها فاصلة)، رابط صفحة المقاسات (يضاف له `?size=`) |
-| طَرحة: جدول الأقمشة | مقارنة الأقمشة بالثقل والانسدال والشفافية والموسم، مع صورة القماش المختار | الأقمشة: الصورة، الاسم، الأرقام من ١ إلى ٥، الموسم، الرابط |
-| طَرحة: كيف نشتغل | خمس خطوات مرقمة من اختيار القصّة للتوصيل، مع صورة وشارة | الصورة، العنوان، الشارة، الخطوات |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| من الكتف للأرض | العميلة تحط طولها وكعبها أو تسحب الحافة، ويطلع لها رقم الطول |
+| معلّقة على الاستاند | عبايات تختارينها، تنفتح تحت اليد. يطلع بعد ما تختارين المنتجات |
+| جدول المقاسات | أرقام الأطوال على شريط قياس |
+| يشف؟ | قماش معلّق فوق كلام، تغيره العميلة وتشوف الفرق |
+| طاولة القص | صورة من مشغلك وعليها كلام وزر |
 
-### الصور
-صور المتجر التجريبي من Unsplash للعرض فقط (IMAGE-CREDITS.md). لو تركتي الصورة فاضية يظهر مربع رمادي هادي.
+### ضبط الأطوال
+- الجدول الجاهز يبدأ من 50 لطول 151 سم، ويزيد نمرتين مع كل 5 سم. الكعب من 5 سم وفوق يزيد نمرتين.
+- لو جدولك مختلف، غيّري **أصغر طول** و**يناسب أي طول؟** من إعدادات القسم.
+- سمّي خيارات المنتج بالرقم (مثل 54 أو "طول 54"). صفحة المنتج تدور الرقم وتختاره.
+- طول العميلة ينحفظ في جهازها بس، ما يوصلك.
+
+### ضبط "يشف؟"
+حطي لكل قماش اسم ونسبة ضو. النسب الجاهزة أمثلة للرسم، مو قياس. جربي قماشك على ورقة مكتوبة وحطي أقرب رقم.
+
+### شريط التوصيل المجاني في السلة
+يشتغل لما تفعّلين قاعدة التوصيل المجاني في زد. بدونها ما يطلع.
 
 ### الدعم
-راسلينا من رابط الدعم في صفحة الثيم.
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Tarha** is a calm architectural monochrome Zid theme (Vitrin) for abaya stores: rounded black-and-white photos, big store numbers in Zain and hairline numbered lists.
+The first thing a shopper sees is an abaya from the shoulder to the floor. They pull its hem and find their length.
 
-- **Sections:** Facade hero (photo, headline, about + stats), Cuts catalogue (numbered slider), Length sizer (tap your height → abaya length), Fabric table (weight, flow, sheerness, season), How we work (five numbered steps).
-- **Photos:** every image is a setting; demo photos are from Unsplash (IMAGE-CREDITS.md), not shipped in the theme.
-- **Support:** use the support link on the theme page.
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every section works with no settings, and every word and picture can be changed.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Shoulder to floor | Shoppers set height and heel, or drag the hem, and get a length number |
+| On the rail | Abayas you pick, opening under the hand. It shows once you have picked some |
+| Size table | Length numbers on a measuring tape |
+| Does it show? | A cloth hanging over words, to compare fabrics |
+| The cutting table | A photo of your workshop with words and a button |
+
+### Setting the lengths
+- The built-in table starts at 50 for 151 cm and goes up two numbers for every 5 cm. Heels of 5 cm or more add two numbers.
+- If yours differs, change **Smallest length** and **Which height is it for?** in the section.
+- Put the number in your product choices (such as 54 or "Length 54"). The product page looks for it and picks it.
+- The shopper's height stays on their device. It is not sent to you.
+
+### Setting "Does it show?"
+Give each cloth a name and how much light passes. The built-in numbers are examples for the drawing, not measurements. Hold your cloth over printed paper and choose the closest number.
+
+### The free delivery tape in the bag
+It works when you turn on a free delivery rule in Zid. Without one it does not show.
+
+### Support
+From the theme's page in the Zid theme store.

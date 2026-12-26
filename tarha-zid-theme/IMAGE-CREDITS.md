@@ -1,4 +1,35 @@
-# Image credits: Tafseela + Tarha v1.1.0 demos and screenshots (photo kit v2)
+# Image credits: Tarha 2.0.0
+
+All photos are from Unsplash under the Unsplash License (free for commercial use, no permission needed). The links open the original. No face is shown. TITHEMI cut the people out of their backgrounds and set them on plain colours.
+
+**In the theme files (`assets/images`)**
+
+| File | Photographer | Photo | What was changed |
+|---|---|---|---|
+| figure-body, figure-skirt, figure-feet | Abdul Raheem Kannath | https://images.unsplash.com/photo-1772474521525-c022114367ce | cut in three layers; the trousers seen under a lifted hem are drawn by TITHEMI |
+| cloth | Susan Wilkinson | https://images.unsplash.com/photo-1606259457945-67dc66271ee6 | darkened |
+| cutting | SIL Group | https://images.unsplash.com/photo-1718184021018-d2158af6b321 | black and white |
+
+**Sample products only (not shipped with the theme)**
+
+| Product | Photographer | Photo | What was changed |
+|---|---|---|---|
+| 01-promenade | abolfazl babaei | https://images.unsplash.com/photo-1761765250291-168ea43f7683 | cut out; the maker's check on the handbag was painted out |
+| 02-garden | Babak Eshaghian | https://images.unsplash.com/photo-1769867617607-fb694bfdfab3 | cut out |
+| 03-bridge | Khaled Ghareeb | https://images.unsplash.com/photo-1662806407800-56793fa8e924 | cut out |
+| 04-satin | Babak Eshaghian | https://images.unsplash.com/photo-1769159524453-7a55e53066d8 | cut out |
+| 05-jacquard | (name not recorded; see the photo page on unsplash.com) | https://images.unsplash.com/photo-1643770515578-66328182d332 | cut out; a stool leg was removed |
+| 06-shawl | Michael Wave | https://images.unsplash.com/photo-1588594509615-62de3570d696 | cut out |
+| 07-bloom | Abdul Raheem Kannath | https://images.unsplash.com/photo-1767469697056-a0c09cdbb392 | cut out |
+| 08-stone | Muneeb Malhotra | https://images.unsplash.com/photo-1773439879064-53483d0ce0d1 | cut out; two edges of the hem were trimmed |
+| 09-winter | Lobar Qudratovna | https://images.unsplash.com/photo-1733217854160-d76db1a19e48 | cut out |
+| 10-blue | Muhammad Nadir | https://images.unsplash.com/photo-1753192108606-b4a2bc9e5661 | cut out |
+
+Product names, prices and cloths are examples and do not describe the real garments. The product photos and the two cloth and table photos were already in Tarha 1.1.0. The hero photo is also a sample product in our Tafseela theme for Salla. No photo appears twice inside Tarha.
+
+---
+
+Version 1 (the old demo page):
 
 Rahaf's rule (16 Dec): only sharp, high-resolution photos, never the same photo twice, no faces as the subject.
 
