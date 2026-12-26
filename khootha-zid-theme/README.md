@@ -1,37 +1,71 @@
-# خوذة (Khootha): ثيم زد لمتاجر ملابس العمل للمهندسات
+# خوذة (Khootha): ثيم زد لملابس الموقع النسائية
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/khootha-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**خوذة** ثيم بأسلوب البوسترات القديمة: ورق كريمي، كلمات ضخمة بخط بلاكا، أصفر الخوذة، وشرائط التحذير المخططة. الصور الحقيقية داخل إطارات حبر سميكة مع ظل نقطي. مبني على **Vitrin** من قالب زد الرسمي (growth-theme)، ومخصص لمتاجر ملابس العمل النسائية المحتشمة للمهندسات.
+المتجر كله سترة عاكسة: قماش فاقع، وشريط يلمع مع الحركة.
 
-### التثبيت
-1. من لوحة زد اختاري ثيم **خوذة** وفعّليه.
-2. من **تخصيص الثيم > الرئيسية** أضيفي الأقسام بالترتيب: واجهة البوستر، حاسبة الخزانة، أقسام بوسترات، المنتجات، البيان. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص وصورة ولون يتغير من هناك.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| خوذة: واجهة البوستر | كلمة "خوذة" ضخمة، العنوان على شريط أصفر، صورة في إطار حبر مع رقم كبير، وشريط تحذير مخطط فيه وعود المتجر | الكلمة، الرقم، السطر الصغير، العنوان، الوصف، الصورة (2400×1600)، نص الشريط، الأزرار |
-| خوذة: حاسبة الخزانة | المهندسة تحدد أيام الموقع بالأسبوع، طول الدوام، وكم مرة تغسل، ويطلع لها العدد بالضبط: قمصان، بناطيل، سترات، أغطية رأس (مع قطعة احتياط) | الأسئلة، الخيارات، أسماء القطع، عدد الأيام الافتراضي، الزر |
-| خوذة: أقسام بوسترات | حتى ٤ أقسام، كل قسم بوستر برقم كبير وصورة واسم | لكل قسم: الاسم، سطر، الصورة (1200×1500)، الرابط |
-| خوذة: البيان | قسم غامق بجملة ضخمة وقصة المتجر وثلاثة أرقام صفراء كبيرة وصورة | الصورة (1600×2000)، العنوان، الوصف، الأرقام ووصفها، الزر |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| ظهر السترة | كلمة كبيرة على ظهر سترة عاكسة، وزر يطفي النور |
+| جدول الأسبوع | الزائرة تختار أيام الموقع والدوام والغسلات، ويطلع لها كم قطعة تحتاج |
+| الرف | منتجات تختارها. يطلع بعد ما تختار المنتجات |
+| جيوب البطاقات | بطاقة لكل شغل أو تصنيف. يطلع بعد ما تضيف البطاقات |
+| فئات السترات | الفئات الثلاث في مواصفة EN ISO 20471 برسم واحد |
+| كلمة وصورة | سطر عن متجرك وصورة |
 
-الحاسبة: القمصان = (الأيام × قمصان اليوم ÷ الغسلات) مقرّبة لفوق + ١، البناطيل = (الأيام ÷ (٢ × الغسلات)) مقرّبة لفوق + ١، السترات ٢ من خمس أيام وفوق، وأغطية الرأس بعدد القمصان.
+### جدول الأسبوع: كيف يحسب
+- القميص وغطا الراس يوم واحد، والبنطلون يومين. ناخذ أطول فترة بين غسلتين، ونزيد قطعة احتياط.
+- الدوام الطويل يحتاج قميصين باليوم.
+- السترات ثنتين من خمس أيام وفوق.
+- حط رابط لكل قطعة عشان الزائرة توصل لها من الجدول.
 
-### الخط والألوان
-- العناوين بخط **بلاكا Blaka** والنص **Cairo**.
-- الألوان: ورق #EFE7D6، حبر #1C1C1C، أصفر الخوذة #F2B705، أزرق فولاذي #2E4A62.
+### فئات السترات: مهم
+- الأرقام هي أقل مساحة تطلبها المواصفة لكل فئة. **ما تعني إن منتجاتك مطابقة.** اكتب فئة كل سترة من شهادتها.
+- المقاس الصغير قماشه أقل، وممكن فئته تختلف. تأكد من المكتوب داخل كل مقاس.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض، نافد، وخيارات) مع صورها. الصور حقيقية من Unsplash، شوفي [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الألوان
+الكلام فوق القماش الفاقع أسود، فاختر لون فاتح.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Khootha** (1.0.0) is a retro poster typography Zid theme (Vitrin, built on zidsa/growth-theme) for women's engineering workwear stores. Paper ground, giant Blaka words, helmet yellow and hazard stripes; real photos in thick ink frames.
-Sections: **Poster hero** (giant word, highlighted headline, framed photo with a numbered tag, hazard-stripe promise band), **Wardrobe counter** (site days a week, shift length and washes a week -> exact count of shirts, trousers, vests and head covers, one spare each), **Poster collections** (up to four numbered cards), **Manifesto** (ink section with a giant statement and three giant yellow numerals).
-Fonts: Blaka (display), Cairo (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+The whole shop is a hi-vis vest: bright cloth, and tape that shines as you move.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word, photo and colour can be changed there.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Back of the vest | One large word on the back of a hi-vis vest, and a lights-out button |
+| Clothes for the week | The shopper picks site days, shift and washes, and sees how many pieces she needs |
+| The rail | Products you pick. It shows once you have picked some |
+| Badge pockets | A badge for each job or category. It shows once you have added badges |
+| Vest classes | The three EN ISO 20471 classes in one drawing |
+| Words and a photo | A line about your store and a photo |
+
+### How the week is worked out
+- Shirts and head covers last one day, trousers two. The plan takes the longest stretch between two washes and adds one spare.
+- A long shift needs two shirts a day.
+- Two vests from five site days up.
+- Give each piece a link, so shoppers can reach it from the plan.
+
+### Vest classes: important
+- The numbers are the least area the standard asks for in each class. **They do not mean your products comply.** Take the class of each vest from its certificate.
+- A small size has less cloth and its class can differ. Check what is printed inside each size.
+
+### Colours
+Text on the bright cloth is black, so pick a light colour.
+
+### Support
+From the theme's page in the Zid theme store.

@@ -1,4 +1,27 @@
-# Image credits: خوذة / Khootha demo
+# Image credits: Khootha 2.0.0
+
+All photos are from Unsplash, under the Unsplash License (free for commercial use). None ship with the theme: they are for the sample shop, the listing and the docs. Some goods were cut from their backgrounds, and makers' names and brown details were painted over (`tools/art/photos.py`).
+
+| Picture | Photographer | Photo |
+|---|---|---|
+| 01-vest | Tanya Paquet | https://images.unsplash.com/photo-1662309376159-b95fb193d96b |
+| 02-red-helmet | Ümit Yıldırım | https://images.unsplash.com/photo-1567954970774-58d6aa6c50dc |
+| 03-yellow-helmet | Ricardo Gomez Angel | https://images.unsplash.com/photo-1564483335100-3413b45dbd37 |
+| 04-grip-gloves | Matthew Moloney | https://images.unsplash.com/photo-1754666104618-3e0655f5fa7c |
+| 05-leather-gloves | Hybrid Storytellers | https://images.unsplash.com/photo-1634852836003-c0aa5b67d243 |
+| 06-boots | Mohamed Elawady | https://images.unsplash.com/photo-1613325267798-05214c4d65f1 |
+| 07-clear-glasses | jun chengyu | https://images.unsplash.com/photo-1702625835613-ad7fa6bb5194 |
+| 08-shirt | Background Foto Pixell Design | https://images.unsplash.com/photo-1623658580851-3b25bf83b4ea |
+| 09-trousers | TuanAnh Blue | https://images.unsplash.com/photo-1714143164139-8fdc14bf3054 |
+| 10-tees | Mediamodifier | https://images.unsplash.com/photo-1620799139834-6b8f844fbe61 |
+| 11-sun-glasses | Tymek Niciak | https://images.unsplash.com/photo-1782840838231-bda19ccbe919 |
+| 12-scarves | Ekaterina Grosheva | https://images.unsplash.com/photo-1622532470022-24107cac5ef3 |
+| beams | Declan Sun | https://images.unsplash.com/photo-1781157076377-3c17f8c365ee |
+| helmets | Declan Sun | https://images.unsplash.com/photo-1781157080615-ffde66c035a5 |
+
+---
+
+Version 1 (the old demo page):
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo store and screenshots, not inside the theme files. Each photo is used once (across both TITHEMI themes of the slot). No faces, no brand logos.
 
