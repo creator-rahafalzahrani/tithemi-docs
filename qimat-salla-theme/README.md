@@ -33,7 +33,7 @@
 - الألوان: كحلي #1E2A5A، طماطمي #E4472E، وردي #F5BFC4، كريمي #FAF7F0، فستقي #C9D98B.
 
 ### منتجات تجريبية
-ملف `products.csv` فيه ١٠ منتجات. الأسعار للعرض. المصادر في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+ملف `products.csv` فيه ١٢ منتج. الأسعار للعرض. المصادر في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
 
 ### الدعم
 واتساب TITHEMI (الرابط في صفحة الثيم على سلة).

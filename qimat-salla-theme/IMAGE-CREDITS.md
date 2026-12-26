@@ -21,3 +21,5 @@ All photos are from Unsplash under the Unsplash License (free for commercial use
 | Qimat product 8 | Lobacheva Ina | Plush bunny with floral pattern | https://images.unsplash.com/photo-1773209899797-b556aa9a7187 |
 | Qimat product 9 | Matt Benson | Quilt over a wooden fence | https://images.unsplash.com/photo-1755138452921-650d508d6b54 |
 | Qimat product 10 | Jen Theodore | Gray and green textile | https://images.unsplash.com/photo-1570362685387-3cf5499c3fdc |
+| Qimat product 11 | Brenda Ortega | Crocheted letters in pink | https://images.unsplash.com/photo-1784368610984-f1f1004d831a |
+| Qimat product 12 | Liana S | Crocheted bunny in overalls | https://images.unsplash.com/photo-1775484105454-c3438965c470 |
