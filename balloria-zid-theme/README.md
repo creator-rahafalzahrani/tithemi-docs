@@ -1,44 +1,73 @@
-# بلّوريّة (Balloria): ثيم زد لمتاجر الحلويات الشامية المغلّفة للهدايا
+# بلّوريّة (Balloria): ثيم زد لحلا الهدايا
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/balloria-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**بلّوريّة** ثيم زد (Vitrin) هادي وسينمائي: الواجهة منظر من فوق لبساتين الفستق تحت طبقة ضباب، وكلمة ضخمة خفيفة بالأبيض، وملاحظات بخطوط رفيعة مثل خرائط المسح تحكي المسار من البستان لباب البيت. الألوان: ضباب، رمادي سماوي، حبر أخضر داكن، وفستقي هادي. الخط **فسطاط Fustat** الخفيف للعناوين و**تجوّل Tajawal** للنص.
+المتجر كله هدية: ورق مطبوع، وشريطة تمر على كل صفحة.
 
-### ليش بلّوريّة؟
-أصعب سؤال عند شراء حلويات لمناسبة: "كم أحتاج؟". العميل يطلب زيادة ويخسر، أو ناقص ويحرج. قسم **كم ضيف عندك؟** يحسب له عدد القطع والوزن وأي علب يطلب، حسب المناسبة وعدد الضيوف.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص وصورة ولون يتغير من هناك.
 
-### التثبيت
-1. ارفع الثيم من حسابك في زد (Vitrin) أو من سوق الثيمات بعد النشر، وفعّله.
-2. من **تخصيص الثيم > الرئيسية** أضف أقسام بلّوريّة: منظر من فوق، كم ضيف عندك؟، (قسم منتجات زد)، من البستان إلى العلبة، أرقام هادية.
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| الهدية المغلّفة | الزائر يسحب الفيونكة أو يضغطها، فينفتح الورق على صورة الحلا |
+| كم علبة تكفي؟ | الزائر يحط عدد الضيوف والمناسبة، ويشوف العلب مرسومة والوزن والزيادة |
+| طرود المنتجات | منتجات تختارها، كل أربعة في طرد. يطلع بعد ما تختار المنتجات |
+| أرباع العلبة | حتى أربع تصنيفات في علبة وحدة. يطلع بعد ما تضيف الأرباع |
+| كيف نغلّفها؟ | الزائر يجرّب ألوان الورق والشريطة ويكتب اسم على البطاقة |
+| رسالة | صورة وكلمتين عن متجرك |
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| بلّوريّة: منظر من فوق | صورة كاملة من فوق (بساتين، تلال) تحت ضباب، كلمة ضخمة بيضا، ٣ ملاحظات بخطوط رفيعة، وبطاقة زجاجية فيها العنوان والأزرار | الصورة (2400×1350)، الكلمة، الملاحظات ١-٣، العنوان، الوصف، الأزرار |
-| بلّوريّة: كم ضيف عندك؟ | يختار المناسبة ويحرّك عدد الضيوف، ويشوف كم قطعة والوزن التقريبي والعلب المقترحة والمجموع. الزر يفتح أول علبة مقترحة | **المناسبات** (كل سطر: الاسم \| قطع لكل ضيف)، **العلب** (كل سطر: الاسم \| عدد القطع \| السعر \| الرابط)، وزن القطعة، أقل وأكثر عدد، صورة الخلفية |
-| بلّوريّة: من البستان إلى العلبة | ٤ محطات على خط مسار متقطّع، لكل محطة صورة طولية ورقم واسم وسطر | لكل محطة: الصورة (1200×1500)، الاسم، السطر |
-| بلّوريّة: أرقام هادية | حتى ٤ أرقام كبيرة خفيفة على خطوط، وسطر ختامي | الأرقام (كل سطر: الرقم \| الوصف)، السطر الختامي |
+### كم علبة تكفي: كيف يحسب
+- عدد الحبات = الضيوف × حبات كل ضيف. والمناسبات وعدد حباتها من عندك.
+- ثلاث أحجام علب، وأنت تحدد كم حبة في كل علبة ورابطها.
+- يوازن بين عدد العلب والحبات الزايدة: 26 حبة تطلع علبة 24 وعلبة 12، مو علبة 48 نصها فاضي.
+- اكتب **وزن الحبة** الصحيح لمنتجاتك. الرقم الجاهز 25 غرام، وهو تقدير.
 
-- طريقة اقتراح العلب: يكمّل بأكبر علبة لين يصير الباقي أقل منها، وبعدين يختار أصغر علبة تكفي الباقي.
-- الحساب تقريبي ومكتوب للعميل تحت الحاسبة.
+### التغليفة: مهم
+- اختيار الزائر واسم البطاقة يبقون في جهازه، **وما يوصلونك مع الطلب**. القسم يقول له يكتبهم لك.
+- إذا كانت خدمة الهدايا مفعّلة في زد، تطلع في صفحة السلة بطاقة يكتب فيها اسم المستلم، وهذي توصلك.
+- اكتب بس التغليفات الموجودة عندك.
 
-### منتجات تجريبية
-`products.csv` فيه ١٢ منتج (بقلاوة، بلّورية بتخفيض، مشكّلة نافدة، راحة، نوغا، فستق...) مع صور حقيقية (Unsplash، [المصادر](IMAGE-CREDITS.md)).
+### الألوان
+الورق فاتح لأن فوقه كلام غامق، والشريطة غامقة لأن فوقها كلام أبيض.
 
 ### الدعم
-للأعطال: أرسل اسم الثيم + المشكلة + صورة.
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Balloria** is a calm, cinematic Zid (Vitrin) theme for gift-packed Levantine sweets stores, built on zidsa/growth-theme.
+The whole shop is a gift: printed paper, and one ribbon that crosses every page.
 
-- **Aerial hero**: full-bleed aerial photo under a fog veil, giant light Fustat word, three survey-map notes, frosted card.
-- **How many guests?**: occasion chips (`name | pieces per guest`), guests slider, pieces and weight, boxes to order from
-  the merchant's list (`name | pieces | price | url`) and the total.
-- **Orchard to box**: four stops on a dashed route with tall photos.
-- **Quiet numbers**: up to four large light numbers and a closing line.
-- Palette: #EEF0EC, #C9D2CF, #B8C7CC, #23302F, #9CB07A. No brown. Fonts: Fustat + Tajawal (SIL OFL).
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word, photo and colour can be changed there.
 
-Demo: https://creator-rahafalzahrani.github.io/tithemi-docs/balloria-zid-theme/store/
+### Home sections
+| Section | What it does |
+|---|---|
+| The wrapped gift | The shopper pulls or presses the bow, and the paper opens on a photo of the sweets |
+| How many boxes? | The shopper sets guests and occasion, and sees the boxes drawn, the weight and what is spare |
+| Parcels of products | Products you pick, four to a parcel. It shows once you have picked some |
+| Quarters of a box | Up to four categories in one box. It shows once you have added quarters |
+| How shall we wrap it? | The shopper tries paper and ribbon colours and writes a name on the tag |
+| A letter | A photo and a few words about your shop |
+
+### How the boxes are worked out
+- Pieces = guests × pieces for each guest. The occasions and their pieces are yours to set.
+- Three box sizes. You say how many pieces go in each, and where it links.
+- It weighs the number of boxes against the spare pieces: 26 pieces come as a 24 and a 12, not a half empty 48.
+- Set the right **grams per piece** for your sweets. The 25 g it starts with is an estimate.
+
+### The wrap: important
+- The shopper's wrap and the name on the tag stay on their device. **They do not reach you with the order.** The section asks them to tell you.
+- If gifts are switched on in Zid, the cart shows a card for the receiver's name, and that one does reach you.
+- List only the wraps you have.
+
+### Colours
+Paper is light because dark words sit on it. Ribbon is dark because white words sit on it.
+
+### Support
+From the theme's page in the Zid theme store.
