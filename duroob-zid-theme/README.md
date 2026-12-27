@@ -1,38 +1,77 @@
-# دُروب (Duroob): ثيم زد لمتاجر زينة رمضان والعيد
+# دُروب (Duroob): ثيم زد لزينة رمضان والعيد
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/duroob-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**دروب** ثيم يحكي المتجر كخريطة: صورة أفق كبيرة بحافة حبر ممزقة، خريطة المملكة بنقاط منقّطة، ولون بحري هادئ مع خط ذهبي رملي. الفكرة اللي تحل مشكلة المشتري: **"توصلني الزينة قبل رمضان؟"** العميل يضغط على منطقته في الخريطة ويشوف كيف تتزيّن بيوتها، ومدة التوصيل، وآخر يوم يطلب فيه. مبني على قالب **Vitrin** الرسمي من زد (growth-theme).
+المتجر حيّ وقت المغرب: المنتجات في شبابيك منوّرة، والعناوين مكتوبة باللمبات، والقمر يقول لكل منطقة آخر يوم تطلب فيه.
 
-### التثبيت
-1. ارفعي ملف `duroob-zid-theme.zip` من لوحة شركاء زد (أو `vitrin push`)، وفعّلي الثيم.
-2. من **تخصيص الثيم > الصفحة الرئيسية** أضيفي أقسام دروب بالترتيب: صورة الأفق، خريطة المناطق والتوصيل، محطات الأقسام، المنتجات، قصة المتجر.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص وصورة ولون يتغير من هناك.
+3. **أهم خطوة:** في إعدادات **السما والتوصيل** اكتب مناطقك وكم يوم ياخذ التوصيل لكل وحدة. الأرقام الجاهزة أمثلة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| دُروب: صورة الأفق | صورة أفقية بعرض الشاشة، العنوان فوقها، وحافة حبر ممزقة تدخل على الصفحة | الصورة (2400×1400)، السطر الصغير، العنوان، الوصف، زرين، سطر وصف الصورة |
-| دُروب: خريطة المناطق والتوصيل | خريطة المملكة فيها ٥ أماكن ثابتة (الحجاز، نجد، الجنوب، الشمال، الشرقية). كل منطقة تكتبين اسمها تظهر لها نقطة؛ الضغط يفتح بطاقتها: صورة، قصة الزينة، مدة التوصيل، آخر يوم للطلب | لكل منطقة: الاسم (فاضي = مخفية)، القصة، مدة التوصيل، آخر يوم للطلب، الرابط، الصورة (1200×1500) |
-| دُروب: محطات الأقسام | ٤ أقسام كمحطات على درب منقّط، لكل محطة صورة مقوّسة واسم وسطر | لكل محطة: الاسم، السطر، الرابط، الصورة (1200×1500) |
-| دُروب: قصة المتجر | صورة طولية وقصة المتجر و٣ أرقام | الصورة، النص، الأرقام الثلاثة، الرابط |
+### آخر يوم للطلب: كيف ينحسب
+- آخر يوم = اليوم اللي قبل رمضان، ناقص أيام التوصيل. مثال: رمضان 8 فبراير والتوصيل 4 أيام، فآخر يوم 3 فبراير.
+- الأيام كلها محسوبة، ومعها الجمعة والسبت. لو شركة الشحن ما تشتغل فيها، اكتب رقم أكبر.
+- تاريخ رمضان من تقويم أم القرى. وبعد إعلان الرؤية تقدر تكتب التاريخ الصحيح بنفسك.
+- لما يدخل رمضان يصير الحساب للعيد. ولو باقي أكثر من 60 يوم تطلع مدة التوصيل بس.
+- المنطقة اللي يختارها الزائر تبقى في جهازه، **وما توصلك مع الطلب**. العنوان يكتبه وقت الدفع مثل العادة.
 
-- حدّثي "آخر يوم للطلب" كل موسم حسب شركة الشحن. رمضان ١٤٤٨ متوقع ٨ فبراير ٢٠٢٧، والعيد ١٠ مارس.
-- الخريطة رسمة منقّطة من حدود Natural Earth (ملكية عامة)، والمناطق أماكن تقريبية للعرض فقط.
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| القمر وبيوت الحي | الزائر يسحب القمر، والبيت اللي فات وقته ينطفي نوره. اسم البيت لازم يكون نفس اسم المنطقة بإعدادات التوصيل |
+| شارع المنتجات | منتجات تختارها، كل عشرة بشارع. يطلع بعد ما تختار المنتجات |
+| كم متر لمبات؟ | عرض الجدار وطريقة التعليق، ويطلع كم متر وكم علبة |
+| عمارة الأقسام | كل قسم شباك. يطلع بعد ما تضيف الشبابيك |
+| صورة وحكاية | صورة كبيرة وكلمتين |
 
-### الخط والألوان
-- العناوين بخط **المسيري El Messiri** والنص **Mada**.
-- الألوان: ورق #F4F1EA، بحري #0E4F4C، فيروزي #3FA7A0، رملي ذهبي #D4A656، حبر #1C1C1C (مضبوطة في layout.json وتقدرين تغيّرينها من إعدادات الثيم).
+### كم متر لمبات: كيف ينحسب
+- المشدود: نفس عرض الجدار.
+- الموجات: كل متر موجة تنزل 30 سم، يعني تقريباً ربع زيادة.
+- الستارة: خيط كل نص متر، وأنت تحدد كم متر ينزل.
+- اكتب كم متر في العلبة عندك. الجاهز 10.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض، نافد، وخيارات) مع صورها. الصور حقيقية من Unsplash، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الألوان
+السما فاتحة لأن فوقها كلام غامق، والليل غامق لأن فوقه كلام فاتح.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Duroob** (1.0.0) is a Zid Vitrin theme for Ramadan and Eid decor stores, told as a map (map-led storytelling). It answers the buyer's real question, "will it arrive before Ramadan?": shoppers tap their region on a stippled map of the Kingdom and see how homes there decorate, the delivery time and the last day to order.
-Sections: **Landscape hero** (full-bleed photo with a torn ink-wash edge), **Regions and delivery map** (five fixed region slots, each with photo, story, delivery time and order-by date), **Collection stops** (four collections on one dotted route), **Our story** (tall photo, story, three numbers).
-Fonts: El Messiri (display), Mada (text). Map outline: Natural Earth (public domain). Demo images: real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+The shop is a neighbourhood at dusk: products sit in lit windows, titles are written in light bulbs, and the moon tells each region its last day to order.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word, photo and colour can be changed there.
+3. **The step that matters most:** in **Sky and delivery**, write your regions and how many days delivery takes for each. The numbers it starts with are examples.
+
+### How the last day to order is worked out
+- Last day = the day before Ramadan, minus the days of delivery. If Ramadan is on 8 February and delivery takes 4 days, the last day is 3 February.
+- Every day counts, weekends too. If your courier rests on some days, write a bigger number.
+- The date of Ramadan comes from the Umm al-Qura calendar. After the moon sighting you can type the right date yourself.
+- Once Ramadan starts, the count goes to Eid. With more than 60 days left, only the delivery time is shown.
+- The region a shopper picks stays on their device. **It does not reach you with the order.** They write their address at checkout as usual.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| The moon and the houses | Shoppers pull the moon, and a house goes dark when its last day has passed. A house needs the same name as its region in the delivery settings |
+| A street of products | Products you pick, ten to a street. It shows once you have picked some |
+| How many metres of light? | The width of the wall and the way of hanging give the metres and the number of sets |
+| A block of collections | Each collection is a window. It shows once you have added windows |
+| A photo and a story | A large photo and a few words |
+
+### How the metres are worked out
+- Straight line: the width of the wall.
+- Waves: a wave every metre that drops 30 cm, about a quarter more.
+- Curtain: a string every half metre, and you set how far it drops.
+- Set how many metres are in one of your sets. It starts at 10.
+
+### Colours
+The sky is light because dark words sit on it. The night is dark because light words sit on it.
+
+### Support
+From the theme's page in the Zid theme store.
