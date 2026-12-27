@@ -1,3 +1,32 @@
+# Image credits: Wathir 2.0.0
+
+All pictures were made with AI in Canva by TITHEMI on 27 and 28 December 2026. **They are not photos of real products.** They fill the sample shop, the listing and the docs, and none of them ship with the theme. A real shop has to use photos of its own mats.
+
+| Picture | What it shows |
+|---|---|
+| 01-shade-velvet | Deep teal velvet mat |
+| 02-breeze-cotton | Light blue washed cotton mat |
+| 03-travel | Rolled plum travel mat |
+| 04-shamsa | Navy velvet mat with a sunburst |
+| 05-jujube | Thick dark red mat |
+| 06-night-wool | Charcoal knitted mat |
+| 07-named | Sage mat with a linen patch |
+| 08-ivory-fur | Ivory short fur mat |
+| 09-indigo | Indigo cotton mat with white stitching |
+| 10-beads | Teal glass prayer beads |
+| 11-carry-bag | Pink velvet bag for a rolled mat |
+| 12-gift-box | Box with a mat and beads |
+| pile-stack | Six folded mats |
+| pile-foam | The layers of a thick mat |
+| corner | A prayer corner by a window |
+| needle | A sewing machine on quilted velvet |
+
+The velvet on the front page and in the mat maker is drawn in code.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: وثير / Wathir demo
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo store and screenshots, not inside the theme files. Each photo is used once (across both TITHEMI themes of the day).
