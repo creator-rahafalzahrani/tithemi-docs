@@ -4,7 +4,7 @@ const path = require('path');
 const { notion, kits, arabic } = require('./products.js');
 
 const OUT = path.join(__dirname, '..');
-const SITE = 'https://creator-rahafalzahrani.github.io/tithemi-docs/shop/';
+const SITE = 'https://tithemi.pages.dev/';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const page = (code) => `https://rahaf2.gumroad.com/l/${code}`;
 const checkout = (code) => `${page(code)}?wanted=true`;
@@ -226,6 +226,7 @@ function build(t) {
 <title>${esc(t.title)}</title>
 <meta name="description" content="${esc(t.desc)}">
 <link rel="canonical" href="${url}">
+<script>if (location.hostname.endsWith('.github.io')) location.replace('${url}' + location.hash);</script>
 <link rel="alternate" hreflang="en" href="${SITE}"><link rel="alternate" hreflang="ar" href="${SITE}ar/">
 <meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.desc)}"><meta property="og:image" content="${SITE}img/share.jpg"><meta property="og:url" content="${url}"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#E2581F">
