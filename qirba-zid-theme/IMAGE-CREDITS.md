@@ -1,3 +1,19 @@
+# Image credits: قِربة / Qirba 2.0.0
+
+**None of these pictures is a photo of a real product.** All of them were generated with Canva's AI image tool for TITHEMI on 28 December 2026. They show no maker's product or label. A shop must put its own product photos in their place.
+
+| Picture | Where | Made by |
+|---|---|---|
+| Twelve swaps: milk-style bottle, lavender bottle, family brushes, brushes in a glass, spray bottle, breakfast jars, food tins, mason mug, mesh bags, lemon cleaner, dish brush, coffee cup | sample shop; seven of them ship small as `assets/img/swap-*.webp`, shown when no product is picked | TITHEMI, AI-generated in Canva |
+| Twelve thrown-away things (bottles, bags, cups, boxes, sponges, a spray bottle, a toothbrush), cut out | `assets/img/junk-*.webp` | TITHEMI, AI-generated in Canva |
+| Kitchen shelf with an enamel edge | `assets/img/shelf.webp` | TITHEMI, AI-generated in Canva |
+
+The tiles, plates, year of 365 tiles and the icon are drawn in code. Font: Noto Sans Arabic, SIL Open Font License 1.1.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: قِربة / Qirba demo
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo store, screenshots and demo products, not inside the theme files. Each photo is used once across both TITHEMI themes of the day. No faces and no brand logos.

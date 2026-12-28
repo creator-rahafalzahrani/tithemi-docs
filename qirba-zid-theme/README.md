@@ -1,35 +1,71 @@
-# قِربة (Qirba): ثيم زد لمتاجر بدائل البيت القابلة لإعادة الاستخدام
+# قِربة (Qirba): ثيم زد لبدائل البيت اللي تنستعمل أكثر من مرة
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/qirba-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**قربة** ثيم مليان رسم: كل قسم على نقشة مرسومة خصيصًا (سعف نخل، قِرَب ماء، ليمون، وشريط سدو)، والمحتوى في بطاقات وأقواس. ألوان أخضر النخل وكريمي وزعفراني ووردي ترابي. مبني على **Vitrin** (قالب growth-theme من زد). مخصص لمتاجر بدائل البيت: قوارير، فرش خيزران، أكياس شبك، أدوات أكل خشب، برطمانات.
+أول الصفحة كومة: كل اللي ينرمي من البيت بالسنة. الزائر يكتب كم واحد بالبيت، ويختار بديل، وتطلع أشياؤه من الكومة وينقص الرقم. وباقي المتجر مطبخ: المنتجات بلاط على الجدار، والسلة رف، وآخر الصفحة لوحة شارع.
 
-### التثبيت
-1. ارفعي ملف `qirba-zid-theme.zip` من لوحة شركاء زد (أو `vitrin push`)، وفعّلي الثيم.
-2. من **تخصيص الثيم > الرئيسية** أضيفي أقسام قربة: واجهة النقشة، طقم البيت حسب عدد أهله، أقسام في أقواس، وعد التعبئة. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص وصورة ولون يتغير من هناك.
+3. **أهم خطوة:** في قسم **كومة السنة** اختر لين سبع منتجات، واكتب لكل واحد وش يشيل من الكومة وكم حبة بالسنة، **بنفس ترتيب المنتجات**.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| قربة: واجهة النقشة | بطاقة فيها العنوان بخط نستعليق كبير والأزرار، وصورة داخل قوس مع ختم دائري، على نقشة غامقة أو فاتحة | سطر صغير، العنوان، الوصف، الزرين، الصورة (1200×1500)، الختم، النقشة (dark / light) |
-| قربة: طقم البيت حسب عدد أهله | العميلة تحدد كم شخص في البيت وتختار البدائل، والقائمة تحسب الكميات (لكل فرد أو للبيت)، وكم قطعة بلاستيك ما تنرمى في السنة، والمجموع | العدد الافتراضي وأكبر عدد، ولكل بديل (حتى ٦): الاسم، السعر، لكل فرد أو للبيت، القطع اللي يوفرها في السنة، سطر، صورة (1200×1200) |
-| قربة: أقسام في أقواس | حتى ٤ أقسام، كل قسم صورة داخل قوس واسمه تحتها | لكل قسم: الاسم (فاضي = مخفي)، سطر، الرابط، الصورة (1200×1500) |
-| قربة: وعد التعبئة | صورتين مائلتين وبطاقة فيها القصة و٤ وعود مرقّمة | الصورتين (1600×1200)، العنوان، الوصف، الوعود، الزر |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| كومة السنة | كومة تتحرك، وكل بديل يشيل أشياءه منها، وزر يحط العدّة كلها بالسلة |
+| جدار المنتجات | منتجاتك على جدار بلاط، ومعها لوحة مينا بالعنوان |
+| متى يرجع حقها؟ | 365 بلاطة: البرتقالي أيام لين يرجع حق البديل، والأزرق توفير |
+| صورة ولوحة | صورة بعرض الصفحة وعليها لوحة |
 
-### الخط والألوان
-- العناوين بخط **Noto Nastaliq Urdu** (نستعليق عريض) والنص **Harmattan**.
-- الألوان: أخضر النخل #1E4D3B، كريمي #F7F0E1، زعفراني #E7A33E، وردي ترابي #D8644E.
+### الأرقام
+- أعداد الكومة الجاهزة **مثال من عندنا، مو إحصائية**. حط أرقام تعرف مصدرها، أو خل الملاحظة اللي تحت القسم.
+- "البيت كله" للأشياء اللي ما تزيد مع العدد، مثل الإسفنج.
+- "متى يرجع حقها؟" يحسب من السعر وكم يوفر كل مرة وكم مرة بالشهر. الزائر يقدر يغيّرها.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد) مع صورها. الصور حقيقية من Unsplash، شوفي [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### العدّة والسلة
+المنتجات اللي لها مقاس أو لون ما تنضاف لحالها. يطلع رابطها، والزائر يختار النوع من صفحتها.
+
+### الصور
+للمنتجات: صور مربعة 1400×1400 بخلفية فاتحة. والصور الموجودة في المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
+
+### الألوان والخط
+أربع ألوان: المينا والبلاط واللي ينرمي والكلام. المينا غامق لأن فوقه كلام أبيض، والبلاط فاتح مرة. الخط Noto Sans Arabic، وتقدر تغيّر خط القراءة.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Qirba** (1.0.0) is a maximal illustrated-pattern Zid theme (Vitrin, built on zidsa/growth-theme) for reusable household swap stores. Palm green, cream, saffron and rose over an original drawn pattern of palm fronds, water skins, lemons and a Sadu band.
-Sections: **Pattern cover** (card + arched photo + stamp, dark or light pattern), **Household kit** (people stepper, pick swaps; the list counts pieces per person or per home, plastic items avoided per year and the total), **Arched collections**, **The refill promise** (two photos + four numbered promises).
-Fonts: Noto Nastaliq Urdu (headings), Harmattan (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+The front page is a heap: everything a home throws away in a year. Shoppers set how many people live at home, pick a swap, and its things leave the heap while the number drops. The rest of the shop is a kitchen: products are tiles on a wall, the cart is a shelf, and the page ends on a street sign.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word, photo and colour can be changed there.
+3. **The step that matters most:** in **The year's heap**, pick up to seven products, and for each one write what it takes off the heap and how many a year, **in the same order as the products**.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| The year's heap | A moving heap. Each swap takes its things off, and one button puts the kit in the cart |
+| Wall of products | Your products on a tiled wall, with the title on an enamel plate |
+| When does it pay for itself? | 365 tiles: orange days pay the swap back, blue days are savings |
+| Photo and sign | A wide photo with a sign on it |
+
+### The numbers
+- The ready numbers of the heap are **our examples, not statistics**. Use numbers whose source you know, or keep the note under the section.
+- "The whole home" is for things that do not grow with the number of people, such as sponges.
+- "When does it pay for itself?" works from the price, what each use saves and the times a month. Shoppers can change the last two.
+
+### The kit and the cart
+Products with a size or a colour are not added by themselves. Their link appears, and the shopper picks an option on the product's page.
+
+### Photos
+Products: square photos, 1400x1400, on a light background. The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Colours and font
+Four colours: enamel, tiles, thrown away and words. The enamel is dark because white words sit on it, and the tiles are very light. The font is Noto Sans Arabic, and you can change the reading font.
+
+### Support
+From the theme's page in the Zid theme store.
