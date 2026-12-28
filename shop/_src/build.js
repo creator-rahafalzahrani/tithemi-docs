@@ -4,7 +4,7 @@ const path = require('path');
 const { notion, kits, arabic } = require('./products.js');
 
 const OUT = path.join(__dirname, '..');
-const SITE = 'https://creator-rahafalzahrani.github.io/tithemi-docs/shop/';
+const SITE = 'https://tithemi.pages.dev/';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const page = (code) => `https://rahaf2.gumroad.com/l/${code}`;
 const checkout = (code) => `${page(code)}?wanted=true`;
