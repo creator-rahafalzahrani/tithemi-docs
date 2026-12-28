@@ -1,3 +1,20 @@
+# Image credits: فَسيلة / Fasila 2.0.0
+
+**None of these pictures is a photo of a real product.** All of them were generated with Canva's AI image tool for TITHEMI on 29 December 2026. They show no maker's product, label or child. A shop must put its own product photos in their place.
+
+| Picture | Where | Made by |
+|---|---|---|
+| White dungarees, cut out | `assets/img/dungaree.webp`, dyed in the browser | TITHEMI, AI-generated in Canva |
+| Pile of folded clothes | `assets/img/pile.webp` | TITHEMI, AI-generated in Canva |
+| Twelve products: dungarees, yellow top, velvet pinafore, denim jacket, bodysuit, harem trousers, puffer vest, pyjamas, cardigan, white shirt, raincoat, knee patches | sample shop only | TITHEMI, AI-generated in Canva |
+
+The rings, chart and icon are drawn in code. Fonts: Harmattan and Mada, SIL Open Font License 1.1.
+Heights for each age (74 to 116 cm) follow the EU size charts of [Boden](https://eu.boden.com/pages/eu-children-sizing-chart) and [Steiff](https://www.steiff.com/en/size-guide).
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: فَسيلة / Fasila demo
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo store, screenshots and demo products, not inside the theme files. Each photo is used once across both TITHEMI themes of the day (Shibr + Fasila) and none was used in an earlier TITHEMI theme. No faces (children are shown from behind) and no brand logos.
