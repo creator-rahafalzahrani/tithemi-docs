@@ -1,3 +1,28 @@
+# Image credits: Juba 2.0.0
+
+All pictures were made with AI in Canva by TITHEMI on 28 December 2026. **They are not photos of real products.** The open bag ships with the theme (`assets/img/bag.webp`). All the others only fill the sample shop, the listing and the docs. A real shop has to use photos of its own pieces.
+
+| Picture | What it shows |
+|---|---|
+| bag | Dark maroon duffel, open. Ships with the theme |
+| top | White long-sleeve top with maroon sides |
+| pants | Wide dark pants with a white stripe |
+| jacket | Lime running jacket with white sleeves |
+| shoes | White training shoes with a lime sole |
+| bottle | Lime steel bottle |
+| mat | Rolled mat, maroon and lime |
+| bells | Two lime dumbbells |
+| hijab | Folded lime sports cloth |
+| rope | Skipping rope |
+| kettle | Maroon kettlebell |
+| bands | Three resistance bands |
+
+The pink ground was put in afterwards by code (`juba_photos.py` in the pipeline). The ball, the court and the lanes are drawn in code. Fonts: Changa and Almarai, both under the OFL (licences in `assets/fonts`).
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: جُعبة / Juba demo
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo store and screenshots, not inside the theme files. Each photo is used once (across both TITHEMI themes of the day). Photos with people are cropped below the chin or show a small far-away figure (no faces).

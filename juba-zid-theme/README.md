@@ -1,37 +1,71 @@
-# جُعبة (Juba): ثيم زد لمتاجر الملابس الرياضية المحتشمة والمعدّات
+# جُعبة (Juba): ثيم زد لملابس ومعدات التمرين
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/juba-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**جعبة** ثيم مثل فرشة الشنطة قبل التمرين: كل قسم على شبكة خطوط خفيفة مثل لوح القص، والقطع مرقّمة 01، 02 مثل قائمة مكوّنات، وصور من فوق. ألوان ورقي وحبر وأخضر بحري وخوخي. مبني على **Vitrin** (قالب growth-theme من زد).
+أول الصفحة شنطة مفتوحة والقطع معلقة حولها. الزائرة تضغط على القطعة أو ترميها، وتطيح في الشنطة، واللوحة تعدّ وتجمع. وباقي المتجر ملعب بخطوط بيضا.
 
-### التثبيت
-1. ارفعي ملف `juba-zid-theme.zip` من لوحة شركاء زد (أو `vitrin push`)، وفعّلي الثيم.
-2. من **تخصيص الثيم > الرئيسية** أضيفي أقسام جعبة: واجهة الفرشة، جهّزي جعبتك، أقسام مثل المكوّنات، قصة الجعبة. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص وصورة ولون يتغير من هناك.
+3. **أهم خطوة:** في قسم **الشنطة** اختر لين ثمان منتجات، وارفع لكل منتج صورة مقصوصة بخلفية شفافة، **بنفس ترتيب المنتجات**. اللي بدون صورة مقصوصة تطلع بصورة المنتج العادية.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| جعبة: واجهة الفرشة | كلمة كبيرة، العنوان والأزرار، وصورة الفرشة من فوق تحت شبكة خطوط، وجنبها قائمة مرقّمة بالقطع اللي في الصورة | الكلمة، العنوان، الوصف، الأزرار، صورة الفرشة (2400×1600)، قائمة القطع (كل قطعة في سطر) |
-| جعبة: جهّزي جعبتك | فرشة قطع مرقّمة. العميلة تضغط على القطع وتنضاف لجعبتها: القائمة، العدد، الخصم (مستويين تحددينها)، كم وفّرت والمجموع | لكل قطعة (حتى ٧): الاسم، السعر، سطر صغير، صورة مربعة (1200×1200). مستوى الخصم الأول والثاني (عدد القطع + النسبة)، نص الزر ورابطه |
-| جعبة: أقسام مثل المكوّنات | الأقسام بصورة ورقم كبير واسم وسطر "وش فيه" | لكل قسم (حتى ٥): الاسم، سطر، الرابط، الصورة (1200×1500) |
-| جعبة: قصة الجعبة | صورة طولية وصورة صغيرة، القصة، وثلاث أرقام | الصورتين، العنوان، الوصف، الأرقام، الزر |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| الشنطة المفتوحة | القطع تنرمي في الشنطة، والسعر والخصم يتغيرون معها، وزر يحطها كلها بالسلة |
+| الملعب | منتجات تختارها بين خطوط الملعب والشبكة |
+| الحارات | كل قسم من متجرك حارة جري برقمها |
+| الدائرة | صورة في نص الملعب وثلاث معلومات |
 
-- الخصم في "جهّزي جعبتك" للعرض فقط داخل القسم: طبّقيه فعليًا في المتجر بكوبون أو عرض كمية من لوحة زد بنفس النسب.
+### خصم الشنطة
+- الخصم اللي على اللوحة **للعرض بس**. عشان ينحسب فعلاً: سوّ كوبون في زد بنفس النسبة، واكتب كوده في القسم.
+- الكود ينحط لحاله لو كل القطع ما لها مقاسات. **لو فيه قطعة لها مقاس**، الزائرة تختار المقاس من صفحتها، وتكتب الكود في السلة.
+- كوبون زد ينطبق على حسب شروطه هو، مو على عدد القطع. فخلّ شروطه في زد مناسبة لك.
 
-### الخط والألوان
-- العناوين بخط **Estedad** (ثقيل ونظيف) والنص **Cairo**.
-- الألوان (في إعدادات الثيم): ورقي #F7F6F1، ضباب #E6EAE6، حبر #16181D، أخضر بحري #1F5F5B، خوخي #F2A27C.
+### خطط جاهزة
+الأزرار مثل "للنادي" تعبّي الشنطة بضغطة. اكتب أرقام القطع بترتيبها، مثل `1 3 5`.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض، نافد، وخيارات أوزان وسعات) مع صورها. الصور حقيقية من Unsplash، شوفي [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الصور
+للشنطة: PNG أو WebP بخلفية شفافة. للمنتجات: صور مربعة 1400×1400. والصور الموجودة في المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
+
+### الألوان والخط
+أربع ألوان: أرضية الملعب واللي حولها واللوحة والكورة. الأرضية والكورة فاتحة لأن فوقها كلام غامق، واللي حولها واللوحة غامقة لأن فوقها كلام فاتح. العناوين بخط Changa، والقراءة Almarai وتقدر تغيّره.
 
 ### الدعم
-واتساب TITHEMI.
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Juba** (1.0.0) is a Zid (Vitrin) theme for modest activewear and small training gear, in the ingredient flat-lay manner: a faint cutting-mat grid behind every section, pieces numbered like an ingredient list, overhead photos. Paper, mist, ink, deep teal and apricot.
-Sections: **Flat-lay hero** (giant word, overhead photo under a hairline grid, numbered key of the pieces), **Build your kit** (tap pieces in a numbered flat-lay grid; the bag lists them and applies two merchant-set discount tiers, showing saving and total; the discount is a display, apply it in Zid with a coupon or quantity offer), **Ingredient-list collections**, **The kit story**.
-Fonts: Estedad (display), Cairo (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+The front page is an open bag with pieces hanging around it. Shoppers press a piece or throw it, it drops in, and the board counts. The rest of the shop is a court with white painted lines.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word, photo and colour can be changed there.
+3. **The step that matters most:** in the **bag** section, pick up to eight products and upload a cut-out photo for each, **in the same order as the products**. A piece without a cut-out shows its normal product photo.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| The open bag | Pieces are thrown into the bag, the price and discount follow, and one button puts them all in the basket |
+| The court | Products you pick, between painted lines and a net |
+| The lanes | Each collection is a numbered running lane |
+| The circle | A photo at the centre of the court and three facts |
+
+### The bag's discount
+- The discount on the board is **only shown**. To make it real, create a coupon with the same rate in Zid and write its code in the section.
+- The code is applied by itself when none of the pieces have sizes. **If a piece has sizes**, the shopper picks one on its page and types the code in the basket.
+- A Zid coupon follows its own conditions, not the number of pieces, so set the conditions you want in Zid.
+
+### Ready plans
+Buttons such as "For the gym" fill the bag in one press. Write the pieces by their order, like `1 3 5`.
+
+### Photos
+For the bag: PNG or WebP on a clear background. For products: square photos, 1400x1400. The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Colours and font
+Four colours: the court floor, what is around it, the board and the ball. The floor and the ball are light because dark words sit on them. The other two are dark because light words sit on them. Titles use Changa. The reading font is Almarai and you can change it.
+
+### Support
+From the theme's page in the Zid theme store.
