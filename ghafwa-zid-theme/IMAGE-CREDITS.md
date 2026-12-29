@@ -1,3 +1,23 @@
+# Image credits: غفوة / Ghafwa 2.0.0
+
+**None of these pictures is a photo of a real product.** All were generated with Canva's AI image tool for TITHEMI on 29 December 2026. They show no maker's product or label. A shop must put its own product photos in their place.
+
+| Picture | Where | Made by |
+|---|---|---|
+| Five matching cherry pyjamas, big to small | theme (`assets/img/wear-1` to `wear-5`) | Canva AI, cut out |
+| Gingham blanket with a white edge | theme (`duvet`) | Canva AI |
+| Pillow | theme (`pillow`) | Canva AI, cut out |
+| Slippers, toy rabbit, sock, alarm clock, book, ball | theme | Canva AI, cut out |
+| 12 products | sample shop only | Canva AI |
+
+The small gingham blankets on the products are drawn in CSS.
+
+Font: Baloo Bhaijaan 2, SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
+
+---
+
+Version 1 (the old demo page):
+
 # مصادر الصور: 17 ديسمبر، الخانة ٢
 
 كل الصور من Unsplash (رخصة Unsplash: استخدام تجاري مسموح، بدون Unsplash+). للعرض في المتجر التجريبي فقط، مو داخل ملفات الثيم. كل صورة مستخدمة مرة وحدة. الوجوه مقصوصة (القص يبدأ تحت الذقن). القص الشفاف (cutsrc) بـ rembg محليًا.
