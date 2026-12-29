@@ -1,35 +1,67 @@
-# جُزدان (Juzdan): ثيم زد لمتاجر المحافظ المعدنية النحيفة
+# جُزدان (Juzdan): ثيم زد للمحافظ المعدنية
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/juzdan-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**جزدان** ثيم دافي بأسلوب المتاجر القديمة: أشرطة ألوان عريضة (أحمر طماطم، خردلي، كريمي، أخضر بحري غامق)، كلمة ضخمة ودودة، منتجات على قاعدة مرسومة ورفوف ملونة، أختام دائرية وبطاقات أسعار معلّقة، والصور بلونين مثل الطباعة القديمة. مبني على **Vitrin** (قالب growth-theme من زد). مخصص لمتاجر المحافظ المعدنية وحاملات البطاقات والهدايا المنقوشة.
+المتجر قطعة معدن. الزائر يكتب اسمه والليزر يحفره قدامه، ويختار لون المعدن فينصبغ المتجر كله.
 
-### التثبيت
-1. ارفعي ملف `juzdan-zid-theme.zip` من لوحة شركاء زد (أو `vitrin push`)، وفعّلي الثيم.
-2. من **تخصيص الثيم > الرئيسية** أضيفي أقسام جزدان: واجهة الأشرطة، جرّبي النقش، الرفوف الملونة، الأختام. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص وصورة ولون يتغير من هناك.
+3. **أهم خطوة:** ضيف لمنتجاتك خانة نص اسمها "الاسم اللي ينحفر" من لوحة زد. **الاسم اللي يكتبه الزائر في أول الصفحة ما يوصلك لحاله**، بس الثيم يعرضه له جنب الخانة وينسخه بضغطة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| جزدان: واجهة الأشرطة | شريط أحمر عليه كلمة ضخمة، وتحته صورة المنتج فوق قاعدة مرسومة مع ختم دائري وبطاقة سعر، وجنبها العنوان والأزرار | الكلمة، سطر صغير، العنوان، الوصف، الزرين، الصورة (2400×1600)، الختم، بطاقة السعر |
-| جزدان: جرّبي النقش | العميلة تكتب حروف أو اسم، وتختار الخط (عريض، نسخ، رفيع) ولون المعدن، وتشوف النقش على صفيحة بحجم البطاقة، والمجموع يتحدث | سعر المحفظة، سعر النقش (0 = مجاني)، أقصى حروف، نص المثال، صورة ملمس المعدن (1600×1000)، ولكل لون (حتى ٤): الاسم، كود اللون، الزيادة على السعر |
-| جزدان: الرفوف الملونة | حتى ٥ أقسام، كل قسم صورة في قوس فوق رف ملون مع بطاقة سعر | لكل رف: الاسم (فاضي = مخفي)، بطاقة السعر، الرابط، الصورة (1200×1500) |
-| جزدان: الأختام | صورة في إطار وبطاقة فيها القصة وثلاث أختام دائرية | الصورة (1600×1200)، العنوان، الوصف، الأختام، الزر |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| الليزر يحفر الاسم | الزائر يكتب اسمه وينحفر على المعدن، ويختار من لين ٨ ألوان |
+| منتجات فوق بعض | المنتجات بطاقات فوق بعض، وكل ما ضغط على وحدة طلعت |
+| وش تشيل فعلاً؟ | يضغط على البطاقات اللي يستخدمها، وتطلع له سماكة المحفظة بالمليمتر |
+| الأقسام بطاقات | كل قسم بطاقة في شق، تطلع إذا قرب منها |
 
-### الخط والألوان
-- العناوين بخط **Cairo** الأسود العريض والنص **Tajawal**، وخط **Noto Naskh Arabic** لنقش (نسخ).
-- الألوان: كريمي #FBF1DC، أحمر طماطم #D9472B، خردلي #F2B33D، أخضر بحري غامق #173B41.
+- **أطول اسم:** خله نفس اللي يقدر عليه جهاز الحفر عندك.
+- **الخط:** الحفر على الشاشة بخط Reem Kufi. لو خط جهازك غير، اكتبها في وصف المنتج.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد) مع صورها. الصور حقيقية من Unsplash، شوفي [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### وش تشيل فعلاً؟
+**قيس محفظتك واكتب سماكتها وهي فاضية، وكم بطاقة تشيل.** الأرقام الجاهزة (٦ مم و٨ بطاقات) مثال من عندنا. وسماكة البطاقة 0.76 مم هي المقاس العالمي لبطاقات البنوك (ISO/IEC 7810).
+
+### صور المنتجات
+مربعة 1200×1200 وعلى خلفية بيضا، والثيم يحطها على المعدن. والصور الموجودة في المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
+
+### الألوان والخط
+ثلاث ألوان: المعدن، والكلام والأزرار، والفولاذ. الزائر يقدر يغيّر لون المعدن، ويبقى معه في جهازه بس. العناوين بخط Reem Kufi والقراءة بخط Fustat (مرفقين)، وتقدر تغيّر خط القراءة.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Juzdan** (1.0.0) is a retro-warm Zid theme (Vitrin, built on zidsa/growth-theme) for slim metal wallet stores. Tomato, mustard, cream and deep teal bands, one giant friendly word, products on a drawn pedestal and coloured shelves, round stamps and hanging price tags; photos toned like an old two-colour print.
-Sections: **Banded cover** (giant word, pedestal photo, stamp, price tag), **Engraving preview** (type initials, pick one of three fonts and a metal colour, see it on a card-sized plate, the total updates), **Coloured shelves**, **Stamps** story.
-Fonts: Cairo (headings), Tajawal (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+The shop is a piece of metal. Shoppers type a name and a laser engraves it, and the metal they pick dyes the whole shop.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word, photo and colour can be changed there.
+3. **The step that matters most:** add a text field called "Name to engrave" to your products in the Zid dashboard. **The name typed on the first screen does not reach you by itself**, but the theme shows it beside that field and copies it with one tap.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| The laser engraves a name | Shoppers type a name, see it burnt into the metal, and pick from up to 8 colours |
+| A stack of products | Products lie on each other like cards; tap one and it comes up |
+| What do you really carry? | Tap the cards you use and see how thick the wallet gets, in millimetres |
+| Departments as cards | Each department is a card in a slot that rises when you come near |
+
+- **Longest name:** set it to what your engraver can do.
+- **Font:** the engraving on screen uses Reem Kufi. If your machine uses another font, say so in the product text.
+
+### What do you really carry?
+**Measure your wallet when it is empty and write how thick it is, and how many cards it holds.** The ready numbers (6 mm and 8 cards) are our example. 0.76 mm for a card is the international size for bank cards (ISO/IEC 7810).
+
+### Product photos
+Square, 1200x1200, on white; the theme lays them on the metal. The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Colours and fonts
+Three colours: the metal, the text and buttons, and the steel. Shoppers can change the metal; their choice stays on their own device. Titles use Reem Kufi and reading text uses Fustat (both included); you can change the reading font.
+
+### Support
+From the theme's page in the Zid theme store.

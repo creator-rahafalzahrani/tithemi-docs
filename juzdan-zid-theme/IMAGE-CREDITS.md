@@ -1,3 +1,19 @@
+# Image credits: Juzdan 2.0.0
+
+**None of these wallets is a real product.** The pictures were generated with Canva's AI image tool for TITHEMI on 30 December 2026. A shop must use photos of its own products.
+
+| Picture | Where | Made by |
+|---|---|---|
+| The stuffed old wallet (`assets/img/full.webp`) | inside the theme | TITHEMI, AI-generated in Canva |
+| Twelve products (violet, silver, titan, cobalt, clip, rose, keys, carbon, gift, tags, track, tool) | sample shop only | TITHEMI, AI-generated in Canva |
+| Brushed metal, laser, sparks, cards, screws | inside the theme | drawn in code by TITHEMI |
+
+Fonts: Reem Kufi and Fustat, SIL Open Font License (`assets/fonts/OFL.txt`).
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: جُزدان / Juzdan demo
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo store, screenshots and demo products, not inside the theme files. Each photo is used once across both TITHEMI themes of the day (Safiha + Juzdan) and none was used in an earlier TITHEMI theme. No faces and no brand logos. Photos are toned teal and cream like a two-colour print (hero: teal, tomato and cream) to unify mixed shoots.
