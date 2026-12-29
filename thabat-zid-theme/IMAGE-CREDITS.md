@@ -1,3 +1,22 @@
+# Image credits: ثَبات / Thabat 2.0.0
+
+**None of these pictures is a photo of a real product.** All were generated with Canva's AI image tool for TITHEMI on 29 December 2026. They show no maker's product or label. A shop must put its own product photos in their place.
+
+| Picture | Where | Made by |
+|---|---|---|
+| Board from the side, end of the roller | theme (`assets/img/deck`, `rollend`) | Canva AI, cut out |
+| Glass, books, candle, cactus, apple | theme | Canva AI, cut out |
+| White shoe from above | theme (`shoe`) | Canva AI, cut out |
+| Board from above | theme (`top`) | cut from the wall rack picture, clips painted out |
+| Two boards on a wall rack | theme (`wall`) | Canva AI |
+| 12 products | sample shop only | Canva AI |
+
+Fonts: Markazi Text and IBM Plex Sans Arabic, SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: ثَبات / Thabat demo
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo store, screenshots and demo products, not inside the theme files. Each photo is used once across both TITHEMI themes of the day (Mayla + Thabat) and none was used in an earlier TITHEMI theme. No faces shown and no brand logos (small maker stamps on a few boards were blurred).

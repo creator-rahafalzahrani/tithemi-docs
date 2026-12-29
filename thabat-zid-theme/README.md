@@ -1,37 +1,67 @@
-# ثَبات (Thabat): ثيم زد لمتاجر ألواح التوازن
+# ثَبات (Thabat): ثيم زد لألواح التوازن
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/thabat-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**ثبات** ثيم فاخر داكن بأسلوب الأفلام: خلفيات ليلية وجرافيت، صور داكنة درامية بأشرطة سينما فوق وتحت، كلمات ضخمة بخط رفيع جدًا، ولون نحاسي واحد للخطوط الدقيقة والعلامة الدائرية. مبني على **Vitrin** (قالب growth-theme من زد). مخصص لمتاجر ألواح التوازن الفاخرة (لوح ورولر خشب طبقات).
+أول الصفحة لوح على رولر، وفوقه كلمة وكتب وصبارة وكاسة. الزائر يحاول يوازنه، وإذا مال طاح كل شي وينحسب له كم ثانية ثبت.
 
-### التثبيت
-1. ارفعي ملف `thabat-zid-theme.zip` من لوحة شركاء زد (أو `vitrin push`)، وفعّلي الثيم.
-2. من **تخصيص الثيم > الرئيسية** أضيفي أقسام ثبات: الواجهة السينمائية، المجموعة، قِس وقفتك، الصنعة. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص وصورة ولون يتغير من هناك.
+3. **أهم خطوة:** في قسم **أي لوح يناسبك؟** اكتب ألواحك وأطوالها، ولكل لوح رابطه.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| ثبات: الواجهة السينمائية | صورة داكنة بأشرطة سينما، كلمة ضخمة رفيعة، العلامة النحاسية، سطر صغير، العنوان والوصف والزرين، وتعليق صغير على الصورة | السطر الصغير، الكلمة، العنوان، الوصف، الصورة (2400×1500 داكنة)، التعليق، الزرين |
-| ثبات: المجموعة | الألواح كألواح طولية داكنة جنب بعض مثل شريط فيلم. اللوح اللي عليه المؤشر (أو اللمس) ينفتح عريض ويبين رقمه واسمه وخشبه وميله | العنوان والوصف، ولكل لوح (حتى ٥): الاسم، الخشب والميل، الاستخدام، الرابط، الصورة (1200×1500) |
-| ثبات: قِس وقفتك | العميل يحرك طوله ومقاس حذائه. نرسم اللوح من فوق والرجلين على عرض وقفته بخطوط قياس نحاسية، ونقول كم تبعد رجوله وأقل طول يريحه، ونختار أقصر لوح يكفيه (أو الأطول مع ملاحظة) | لكل لوح (حتى ٤): الاسم، الطول (سم)، السعر، الرابط. والطول والمقاس في البداية، وكل النصوص |
-| ثبات: الصنعة | عنوان ومقتطف و٣ خطوات صناعة مرقمة، وصورتين متداخلتين بتعليق، ورابط | العنوان، المقتطف، الخطوات، الصورتين (1600×1200 و1200×1500)، التعليق، الزر |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| وازنها | لعبة: الزائر يوازن اللوح بإصبعه أو بالماوس أو بأسهم لوحة المفاتيح. والصعوبة من 1 لين 5 |
+| منتجات توازن بعض | كل منتجين على لوح، ويميل على المنتج اللي يأشر عليه الزائر |
+| أي لوح يناسبك؟ | الزائر يحرك على طوله ومقاس جزمته، ويطلع له اللوح والمسافة بين رجوله |
+| صورة تعتدل | صورة مايلة تعتدل كل ما نزل الزائر، ومعها عنوان وزر |
 
-- الحساب: عرض الوقفة ≈ ٢٨٪ من الطول. طول القدم ≈ المقاس الأوروبي × ٠٫٦٦٧ سم. أقل طول للوح = الوقفة + القدم + ٤ سم. تقريبية للعرض.
+- **الكلمة فوق اللوح:** كلمة أو كلمتين. الحروف اللي ما تنزل تحت السطر تطلع أحلى، لأنها توقف على اللوح.
+- إذا جهاز الزائر مفعّل فيه تقليل الحركة، يبقى اللوح ثابت لين يضغط هو على زر اللعب.
 
-### الخط والألوان
-- العناوين بخط **Vazirmatn** الرفيع (Thin / ExtraLight) والنص **IBM Plex Sans Arabic**.
-- الألوان: ليلي #0D0E10، جرافيت #17191D، عظمي #ECE7DD، نحاسي #C9AE74، دخاني #9A9EA6.
+### حساب اللوح
+**مثال من عندنا، مو قاعدة معروفة.** المسافة بين الرجول 28% من الطول. وأقصر لوح يكفي = المسافة + عرض القدم + 6 سم عند كل طرف. النسبة والزيادة تتغير من الإعدادات. اسأل المصنع أو مدرّبك قبل ما تعتمد عليه.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد) مع صورها. الصور حقيقية من Unsplash، شوفي [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### صور المنتجات
+صور مربعة 1400×1400 بخلفية بيضا أو فاتحة. والصور الموجودة في المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
+
+### الألوان والخط
+أربع ألوان: أول الصفحة، والغامق للكلام والأزرار، وميزان الماء، ولون الصفحة. العناوين بخط Markazi Text والقراءة بخط IBM Plex Sans Arabic، وتقدر تغيّر خط القراءة.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Thabat** (1.0.0) is a cinematic dark luxury Zid theme (Vitrin, built on zidsa/growth-theme) for premium balance board stores. Night and graphite grounds, bone text, one brass accent drawn as hairlines and a round mark; dark photos with letterbox bars and huge hairline words.
-Sections: **Cinematic cover** (letterboxed photo, giant hairline word, brass mark, headline, two buttons, caption), **Collection** (boards as tall dark panels like a film strip; the focused one opens with its name, wood, tilt and use), **Measure your stance** (height and EU shoe size sliders: a top-down drawing of the board and both feet with brass measure lines, stance width, the shortest board that fits), **Craft** (pull quote, three numbered steps, two overlapping photos).
-Fonts: Vazirmatn Thin/ExtraLight (headings), IBM Plex Sans Arabic (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+The front page is a board on its roller, with a word, books, a cactus and a glass on top. Shoppers try to keep it level. When it tips, everything slides off and they see how many seconds they held it.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word, photo and colour can be changed there.
+3. **The step that matters most:** in **Which board fits you?**, write your boards and their lengths, and link each one.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Hold it level | A game: keep the board level with a finger, the mouse or the arrow keys. Difficulty from 1 to 5 |
+| Products that balance | Two products on every board. It leans to the one the shopper points at |
+| Which board fits you? | Shoppers slide to their height and shoe size and get a board and the distance between their feet |
+| A photo that straightens | A leaning photo that comes level as the page scrolls, with a title and a button |
+
+- **The word on the board:** one or two words. Letters that do not go below the line look best, because they stand on the board.
+- If a shopper's device asks for less motion, the board stays level until they press play.
+
+### How the board is chosen
+**Our example, not an established rule.** The distance between the feet is 28% of height. The shortest board with room = that distance + the width of a foot + 6 cm at each end. Both numbers can be changed in the settings. Ask your supplier or a trainer before you rely on it.
+
+### Product photos
+Square photos, 1400x1400, on a white or light background. The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Colours and font
+Four colours: the first screen, the dark one for words and buttons, the spirit level, and the page. Titles are in Markazi Text and reading text in IBM Plex Sans Arabic; you can change the reading font.
+
+### Support
+From the theme's page in the Zid theme store.
