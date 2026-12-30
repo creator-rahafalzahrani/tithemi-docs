@@ -1,3 +1,18 @@
+# Pictures
+
+Every picture was made with AI (Canva image generation) on 30 December 2026. None shows a real animal, person or brand.
+
+| Where | What |
+|---|---|
+| `assets/pets/` | The black cat and the dalmatian. Cut out of a green screen with `tools/art/cutout.py`. They are part of the theme. |
+| `tools/preview/photos/` | Twelve sample products. The dry food was dyed with `tools/art/photos.py`. They are only for the sample shop; use photos of your own products. |
+
+Drawings (paws, shelves, flaps, the bowl) are CSS, SVG and canvas code in this theme.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: وَبَر / Wabar demo
 
 All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used once, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes (none reused). No visible faces and no brand logos.
