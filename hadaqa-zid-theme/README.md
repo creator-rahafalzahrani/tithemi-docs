@@ -1,39 +1,71 @@
-# حَدَقة (Hadaqa): ثيم زد لمتاجر النظارات الطبية والشمسية
+# حَدَقة (Hadaqa): ثيم زد لمحلات النظارات
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/hadaqa-zid-theme/store/) | ![QR](qr.png) | الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**حَدَقة** ثيم معماري بالأبيض والأسود: شبكة صارمة، خلايا بحدود سوداء عريضة، زوايا قائمة، ولون برتقالي واحد للإشارة، وخط Beiruti العريض بدون أي خط رفيع. أداتين: "اختر شكل وجهك" (خمس أشكال وجه مرسومة، وكل شكل يطلع نصيحة وصور الإطارات المناسبة مع روابط) و"عدسة على قد يومك" (الاستخدام ومقاس النظر يطلعون نوع العدسة ومعامل الانكسار مع رابط). مبني على **Vitrin** (growth-theme) من زد.
+أول الصفحة لوحة فحص نظر مضببة. نظارة تمشي مع المؤشر، واللي ورا عدساتها يوضح. في الجوال تنزل النظارة مع السحب.
 
-### التثبيت
-1. ارفعي ملف `hadaqa-zid-theme.zip` من حساب شركاء زد (أو اختاري **حدقة** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: حدقة: الواجهة، حدقة: وش يناسب وجهي؟، المنتجات، حدقة: اختر عدستك، حدقة: الزيارة والفحص. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. اكتب مقاس كل إطار في **اسم المنتج أو وصفه القصير** بهالشكل: `52-18-145`. الثيم يقراه لحاله.
+4. إذا تبي وصفة الزبون مع الطلب، أضف للمنتج حقل رفع صورة من لوحة زد.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| حدقة: الواجهة | عنوان ضخم، شريط صورة عريض بالأبيض والأسود، وأربع أرقام في خلايا | العنوان، الوصف، الزرين، الصورة، الأرقام (الرقم | النص) |
-| حدقة: وش يناسب وجهي؟ (الأداة) | خمس أشكال وجه مرسومة، وكل شكل يطلع نصيحة وإطارات مناسبة بصورها وروابط بحث. تتذكر اختيار العميل | أشكال الوجه والإطارات المناسبة لكل شكل، أسماء الإطارات، صورة لكل شكل إطار |
-| حدقة: اختر عدستك (الأداة) | سؤالين (الاستخدام ومقاس النظر) ونتيجة سوداء فيها نوع العدسة وليش ومعامل الانكسار ورابط | الاستخدامات (الاستخدام | العدسة | ليش | كلمة البحث)، مقاسات النظر، الصورة |
-| حدقة: الزيارة والفحص | صورة المحل، ثلاث خطوات مرقمة، العنوان والأوقات وزر الحجز | الخطوات، الصورة، العنوان، الأوقات، رابط الحجز |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| لوحة الفحص | خمس سطور تكتبها أنت. السطر الأول كلمتين قصار، كل كلمة في عدسة |
+| الإطارات | لين عشر منتجات: واحد كبير، ثم اثنين، ثم ثلاثة |
+| رقم نظرك وش يسوي؟ | الزائر يسحب لين رقمه ويشوف الضبابية وسماكة العدسة على 1.50 و1.60 و1.67 |
+| نظارتك القديمة تعرف مقاسك | يكتب الأرقام الثلاثة وتطلع الإطارات القريبة منها |
+| أي شكل يناسب وجهك؟ | أشكال مرسومة، وكل شكل يودّي لقسم |
+| تعال نفحص نظرك | مكان المحل وأوقاته ورابط الحجز |
 
-- أشكال الوجه: كل سطر `المفتاح | الاسم | الإطارات بفاصلة | نصيحة`. المفاتيح ثابتة (round, oval, square, heart, long) لأنها ترسم شكل الوجه. مفاتيح الإطارات: round, rect, brow, cat, avi، ولكل وحدة صورة في الإعدادات.
-- روابط الإطارات تفتح `/products?q=` باسم الشكل (مثلا "دائري")، فخلّي الشكل مكتوب في اسم المنتج.
-- العدسات: كل استخدام له كلمة بحث، ومقاسات النظر لها معامل انكسار (1.50 إلى 1.67).
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام حدقة.
+### حسبة العدسة
+- السماكة من معادلة التقوّس (نص القطر تربيع × الرقم ÷ 2000 × (معامل الانكسار − 1)) لعدسة عرضها 60 ملم.
+- أقل سماكة لكل نوع، والنوع اللي ننصح فيه، **أمثلة منا**. خل أخصائي البصريات يشوفها، ولا تشيل الملاحظة اللي تحت الأداة.
 
-### الخط والألوان
-- الخط **Beiruti** (Google Fonts، رخصة OFL): Black للعناوين و Regular للنص.
-- الألوان: ورقي #F7F6F3، خرساني #E7E6E2، أسود #121212، رمادي #5F5F5F، برتقالي إشارة #FF4F1F.
+### نصايح
+- صور الإطارات من قدّام وعلى خلفية بيضا. صور المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
+- منتج بدون مقاس مكتوب ما يطلع في أداة المقاس.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد وخيارات) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الخط
+Dastkhat، ومرفق مع الثيم.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Hadaqa** (1.0.0, the pupil) is an architectural mono Zid theme (Vitrin, growth-theme) for optical stores: strict grid, solid 2px black cells, square corners, one signal orange, Beiruti Black type with no hairlines. Sections: **Hero** (giant headline, wide greyscale photo band, four figures), **Face shape frame finder** (five drawn face outlines -> tip and matching frame shapes with photos and store search links; remembered on the device), **Lens picker** (main use + prescription range -> lens type, why, lens index and a store search link), **Visit and eye test** (store photo, three steps, address, hours, booking button). Merchant text is escaped.
-Fonts: Beiruti (Google Fonts, OFL), Black for headings and Regular for text. Photos are from Unsplash, see IMAGE-CREDITS.md. Demo: https://creator-rahafalzahrani.github.io/tithemi-docs/hadaqa-zid-theme/store/
+The first screen is a blurred eye chart. A pair of glasses follows the pointer, and whatever is behind its lenses comes into focus. On a phone the glasses slide down as you scroll.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. Write each frame's size in the **product name or short description**, like `52-18-145`. The theme reads it from there.
+4. If you want the shopper's prescription with the order, add an image upload field to the product in Zid.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Eye chart | Five lines of your own. Make the first one two short words, one for each lens |
+| Frames | Up to ten products: one big, then two, then three |
+| What does your number do? | Shoppers slide to their number and see the blur and the lens thickness at 1.50, 1.60 and 1.67 |
+| Your old glasses know your size | Shoppers write the three numbers and get the closest frames |
+| Which shape suits your face? | Drawn shapes, each with its own link |
+| Come and get your eyes tested | Your place, hours and booking link |
+
+### The lens sums
+- Thickness comes from the sagitta formula (half the width squared x power / (2000 x (index - 1))) for a 60 mm wide lens.
+- The thinnest point of each lens and the index we suggest are **our examples**. Have an optician check them, and keep the note under the tool.
+
+### Tips
+- Photograph frames from the front on white. The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+- A product without a written size does not show up in the size tool.
+
+### Font
+Dastkhat, included with the theme.
+
+### Support
+From the theme's page in the Zid theme store.

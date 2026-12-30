@@ -1,3 +1,19 @@
+# Pictures
+
+Every picture was made with AI (Canva image generation) on 31 December 2026. None shows a real person or brand.
+
+| Where | What |
+|---|---|
+| `assets/images/glasses.webp` | The black glasses on the eye chart. Lenses cut out with `tools/art/glasses.py`. Part of the theme. |
+| `assets/images/view.webp` | The rooftops behind the prescription slider. Part of the theme; the merchant can replace it. |
+| `tools/preview/photos/` | Twelve sample products. They are only for the sample shop; use photos of your own products. |
+
+Drawings (header, frame shapes, lens profiles, the C row) are CSS and SVG code in this theme.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: حَدَقة / Hadaqa demo
 
 All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used once, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes (none reused). No visible faces and no brand logos.
