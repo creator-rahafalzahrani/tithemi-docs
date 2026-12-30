@@ -1,38 +1,73 @@
-# عَتاد (Atad): ثيم زد لمتاجر قطع غيار وإكسسوارات السيارات
+# عَتاد (Atad): ثيم زد لقطع السيارات
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/atad-zid-theme/store/) | ![QR](qr.png) | الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**عَتاد** (العدة والقطع) ثيم داكن بأسلوب مجلة جريئة: صفحات شبه سوداء، عناوين ضخمة بخط Alexandria Black، ولون أصفر واحد للأرقام والأزرار. الأداة المميزة "وش سيارتك؟": العميل يختار الشركة والموديل والسنة، ويطلع له مقاس الكفر والمساحات والبطارية ونوع الزيت وكميته، وكل سطر يفتح بحث المتجر بنفس المقاس. مبني على **Vitrin** (growth-theme) من زد.
+المتجر طبلون سيارة. الزائر يضغط "شغّل"، فيلف المؤشر وتولّع اللمبات، وكل لمبة تقول وش معناها وتوديه للقطعة.
 
-### التثبيت
-1. ارفعي ملف `atad-zid-theme.zip` من حساب شركاء زد (أو اختاري **عتاد** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: عتاد: الواجهة، عتاد: يركب على سيارتي؟، المنتجات، عتاد: الأقسام، عتاد: رقم الهيكل. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. **أهم خطوة:** راجع جدول السيارات في قسم "وش سيارتك؟". **السيارات والمقاسات الجاهزة أمثلة من عندنا**، ولازم تتأكد منها أو تبدلها قبل ما تفتح المتجر.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| عتاد: الواجهة | عنوان ضخم بسطرين (الثاني أصفر)، صورة قطعة ورقم كبير عليها، وشريط وعود تحت | السطرين، الوصف، الزرين، الصورة، الرقم ونصه، الشريط |
-| عتاد: يركب على سيارتي؟ (الأداة) | الشركة ثم الموديل ثم السنة، وبطاقة فيها مقاس الكفر والمساحات والبطارية والزيت، وكل سطر يفتح بحث المتجر بنفس المقاس. يتذكر سيارة العميل في جهازه | قائمة السيارات (سطر لكل سيارة)، أسماء الصفوف، النصوص |
-| عتاد: الأقسام | أربع صور طولية بأرقام مفرغة، واسم وسطر ورابط لكل قسم | الأقسام (الاسم | الوصف | الرابط)، صورة لكل قسم |
-| عتاد: رقم الهيكل | للسيارات اللي مو في القائمة: ثلاث خطوات وين تلقى رقم الهيكل، وزر واتساب | الخطوات، الصورة، رابط الواتساب |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| الطبلون | زر تشغيل ولمبات تحذير. كل لمبة تشرح نفسها وتوصل للقطع |
+| وش سيارتك؟ | الشركة والموديل والسنة، ويطلع مقاس الكفر والمساحات والبطارية والزيت |
+| غيّر القير | المنتجات على قير عادي، وغيار R يفتح كل القطع |
+| علبة الفيوزات | كل قسم فيوز بلونه |
 
-- قائمة السيارات: كل سطر `الشركة | الموديل | السنوات | الكفر | المساحات | البطارية | الزيت | كمية الزيت`. السنوات مثل `2018-2024`، والأداة تطلع كل سنة لحالها. الأرقام الجاهزة أمثلة من دليل المالك الشائع: راجعيها مع المورد قبل النشر.
-- روابط "تسوّق" تفتح `/products?q=` بنفس المقاس (مثلا `215/55R17`)، فخلّي المقاس مكتوب في اسم المنتج أو وصفه.
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام عتاد.
+### جدول السيارات
+- كل سطر سيارة: الشركة، الموديل، من سنة، إلى سنة، والمقاسات.
+- الخانة الفاضية تطلع شرطة، وما تخرب شي.
+- زر "تسوّق" يبحث في متجرك عن المقاس نفسه، فاكتب المقاس في اسم المنتج بنفس الطريقة، مثل `215/55R17`.
+- سيارة الزائر تنحفظ في جهازه بس، وتطلع له على اللوحة فوق وفي صفحة المنتج. **ما توصلك مع الطلب.**
 
-### الخط والألوان
-- الخط **Alexandria** (Google Fonts، رخصة OFL): Black للعناوين و Regular للنص.
-- الألوان: حبر #0C0C0E، فحمي #17181B، ورقي #F0EEE9، أصفر إشارة #FFC21A، رمادي #9A9DA3.
+### معاني اللمبات
+كلام عام من عندنا، وما يغني عن دليل السيارة. خل فني يراجعها.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد وخيارات) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### صور المنتجات
+مربعة 1200×1200 وعلى خلفية بيضا. الصور الموجودة في المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
+
+### الخط
+Estedad، ومرفق مع الثيم.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Atad** (1.0.0, gear) is a dark editorial Zid theme (Vitrin, growth-theme) for car parts and accessories stores: near-black pages, huge Alexandria Black headlines, one signal yellow. Sections: **Hero** (two-line headline, part photo, big number, promise strip), **Fits my car** (make -> model -> year from the merchant's own list -> tyre size, wipers, battery, oil grade and quantity, each row linking to a store search for that size; remembered on the device), **Departments** (four photos with outlined numbers), **VIN check** (where to find the 17-digit VIN + WhatsApp button). Merchant text is escaped. Car data are examples for the merchant to check.
-Fonts: Alexandria (Google Fonts, OFL), Black for headings and Regular for text. Photos are from Unsplash, see IMAGE-CREDITS.md. Demo: https://creator-rahafalzahrani.github.io/tithemi-docs/atad-zid-theme/store/
+The shop is a dashboard. Shoppers press START, the needle sweeps, the warning lights come on, and each light says what it means and leads to the part.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. **The step that matters most:** check the list of cars in "What do you drive?". **The cars and sizes that come with the theme are our examples.** Check or replace them before you open the shop.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| The dashboard | A start button and warning lights. Each light explains itself and leads to parts |
+| What do you drive? | Make, model and year give the tyre, wiper, battery and oil |
+| Change gear | Products in a manual gearbox; R opens all parts |
+| The fuse box | Each department is a fuse with its own colour |
+
+### The list of cars
+- One row for each car: make, model, from year, to year, and the sizes.
+- An empty field shows a dash and breaks nothing.
+- "Shop" searches your store for that exact size, so write the size in the product name the same way, such as `215/55R17`.
+- The shopper's car stays on their own device. It shows on the plate at the top and on product pages. **It does not reach you with the order.**
+
+### What the lights mean
+General wording from us. It does not replace the owner's manual. Have a mechanic check it.
+
+### Product photos
+Square, 1200x1200, on white. The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Font
+Estedad, included with the theme.
+
+### Support
+From the theme's page in the Zid theme store.

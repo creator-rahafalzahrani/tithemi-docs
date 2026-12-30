@@ -1,3 +1,18 @@
+# Image credits: Atad 2.0.0
+
+**None of these parts is a real product.** The pictures were generated with Canva's AI image tool for TITHEMI on 30 December 2026. A shop must use photos of its own products.
+
+| Picture | Where | Made by |
+|---|---|---|
+| Twelve products (battery, disc, pads, oil, filter, air, wiper, tyre, bulb, plugs, jumper, coolant) | sample shop only | TITHEMI, AI-generated in Canva |
+| Dial, warning lights, tyre, gearbox, fuses, plates, gauges, footer car | inside the theme | drawn in code by TITHEMI |
+
+Font: Estedad, SIL Open Font License (`assets/fonts/OFL.txt`).
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: عَتاد / Atad demo
 
 All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used once, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes (none reused). No visible faces and no brand logos.
