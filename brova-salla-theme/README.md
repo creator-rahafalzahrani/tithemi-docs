@@ -29,7 +29,7 @@
 - أرقام البداية وحدود المقاسات وأيام الورشة أمثلة منا.
 
 ### الخط والألوان
-- **Alexandria** لكل شي: رفيع للعناوين وثقيل للمهم (مرفق، رخصة OFL). وفي إعدادات الثيم خيار يرجّع خط المتجر.
+- **Tajawal** لكل شي: رفيع للعناوين وثقيل للمهم (مرفق، رخصة OFL). وفي إعدادات الثيم خيار يرجّع خط المتجر.
 - الألوان: أخضر الطاولة #12734A، أصفر الشريط #FFD23F، حبر #101613، أحمر الدبوس #E4312B، طباشيري #F7F8F4.
 
 ### منتجات تجريبية
@@ -43,4 +43,4 @@
 **Brova** (1.0.0, the first fitting at the tailor) is a Salla theme for made-to-measure thobe shops.
 Blocks: **Lay it flat** (pull a thobe until it matches your own and copy five measures), **Collar and cuff** (choose on the photo; the choice joins the measures), **Bolts of cloth** (departments as strips of real cloth), **The day you wear it** (the last day to order, counted in working days).
 
-Before you open the shop: measures do not reach the order by themselves. Shoppers paste them into the order notes, or into a text option you add to each thobe; the kept measures show beside the order form. Chest is half of the way round. The workshop days are our examples, and only Fridays are skipped. And the theme paints a chalk tint behind white-ground photos, so if yours stand on a dark ground, switch off "صور منتجاتي على خلفية بيضاء" in the theme settings. Font: Alexandria (bundled, OFL). Demo pictures are AI-generated; see IMAGE-CREDITS.md. Support: WhatsApp link on the theme page.
+Before you open the shop: measures do not reach the order by themselves. Shoppers paste them into the order notes, or into a text option you add to each thobe; the kept measures show beside the order form. Chest is half of the way round. The workshop days are our examples, and only Fridays are skipped. And the theme paints a chalk tint behind white-ground photos, so if yours stand on a dark ground, switch off "صور منتجاتي على خلفية بيضاء" in the theme settings. Font: Tajawal (bundled, OFL). Demo pictures are AI-generated; see IMAGE-CREDITS.md. Support: WhatsApp link on the theme page.

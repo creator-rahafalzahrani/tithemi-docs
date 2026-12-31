@@ -2,7 +2,7 @@
 
 **None of these products is real.** All pictures were generated with Canva's AI image tool for TITHEMI on 31 December 2026, then cut out and colour-adjusted by us. A shop must put its own product photos in their place, and photos of its own collars, cuffs and cloths.
 
-The thobe, workshop, collars, cuffs and cloths ship with the theme. The product pictures are used in the static demo store, screenshots and demo products only. The word-mark is Alexandria (OFL) with a pin head drawn by TITHEMI.
+The thobe, workshop, collars, cuffs and cloths ship with the theme. The product pictures are used in the static demo store, screenshots and demo products only. The word-mark is Tajawal (OFL) with a pin head drawn by TITHEMI.
 
 | Use | Made by | Source |
 |---|---|---|
