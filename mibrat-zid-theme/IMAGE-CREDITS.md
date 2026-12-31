@@ -1,3 +1,21 @@
+# Pictures
+
+All pictures were made with AI (Canva image generation) on 31 December 2026. No real person, brand or product is shown.
+
+| Where | What |
+|---|---|
+| `assets/images/tip.webp`, `tip-up.webp`, `end.webp` | Two ends of one pencil, cut out so that the theme can paint the body in any colour |
+| `assets/images/sharpener.webp`, `shaving-1..6.webp` | The sharpener and the shavings |
+| `tools/preview/photos/` | Twelve sample products for the sample shop only |
+
+Strokes, grade swatches and tallies are drawn in the browser (`assets/js/lead.js`).
+
+Fonts: Tanha and Mada, both included with their licences in `assets/fonts/`.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: مِبراة / Mibrat demo
 
 All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used once, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes (none reused). No visible faces and no brand logos.
