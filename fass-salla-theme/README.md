@@ -25,7 +25,7 @@
 | فَصّ: على أي إصبع | يد ينتقل عليها الخاتم ويتغير مقاس الفص | نص لكل إصبع، لين ٣ مقاسات فص، الرابط |
 
 ### من وين المعلومات؟
-- المقاس الأوروبي هو محيط الخاتم من جوا بالمليمتر، والمقارنة مع الأمريكي: [Trendhim](https://www.trendhim.com/articles/16/ring-size-guide)
+- المقاس الأوروبي هو محيط الخاتم من جوا بالمليمتر، والمقارنة مع الأمريكي: [Ring size, Wikipedia (ISO 8653)](https://en.wikipedia.org/wiki/Ring_size)
 - العقيق طبقات والنور يدخل فيه: [How To Find Rocks](https://howtofindrocks.com/real-vs-fake-agate/)، وفقاعات الهواء علامة الزجاج: [Rock Chasing](https://rockchasing.com/how-to-tell-if-agate-is-real/)
 
 ### الخط والألوان
