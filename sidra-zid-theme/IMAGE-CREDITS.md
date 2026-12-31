@@ -1,3 +1,20 @@
+# Pictures
+
+All pictures were made with AI (Canva image generation) on 31 December 2026. No real person, brand or place is shown: the three valleys are pictures of an idea, not photos of Wadi Do'an, Rijal Almaa or Hail.
+
+| Where | What |
+|---|---|
+| `assets/images/jar.webp` | The pouring jar, cut out from a green background. Part of the theme. |
+| `assets/images/hadramout.webp`, `asir.webp`, `hail.webp` | Valleys with beehives. Shown until the merchant adds photos. |
+| `assets/images/frame.webp` | Gloved hands with a honeycomb frame. Shown until the merchant adds a photo. |
+| `tools/preview/photos/` | Twelve sample products for the sample shop only. |
+
+The honey on the first screen is not a picture. It is calculated in the browser (`assets/js/pour.js`).
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: سِدرة / Sidra demo
 
 All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used once, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes (none reused). No visible faces and no brand logos.

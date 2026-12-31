@@ -1,13 +1,13 @@
-sku,name_ar,name_en,category,material,price_sar,sale_price_sar,stock,variants,image,description_ar,description_en
-SD-01,عسل سدر وادي الدواسر,Wadi Al-Dawasir Sidr honey,عسل سدر,دفعة SD-2411-01,240,,30,الوزن: 500 جرام / 1 كيلو,01-dawasir-500.jpg,عسل فاتح بطعم كراميل خفيف، قطفة نوفمبر.,"Light honey with a soft caramel taste, November harvest."
-SD-02,عسل سدر بيشة,Bisha Sidr honey,عسل سدر,دفعة SD-2411-02,280,250,24,الوزن: 500 جرام / 1 كيلو,02-bisha-1kg.jpg,ذهبي وهادي الحلاوة، فيه ريحة زهر السدر.,"Golden and gently sweet with Sidr blossom scent."
-SD-03,قرص شمع سدر طبيعي,Natural Sidr honeycomb,شمع العسل,قرص كامل,190,,12,الحجم: نص قرص / قرص كامل,03-comb.jpg,قرص شمع مقطوع من البرواز مباشرة، ما انفرز.,"Comb cut straight from the frame, never extracted."
-SD-04,عسل سدر تهامة عسير,Tihama Asir Sidr honey,عسل سدر,دفعة SD-2410-03,260,,0,الوزن: 500 جرام / 1 كيلو,04-tihama.jpg,غامق وقوي، فيه حرارة خفيفة آخر الطعم.,"Dark and bold with a gentle warmth at the end."
-SD-05,عسل سدر الباحة هدية,Al Baha Sidr honey gift jar,هدايا,دفعة SD-2412-04,320,290,15,التغليف: قماش / صندوق خشب,05-baha-gift.jpg,برطمان مربوط بقماش مع ملعقة خشب، جاهز هدية.,"Cloth-wrapped jar with a wooden dipper, ready to gift."
-SD-06,شمع عسل مع ملعقة,Honeycomb with dipper,شمع العسل,شمع وملعقة خشب,140,,20,,06-comb-dipper.jpg,قطعة شمع صغيرة مع ملعقة خشب للفطور.,"Small comb piece with a wooden dipper for breakfast."
-SD-07,قطع شمع للضيافة,Honeycomb pieces for guests,شمع العسل,قطع مكعبة,110,95,25,العدد: 6 قطع / 12 قطعة,07-comb-pieces.jpg,شمع مقطع مكعبات، يقدم مع القهوة.,"Comb cut into cubes, served with coffee."
-SD-08,صينية شمع وملاعق,Comb tray with dippers,هدايا,صينية خشب,350,,8,,08-comb-tray.jpg,صينية خشب فيها شمع وملعقتين، هدية للمناسبات.,"Wooden tray with comb and two dippers, an occasion gift."
-SD-09,عسل سدر نجران في جرة فخار,Najran Sidr honey in a clay pot,عسل سدر,جرة فخار,300,,10,الوزن: 750 جرام,09-najran-pot.jpg,أحمر غامق بطعم عميق، في جرة فخار تنحفظ.,"Deep red honey in a keepsake clay pot."
-SD-10,ملعقة عسل خشب,Wooden honey dipper,أدوات,خشب زيتون,25,,80,العدد: 1 / 3,10-dipper-set.jpg,ملعقة خشب زيتون ما تغير طعم العسل.,"Olive wood dipper that keeps the honey's taste."
-SD-11,عينات الأودية الثلاث,Three valley sample set,هدايا,3 برطمانات 100 جرام,150,129,30,,11-sample-trio.jpg,ثلاث عينات من ثلاث أودية، تذوقها وقرر.,"Three samples from three valleys: taste and choose."
-SD-12,شمع سدر بالبرواز,Sidr comb in the frame,شمع العسل,برواز خشب كامل,650,,4,,12-royal-comb.jpg,برواز كامل من الخلية بشمعه، للي يبي العسل مثل ما طلع.,"A full hive frame with its comb, honey as it came out."
+sku,name_ar,name_en,category,price_sar,sale_price_sar,stock,variants,image,description_ar
+SD-01,سدر دوعن,Do'an Sidr,سدر,320,,14,الحجم: 500 جم / 1 كجم / تنكة 2 كجم,sidr.jpg,ثقيل وطعمه يطوّل. اللون 92 مم
+SD-02,زهور حائل,Hail spring flowers,زهور,140,,22,,pale.jpg,فاتح وخفيف، من أول الربيع. اللون 14 مم
+SD-03,طلح نجد,Najd Talh,زهور,180,149,18,,orange.jpg,هادي على الحلق. اللون 66 مم
+SD-04,سمر عسير,Asir Samar,زهور,260,,4,,dark.jpg,غامق وفيه حدّة. اللون 130 مم
+SD-05,برسيم القصيم,Qassim clover,زهور,120,,30,,kilo.jpg,كيلو للبيت كله. اللون 48 مم
+SD-06,شمع بعسله,Honeycomb,شمع ولقاح,95,,9,,comb.jpg,قطعة من الخلية مثل ما هي. اللون 56 مم
+SD-07,عسل مخفوق,Creamed honey,زهور,70,,16,,cream.jpg,يندهن على الخبز. اللون 8 مم
+SD-08,ثلاثة أودية,Three valleys,هدايا,150,,12,,three.jpg,فاتح ووسط وغامق، 125 جم لكل واحد.
+SD-09,أعواد عسل,Honey sticks,هدايا,35,,60,,sticks.jpg,عشرة أعواد للشنطة. اللون 104 مم
+SD-10,حبوب لقاح,Bee pollen,شمع ولقاح,85,,11,,pollen.jpg,250 جم، تنحفظ في الثلاجة.
+SD-11,ملعقة زجاج,Glass dipper,هدايا,45,,25,,dipper.jpg,للصحن وللبرطمان الواسع.
+SD-12,صندوق هدية,Gift box,هدايا,290,,0,,gift.jpg,برطمانين، واحد فاتح وواحد غامق.

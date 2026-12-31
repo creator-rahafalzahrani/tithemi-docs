@@ -1,38 +1,73 @@
-# سِدرة (Sidra): ثيم زد لمتاجر عسل السدر ومنتجات النحل
+# سِدرة (Sidra): ثيم زد لمتاجر العسل
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/sidra-zid-theme/store/) | ![QR](qr.png) | الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**سِدرة** ثيم بأسلوب دليل ميداني بالخرائط: ورق رملي وخريطة تضاريس أصلية مرسومة، بني ترابي، لون العسل، وأخضر ورق السدر، وخط Mirza للعناوين مع Readex Pro للنص. أداتين: "خريطة الأودية" (نقاط مرقمة على الخريطة لكل وادي، وكل وادي له بطاقة فيها المنطقة والارتفاع وموسم القطف والطعم ورابط لعسله) و"بطاقة المختبر" (العميل يكتب رقم الدفعة اللي على الغطا ويطلع له الوادي وتاريخ القطف ونتيجة الفحص: الرطوبة وHMF والدياستيز وحبوب لقاح السدر، مقارنة بحدود المواصفة الخليجية). مبني على **Vitrin** (growth-theme) من زد.
+برطمان يصب عسل فوق أول الصفحة. الزائر يحرّك المؤشر أو يلمس الشاشة، فيجيه البرطمان ويصب عنده.
 
-### التثبيت
-1. ارفعي ملف `sidra-zid-theme.zip` من حساب شركاء زد (أو اختاري **سدرة** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: سدرة: الواجهة، سدرة: خريطة الأودية، المنتجات، سدرة: بطاقة المختبر، سدرة: النحال. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. اكتب لون كل عسل في **اسم المنتج أو وصفه القصير** بهالشكل: `82 مم`. الرقم من مقياس فوند، من 0 فاتح إلى 140 غامق.
+4. أضف دفعاتك في قسم بطاقة المختبر، وانقل الأرقام من التقرير مثل ما هي.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| سدرة: الواجهة | عنوان كبير، صورة شجرة عليها سطر إحداثيات، وصورة برطمان دائرية فوقها، والخريطة في الخلفية | العنوان، الوصف، الزرين، الصورتين، سطر الإحداثيات |
-| سدرة: خريطة الأودية (الأداة) | خريطة تضاريس فيها نقطة لكل وادي، وقائمة الأودية، وبطاقة الوادي (المنطقة، الارتفاع، القطف، الطعم، رابط) | الأودية (الاسم | المنطقة | الأفقي | الرأسي | الارتفاع | القطف | الطعم | كلمة البحث)، صورة لكل وادي |
-| سدرة: بطاقة المختبر (الأداة) | خانة لرقم الدفعة، وبطاقة فيها الوادي والقطف ونتائج الفحص بأشرطة مقابل حدود المواصفة، وختم مطابق | الدفعات (الرقم | الوادي | القطف | الرطوبة | HMF | الدياستيز | حبوب اللقاح)، النصوص، الصورة |
-| سدرة: النحال | صورة، كلمة النحال، اسمه، وثلاث أرقام | الكلمة، الاسم، الأرقام، الصورة |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| صبّ العسل | سطرين من كلامك، ولين أربعة أنواع عسل. كل نوع ينزل بسرعة تناسب نسبة مويته |
+| من الفاتح للغامق | لين ستة منتجات، مرتبة لحالها حسب اللون |
+| بطاقة المختبر | الزبون يكتب رقم الغطا ويشوف نتيجة دفعته |
+| الأودية | لين أربعة، وكل ما ارتفع الوادي ارتفعت صورته |
+| مواسم العسل | متى ينقطف كل نوع، ويطلع "موسمه الحين" لحاله |
+| النحّال | صورة وكلمتين عن المنحل |
 
-- الأودية: مكان النقطة بالنسبة المئوية (الأفقي 0 يسار و100 يمين، الرأسي 0 فوق و100 تحت). كلمة البحث تفتح `/products?q=` فخلي اسم الوادي في اسم المنتج.
-- الدفعات: انقلي أرقام تقرير المختبر لكل دفعة كما هي، واطبعي رقم الدفعة على الغطا. الحدود المعروضة من المواصفة الخليجية للعسل (الرطوبة 20% كحد أعلى، HMF 40، الدياستيز 8 كحد أدنى).
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام سدرة.
+### الأرقام
+- نحكم على الدفعة بثلاث حدود: الموية 20٪، وHMF 80 ملجم/كجم للبلدان الحارة، والدياستيز 8. المصدر: [مسودة المواصفة الخليجية للعسل](https://honeycouncil.ca/wp-content/uploads/2021/02/WTO-notified-GSO-Draft-Standard-Honey-AGR266.pdf). تأكد من النسخة السارية.
+- الدفعات والأودية اللي تطلع قبل لا تضيف حقك **أمثلة**، فلا تنشر المتجر وهي موجودة.
+- اللون على الشاشة تقريبي وما يغني عن القياس.
 
-### الخط والألوان
-- **Mirza** للعناوين و**Readex Pro** للنص (Google Fonts، رخصة OFL).
-- الألوان: رملي #F3EBDD، ورقي #FBF7EF، بني ترابي #2B1D12، عسلي #D98E04، أخضر سدر #4F6B3A.
+### نصايح
+- صور البرطمانات على خلفية بيضا صافية، لأنها توقف داخل لون العسل.
+- صور المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك وأوديتك.
 
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد وخيارات) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الخط
+Mikhak، ومرفق مع الثيم.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Sidra** (1.0.0, the Sidr tree) is a map-led field-guide Zid theme (Vitrin, growth-theme) for Sidr honey stores: sand paper with an original contour map, earth brown, honey amber and Sidr leaf green, Mirza headings with Readex Pro. Sections: **Hero** (headline, tree photo with a coordinates tag, round jar photo), **Valley origin map** (numbered pins placed by the merchant's percentages; each valley card shows region, altitude, harvest months, taste and a store search link), **Batch lab card** (the customer types the batch code on the lid and sees valley, harvest and lab results: moisture, HMF, diastase and Sidr pollen as bars against GSO honey limits, with a pass stamp), **Beekeeper** (photo, quote, three figures). Merchant text is escaped.
-Fonts: Mirza for headings and Readex Pro for text (Google Fonts, OFL). Photos are from Unsplash, see IMAGE-CREDITS.md. Demo: https://creator-rahafalzahrani.github.io/tithemi-docs/sidra-zid-theme/store/
+A jar pours honey over the first screen. Move the pointer or touch the screen and the jar comes to you and pours there.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. Write the colour of each honey in the **product name or short description**, like `82 mm`. It is the Pfund scale, from 0 (light) to 140 (dark).
+4. Add your batches in the lab card section. Copy the numbers from the report as they are.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| The pour | Two lines of your own and up to four honeys. Each runs at a pace that fits its water |
+| Light to dark | Up to six products, sorted by colour on their own |
+| Lab card | Shoppers type the number on the lid and see the results of their batch |
+| Valleys | Up to four. The higher the valley, the higher its photo |
+| Harvest months | When each honey is harvested. "In season now" shows by itself |
+| The beekeeper | A photo and a few words about the apiary |
+
+### The numbers
+- A batch is judged on three limits: water 20%, HMF 80 mg/kg for hot countries, diastase 8. Source: [draft Gulf honey standard](https://honeycouncil.ca/wp-content/uploads/2021/02/WTO-notified-GSO-Draft-Standard-Honey-AGR266.pdf). Check the version in force.
+- Batches and valleys shown before you add your own are **examples**. Do not open the shop with them.
+- Colours on screen are approximate and do not replace a measurement.
+
+### Tips
+- Photograph jars on pure white, because they stand inside the colour of the honey.
+- The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products and valleys.
+
+### Font
+Mikhak, included with the theme.
+
+### Support
+From the theme's page in the Zid theme store.
