@@ -1,3 +1,20 @@
+# Pictures
+
+Every photo here was made with AI (Canva image generation) for this theme, on 31 December 2026 and 1 January 2027. None of them shows a real shop, person or product.
+
+- `assets/images/shop.webp`: the shop behind the curtain
+- `assets/images/haori.webp`, `lining.webp`: the open coat, and the light and folds of its lining
+- `assets/images/shears.webp`: the shears
+- `tools/preview/photos/`: twelve sample products, only for the sample shop
+
+The curtain, the motifs, the streamers and the cloth beside the slider are drawn in the browser by the theme's own code.
+
+Fonts: Lateef and Vazirmatn, with their licences in `assets/fonts/`.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: دِمَقس / Dimaqs + إبريسَم / Ibrisam demos
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo stores, screenshots and demo products, not inside the theme files. Each photo is used once across both themes of this slot, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes in tithemi-docs (none reused). No visible faces (kimono photos show backs or hands only) and no brand logos.

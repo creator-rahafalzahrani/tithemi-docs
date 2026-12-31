@@ -1,37 +1,65 @@
-# إبريسَم (Ibrisam): ثيم زد لمتاجر الحرير الياباني وقماش الكيمونو العتيق
+# إبريسَم (Ibrisam): ثيم زد للحرير والأقمشة
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/ibrisam-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**إبريسم** ثيم ملمس قماش: خلفيات بنسيج خفيف، صور مقصوصة بحافة مسننة مثل عيّنات القماش، خطوط خياطة متقطعة، وحافة زعفرانية مثل حاشية النول. ألوان عاجي وحريري وأخضر مزرق غامق وزعفراني. مبني على **Vitrin** (قالب growth-theme من زد). مخصص لمتاجر قماش الحرير الياباني بالمتر وقطع الكيمونو العتيقة.
+الزبون يدخل من ستارة الباب، وكل شي بعدها معلّق من عود: المنتجات والسلة والأقسام.
 
-### التثبيت
-1. ارفعي ملف `ibrisam-zid-theme.zip` من لوحة شركاء زد (أو `vitrin push`)، وفعّلي الثيم.
-2. من **تخصيص الثيم > الرئيسية** أضيفي أقسام إبريسم: واجهة القماش، حرير على قد الموسم، عيّنات القماش، من اليد لليد. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. في **ستارة الباب** اكتب سطرين قصار. كل ما قصر الكلام كبر الخط. وتقدر تحط صورة محلك ورا الستارة.
+4. في **كم متر أحتاج؟** اكتب القطع اللي يخيطونها زباينك: الاسم والعرض والطول بالسنتيمتر وكم حبة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| إبريسم: واجهة القماش | كلمة ضخمة، العنوان والوصف والزرين، وصورة بحافة مسننة وحاشية زعفرانية وبطاقة قماش معلقة | الكلمة، السطر الصغير، العنوان، الوصف، الصورة، بطاقة القماش، الزرين |
-| إبريسم: حرير على قد الموسم | العميلة تختار شهر مناسبتها ونوعها (يومي، زيارة، رسمية). نقول نوع البطانة (أواسه مبطن، هيتوئه بطبقة، أوسومونو خفيف)، نقشة الموسم وألوانه، والقماش المقترح، وزر للقطع المناسبة | أسماء الشهور، الشهر الأول، المناسبات والقماش لكل وحدة، شرح كل بطانة، نقشة وألوان كل موسم |
-| إبريسم: عيّنات القماش | حتى ٥ عيّنات: صورة قريبة، الاسم العربي والياباني، الملمس، شريط اللمعة، الوزن بالمومّي، والعناية | لكل عيّنة: الاسم، الاسم الياباني، الملمس، اللمعة ١-٥، الوزن، العناية، الرابط، الصورة |
-| إبريسم: من اليد لليد | عنوان ووصف و٤ خطوات مرقمة، وصورتين متداخلتين، وزر | العنوان، الوصف، الخطوات، الصورتين، الزر |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| ستارة الباب | تتحرك مع اليد، وتنفتح بزر |
+| منتجات معلّقة | لين ستة منتجات، كل واحد بطول |
+| بطانة الشهر | تبدأ بالشهر الحالي، والزبون يجرّب الباقي |
+| كم متر أحتاج؟ | يحسب الطول والشرايط لأي عرض قماش. بدون ثنية الأطراف |
+| وزن الحرير | من 4 إلى 30 مومي، مع استعمال كل وزن |
+| الأقسام رايات | لين ستة أقسام |
 
-- التقويم: من أكتوبر لمايو بطانة مبطنة (أواسه)، يونيو وسبتمبر طبقة وحدة (هيتوئه)، يوليو وأغسطس قماش خفيف شفاف (أوسومونو). هذا عرف الكيمونو التقليدي، للعرض.
+### نصايح
+- صوّر القماش وهو نازل من أعلى الصورة، على خلفية بيضا. كذا يبان معلّق من العود.
+- الكتابة على الستارة بيضا، فاختر لها لون غامق شوي.
+- صور المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
 
-### الخط والألوان
-- العناوين بخط **Noto Naskh Arabic** العريض والنص **Readex Pro**.
-- الألوان: عاجي #F1EADF، حريري #F8F3EA، أخضر مزرق #0F4C4A، زعفراني #D9A42B، حبر #1C1C1C.
-
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد) مع نوع القماش والوزن بالمومّي وصورها. الصور حقيقية من Unsplash، شوفي [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الخطوط
+Lateef للعناوين وVazirmatn للقراءة، ومرفقين مع الثيم. وفيه خيار يخلي العناوين بخط القراءة.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Ibrisam** (1.0.0) is a tactile-fabric Zid theme (Vitrin, built on zidsa/growth-theme) for Japanese silk by the metre and vintage kimono pieces. Woven-grid grounds, photos cut with pinked swatch edges, dashed stitch lines and a saffron selvedge. Ivory, silk, deep teal and saffron.
-Sections: **Silk swatch hero** (giant word, pinked photo with selvedge and a paper tag), **Silk for the season** (pick the month and occasion: lining type awase / hitoe / usumono, seasonal motif and colours, suggested fabric), **Fabric swatches** (close-up, Arabic + Japanese name, feel, sheen bar, momme weight, care), **Hand to hand** (four numbered steps, two stacked photos).
-Fonts: Noto Naskh Arabic Bold (headings), Readex Pro (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+Shoppers walk in through the curtain in the door. Everything after it hangs from a rod: products, basket and departments.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. In **The door curtain**, write two short lines. The shorter they are, the larger they get. You can put a photo of your own shop behind it.
+4. In **How many metres?**, list what your customers sew: name, width and length in centimetres, and how many.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| The door curtain | Moves with the hand and opens with a button |
+| Products on the rod | Up to six products, each at its own length |
+| The month's lining | Starts at the current month, and shoppers can try the others |
+| How many metres? | Works out length and strips for any cloth width. No hems included |
+| The weight of silk | From 4 to 30 momme, with what each weight is for |
+| Departments as streamers | Up to six departments |
+
+### Tips
+- Photograph cloth hanging from the top edge of the picture, on white. That way it hangs from the rod.
+- Words on the curtain are white, so give it a fairly deep colour.
+- The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Fonts
+Lateef for headings and Vazirmatn for reading, both included. One setting puts headings in the reading font.
+
+### Support
+From the theme's page in the Zid theme store.
