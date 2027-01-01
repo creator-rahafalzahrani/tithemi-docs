@@ -1,39 +1,67 @@
-# نَضارة (Nadara): ثيم زد لمتاجر العناية بالبشرة
+# نَضارة (Nadara): ثيم زد للعناية بالبشرة
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/nadara-zid-theme/store/) | ![QR](qr.png) | الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**نَضارة** ثيم بأسلوب مجلة فنية: ورق خوخي، بني كاكاو، طيني وأخضر مريمية، وعناوين كبيرة بخط Markazi Text العريض مع IBM Plex Sans Arabic للنص. الغلاف فيه فهرس العدد وصورة طولية بقوس وصورة قوام دائرية. أداة "اختبار نوع البشرة": أربعة أسئلة واحد ورا الثاني، وبعدها نوع البشرة (دهنية، مختلطة، جافة، حساسة، عادية) وروتين الصباح والمساء خطوة بخطوة، كل خطوة رابط بحث في المتجر، والنتيجة تنحفظ للزيارة الجاية. و"قاموس المكونات": ست دوائر قوام، كل وحدة تفتح صفحة المكون (وش يسوي، متى، يناسبه، لا تخلطينه مع، التركيز) ورابط لمنتجاته. مبني على **Vitrin** (growth-theme) من زد.
+متجر يمشي من الصبح إلى الليل. العميل يكمّل جملة عن بشرته، ويطلع له روتين الصباح والمساء.
 
-### التثبيت
-1. ارفعي ملف `nadara-zid-theme.zip` من حساب شركاء زد (أو اختاري **نضارة** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: نضارة: الغلاف، نضارة: اختبار نوع البشرة، المنتجات، نضارة: قاموس المكونات، نضارة: قواعد الروتين. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. الأقسام تشتغل بدون أي إعداد، وتقدر تغير كل نص وصورة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| نضارة: الغلاف | عنوان كبير، فهرس العدد (٣ أسطر بروابط)، صورة طولية بقوس، صورة قوام دائرية، وملصق دائري | العنوان، الوصف، الزر، الفهرس، الصورتين، نص الملصق |
-| نضارة: اختبار نوع البشرة (الأداة) | أربعة أسئلة ثم نوع البشرة وروتين الصباح (غسول، سيروم، مرطب، واقي) والمساء (غسول، علاج، مرطب) | أنواع البشرة، الهموم، رابط البحث، الصورة، الملاحظة |
-| نضارة: قاموس المكونات | ست دوائر قوام كتبويب، وصفحة لكل مكون فيها الاستخدام والتوافق والتركيز ورابط للمنتجات | المكونات (سطر لكل مكون)، ست صور، نص ورابط البحث |
-| نضارة: قواعد الروتين | مساحة داكنة فيها صورة بتعليق، اقتباس كبير، وثلاث قواعد مرقمة | الاقتباس، القواعد، الصورة، التعليق |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| صباح وليل | الصورة الأولى، نصها صبح ونصها ليل، والعميل يحرك الفاصل |
+| رف المنتجات | منتجات تختارها، صف أو شبكة، بجو الصبح أو الليل |
+| جملة البشرة | الاختبار. كل خطوة تفتح بحث في متجرك، أو تربطها بمنتج من "روابط منتجاتك" |
+| قاموس المكونات | ستة مكونات جاهزة، أو اكتب مكوناتك |
+| خطوات الروتين | تصنيفاتك مرتبة مثل خطوات الروتين |
+| ساعات اليوم | عادات العناية على ساعات اليوم |
+| كلمة عن المتجر | صورة ونص |
+| كلام العملاء | آراء تكتبها أنت، ويختفي إذا كان فاضي |
 
-- أنواع البشرة والهموم: لا تغيرين المفتاح الإنجليزي في أول السطر (oily, combo, dry, sensitive, normal و acne, spots, dull, lines, red) لأن الاختبار يحسب عليه. كلمة البحث تفتح `/products?q=` فخليها موجودة في أسماء المنتجات.
-- قاموس المكونات: اسم المكون نفسه كلمة البحث، فاكتبيه بنفس الطريقة في وصف المنتج.
-- الاختبار اقتراح عناية عام وليس تشخيص، والملاحظة تحت النتيجة تقول هذا. خليها.
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام نضارة.
+### الإعدادات
+- **أعلى الصفحة:** الشعار، ونسخة فاتحة منه للون الداكن، وشريط الإعلان.
+- **أسفل الصفحة:** كلمة عن المتجر، وأعمدة الروابط.
+- **ألوان وخطوط:** أربع ألوان، وخط القراءة، واستدارة الصور، ووقت الاستخدام في صفحة المنتج.
 
-### الخط والألوان
-- **Markazi Text** العريض للعناوين و**IBM Plex Sans Arabic** للنص (Google Fonts، رخصة OFL).
-- الألوان: خوخي #F6E7DA، ورقي #FFF8F1، بني كاكاو #2E1A14، طيني #B4492B، مريمية #6F7F52، وردي ترابي #EBC3AE.
-
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد وخيارات) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### نصائح
+- اكتب اسم المكون في اسم المنتج، مثل "سيروم فيتامين سي"، عشان يلقاه الاختبار.
+- النصائح الجاهزة عامة وليست رأي طبي. راجعها حسب منتجاتك.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Nadara** (1.0.0, a fresh glow) is an artful editorial Zid theme (Vitrin, growth-theme) for skincare stores: peach paper, cocoa ink, clay and sage, big Markazi Text Bold headlines with IBM Plex Sans Arabic. Sections: **Cover** (headline, issue index, arched portrait photo, round texture photo, clay sticker), **Skin type quiz** (four questions → skin type plus a morning and evening routine, each step a store search link, saved in localStorage), **Ingredient glossary** (six round texture tabs → what it does, when, pairs with, avoid with, strength, products link) and **Routine rules** (dark spread with a pull quote and three numbered rules).
-Fonts: Markazi Text Bold for headings and IBM Plex Sans Arabic for text (Google Fonts, OFL). Photos are from Unsplash, see IMAGE-CREDITS.md. Demo: https://creator-rahafalzahrani.github.io/tithemi-docs/nadara-zid-theme/store/
+A shop that moves from morning to night. Shoppers finish one sentence about their skin and get a morning and an evening routine.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every section works with no settings, and every word and picture can be changed.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Morning and night | The opening picture, half day and half night, with a handle to move the line |
+| Product shelf | Products you pick, as a row or a grid, in a day or night mood |
+| Skin sentence | The quiz. Each step opens a search in your store, or one product you set under "Links to your products" |
+| Ingredient glossary | Six built-in ingredients, or your own |
+| Routine steps | Your categories in the order of a routine |
+| Hours of the day | Skincare habits on a day of 24 hours |
+| About the shop | A picture and a text |
+| Customer words | Words you type in; hidden while empty |
+
+### Settings
+- **Header and menu:** logo, a light logo for the dark colour, announcement line.
+- **Footer:** a short text and link columns.
+- **Colours and type:** four colours, reading font, picture corners, and "when to use it" on product pages.
+
+### Tips
+- Put the ingredient in the product's name, such as "Vitamin C serum", so the quiz can find it.
+- The built-in advice is general, not medical. Check it against your products.
+
+### Support
+From the theme's page in the Zid theme store.
