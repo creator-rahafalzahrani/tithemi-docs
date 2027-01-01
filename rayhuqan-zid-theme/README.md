@@ -1,37 +1,69 @@
-# رَيهُقان (Rayhuqan): ثيم زد لمتاجر الزعفران الفاخر
+# رَيهُقان (Rayhuqan): ثيم زد للزعفران
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/rayhuqan-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**ريهقان** (من أسماء الزعفران القديمة عند العرب) ثيم فخامة طبيعية: خلفيات عظمية وورقية هادية، كلمة ضخمة بخط رفيع جدًا، بنفسجي غامق مثل زهرة الكروكس، ولمسة زعفرانية وحدة. مبني على **Vitrin** (قالب growth-theme من زد). مخصص لمتاجر الزعفران الفاخر وهدايا الزعفران.
+الصفحة تبدأ بوعاء حليب أبيض، وتتلوّن شوي شوي لين توصل آخرها أحمر.
 
-### التثبيت
-1. ارفعي ملف `rayhuqan-zid-theme.zip` من لوحة شركاء زد (أو `vitrin push`)، وفعّلي الثيم.
-2. من **تخصيص الثيم > الرئيسية** أضيفي أقسام ريهقان: الواجهة، اختبار النقع، الدرجات، الحصاد. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. في **وعاء الحليب** اكتب سطرين قصار. كل ما قصر الكلام كبر الخط.
+4. في **المنتجات** اختر 3 أو 6 أو 9 عشان تتعبى الصفوف. أول منتج يطلع كبير.
+5. في **كم خيط؟** اكتب وصفاتك: الاسم وكم خيط وكم دقيقة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| ريهقان: الواجهة | كلمة ضخمة رفيعة، العنوان والوصف والزرين، حقائق بالأرقام، وصورة بإطار رفيع وتعليق | الكلمة، السطر الصغير، العنوان، الوصف، الحقائق (سطر لكل حقيقة)، الصورة، التعليق، الزرين |
-| ريهقان: اختبار النقع (الأداة) | العميلة تختار وش بتسوي فيه (رز، قهوة، حلا، شاي) وتحرك الدقائق. الكأس يتلون مثل الزعفران الأصلي دقيقة بدقيقة، مع اسم المرحلة، وكم شعرة تحتاج، وكم دقيقة نقع، وكم باقي، وملاحظة الزعفران المغشوش | الاستخدامات (سطر لكل استخدام: الاسم \| الدقائق \| الشعيرات)، الدقيقة الأولى، أسماء المراحل، الملاحظة، صورة لكل استخدام، الزر |
-| ريهقان: الدرجات | ٤ درجات بأرقام كبيرة: الاسم والمصطلح، أشرطة القوة ١-٥، الريحة، وأحسن استخدام، وصورة | لكل درجة: الاسم، المصطلح، القوة، الريحة، الاستخدام، الرابط، الصورة |
-| ريهقان: الحصاد | شريط بنفسجي: عنوان ووصف و٤ خطوات من الزهرة للعلبة، صورتين، اقتباس، وزر | العنوان، الوصف، الخطوات، الصورتين، الاقتباس، الزر |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| وعاء الحليب | الزائر يرمي خيوط ويطلع لونها |
+| المنتجات | لين تسعة، على درجات من الحليبي للذهبي |
+| أي واحد مغشوش؟ | كاسين ووقت، والزائر يخمّن |
+| كم خيط؟ | لين ست وصفات، والخلفية تصير بلون المنقوع |
+| وين تقصه؟ | الزائر يقص الخيط ويعرف اسم الدرجة |
+| اقطف جرام | حقل زهور، وعددها يتغير من الإعدادات |
+| الأقسام في أوعية | لين ستة أقسام |
 
-- ألوان الكأس تقريبية للعرض: الزعفران الأصلي يلون الموية ذهبي بالتدريج خلال ٥-٢٠ دقيقة، والمغشوش يصير أحمر خلال ثواني.
+### نصايح
+- صوّر المنتج على خلفية بيضا. الصورة تاخذ لون البلاطة اللي تحتها.
+- خل البنفسجي غامق، لأن الكلام فوقه أبيض.
+- صور المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
 
-### الخط والألوان
-- العناوين بخط **Readex Pro** الرفيع (160/200) والنص **Readex Pro**.
-- الألوان: عظمي #EFEAE2، ورقي #F7F4EE، بنفسجي #3B2350، بنفسجي فاتح #6B4B8A، زعفراني #E39B1B.
-
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد وبطاقة هدية) مع الدرجة والوزن وصورها. الصور حقيقية من Unsplash، شوفي [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الخطوط
+Sepehr للعناوين وReadex Pro للقراءة، ومرفقين مع الثيم. وفيه خيار يخلي العناوين بخط القراءة.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Rayhuqan** (1.0.0, an old Arabic name for saffron) is a natural-luxury Zid theme (Vitrin, built on zidsa/growth-theme) for premium saffron stores. Bone and paper grounds, a hairline giant word, deep crocus violet and one saffron accent.
-Sections: **Field hero** (giant hairline word, facts, framed photo with caption), **Steep test** (pick the use and move the minutes: the glass turns gold the way real saffron does, with the stage name, threads needed, steep time and time left, plus a fake-saffron note), **Grades** (giant numerals, strength bars, aroma, best use), **Harvest** (violet band with four steps from flower to jar, two photos and a quote).
-Fonts: Readex Pro hairline (headings) and Readex Pro (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+The page opens on a bowl of white milk and takes colour on the way down, until the end of it is red.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. In **Bowl of milk**, write two short lines. The shorter they are, the larger they get.
+4. In **Products**, pick 3, 6 or 9 so the rows are full. The first one is large.
+5. In **How many threads?**, list your own recipes: name, threads and minutes.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Bowl of milk | Shoppers drop threads and watch the colour come out |
+| Products | Up to nine, on grounds from milk to gold |
+| Which one is fake? | Two glasses, a clock and a guess |
+| How many threads? | Up to six recipes. The block takes the colour of the drink |
+| Where do you cut it? | Cut the thread and see what the grade is called |
+| Pick one gram | A field of flowers. Their number is a setting |
+| Departments in bowls | Up to six departments |
+
+### Tips
+- Photograph products on white. The photo takes the colour of the tile under it.
+- Keep the violet dark, white words sit on it.
+- The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Fonts
+Sepehr for headings and Readex Pro for reading, both included. One setting puts headings in the reading font.
+
+### Support
+From the theme's page in the Zid theme store.

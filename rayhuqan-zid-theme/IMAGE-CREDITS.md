@@ -1,3 +1,20 @@
+# Pictures
+
+Every photo here was made with AI (Canva image generation) for this theme on 1 January 2027. None of them shows a real shop, person or product.
+
+- `assets/images/strands.webp`: eight saffron threads
+- `assets/images/crocus.webp`: six crocus flowers
+- `assets/images/thread.webp`: one thread, from its red tip to its yellow end
+- `tools/preview/photos/`: twelve sample products, only for the sample shop
+
+The dye in the milk and the colours of the drinks are drawn in the browser by the theme's own code.
+
+Fonts: Sepehr and Readex Pro, with their licences in `assets/fonts/`.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: جادي / Jadi + رَيهُقان / Rayhuqan demos
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo stores, screenshots and demo products, not inside the theme files. Each photo is used once across both themes of this slot, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes in tithemi-docs (none reused). No visible faces and no brand logos (photos with box brands, watermarks or logo rims were rejected).
