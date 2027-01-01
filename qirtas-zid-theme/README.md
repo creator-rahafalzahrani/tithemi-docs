@@ -1,38 +1,69 @@
-# قِرطاس (Qirtas): ثيم زد لمتاجر ورق وأدوات الخط العربي
+# قِرطاس (Qirtas): ثيم زد لورق الخط
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/qirtas-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**قِرطاس** (اسم قديم للورق) ثيم هادئ بصور سفر من إسطنبول، مدينة الخطاطين: خلفية ضبابية فاتحة، أزرق البوسفور، حبر، ولمسة نحاسية واحدة، وكلمة ضخمة بخط Kufam فوق الصور. مبني على **Vitrin** (growth-theme) من زد، ومخصص لمتاجر الورق المقهّر وأقلام القصب والأحبار.
+المتجر ورقة مرفوعة للضوء. حرّك اللمبة وتطلع العلامة المائية، واسحب الحبل في الهيدر ويشتغل النور ورا كل الصفحات.
 
-### التثبيت
-1. ارفعي ملف `qirtas-zid-theme.zip` من حساب شركاء زد (أو اختاري **قرطاس** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي أقسام قرطاس بالترتيب: الواجهة، ورقة التمرين، المنتجات، رحلة التعلّم، من المدينة. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. في **ورقة قدام اللمبة** اكتب العلامة المائية: كلمة قصيرة، أو اتركها فاضية ويطلع اسم المتجر.
+4. في **منتجات على طاولة النور** اختر 4 أو 8 منتجات.
+5. اكتب المقاس في اسم المنتج أو في الخيار، مثل «٥٠ × ٧٠ سم»، وصفحة المنتج ترسمه جنب ورقة A4.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| قرطاس: الواجهة | صورة كاملة، بطاقة زجاجية فيها العنوان والوصف والزرين، محطات قصيرة، تعليق الصورة، وكلمة ضخمة | الصورة، الكلمة، السطر الصغير، العنوان، الوصف، الزرين، المحطات (سطر لكل محطة)، التعليق |
-| قرطاس: ورقة التمرين (الأداة) | العميل يختار الخط وعرض سن قلمه (١ إلى ١٠ ملم). نحسب طول الألف (النقاط × عرض السن)، المسافة بين السطور، وكم سطر يطلع في ورقة A4، ونرسم الورقة قدامه ويقدر ينزلها ويطبعها بمقاس ١٠٠٪ | الخطوط (الاسم ونقاط الألف)، عرض السن الافتراضي، معامل المسافة بين السطور، الكلمات، الملاحظة، الصورة |
-| قرطاس: رحلة التعلّم | أربع محطات مرقمة على خط (المفردات، المركّبات، السطر، اللوحة) بصورة ومدة وشرح | المحطات (الاسم، المدة، الشرح)، صورة لكل محطة، الزر |
-| قرطاس: من المدينة | صورة عريضة، كلمة ضخمة، اقتباس في بطاقة زجاجية، وأرقام سريعة | الصورة، الكلمة، الاقتباس، القائل، الأرقام (رقم ونص) |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| ورقة قدام اللمبة | لمبة تتحرك مع اليد، وثلاث أوزان للورق |
+| منتجات على طاولة النور | لين ثمانية منتجات |
+| وين يروح الحبر؟ | نفس الكلمة على خام ومقهّر ومصقول، مع وقت ومسح |
+| ورقة تمرين على قد القلم | تسطير بالملّيمتر على عرض السن، طباعة أو ملف |
+| الأقسام: أوراق فوق بعض | لين خمسة أقسام |
 
-- الحساب: طول الألف = نقاط الخط × عرض السن. المسافة بين السطور = طول الألف × المعامل (الافتراضي ٢). عدد السطور على مساحة ٢٥٧ ملم من ورقة A4. تقريبي، والمقاييس تختلف بين المدارس.
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام قرطاس.
+### نصايح
+- صوّر المنتج على خلفية بيضا.
+- خل ألوان الورقة والنور فاتحة، لأن الكلام فوقها غامق.
+- أرقام النقاط في ورقة التمرين أمثلة. غيّرها على مدرستك.
+- اطبع ورقة التمرين بحجم ١٠٠٪ بدون ملاءمة للصفحة.
+- صور المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
 
-### الخط والألوان
-- العناوين بخط **Kufam** والنص **Noto Sans Arabic**.
-- الألوان: ضباب #EEF0EC، أزرق البوسفور #1E4A5F، حبر #1C1C1C، نحاسي #D9A066.
-
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد) وصورها. الصور حقيقية من Unsplash، شوفي [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الخطوط
+Parastoo للعناوين وNoto Sans Arabic للقراءة، ومرفقين مع الثيم. وفيه خيار يخلي العناوين بخط القراءة.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Qirtas** (1.0.0, an old Arabic word for paper) is a calm travel-photo Zid theme (Vitrin, growth-theme) for calligraphy paper and tool stores, set in Istanbul: mist ground, Bosphorus blue, ink and one copper accent, with a giant Kufam word over the photos.
-Sections: **Photo hero** (full-bleed photo, glass card, route stops, caption, giant word), **Practice sheet** (script + nib width -> alif height, line spacing and lines per A4, a live A4 preview and a printable SVG download), **Learning path** (four stations with photos and weeks), **From the city** (wide photo, giant word, quote, facts). Merchant text is escaped in every Qirtas section.
-Fonts: Kufam (display), Noto Sans Arabic (text). Demo images are real Unsplash photos (Unsplash License), see IMAGE-CREDITS.md.
+The shop is a sheet held up to the light. Move the lamp and the watermark shows. Pull the cord in the header and every page is lit from behind.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. In **A sheet before the lamp**, write the watermark: one short word, or leave it empty for the shop's name.
+4. In **Products on the light table**, pick 4 or 8 products.
+5. Put the size in the product's name or option, such as "50 × 70 cm", and the product page draws it beside an A4 sheet.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| A sheet before the lamp | A lamp that follows the hand, and three weights of paper |
+| Products on the light table | Up to eight products |
+| Where does the ink go? | One word on raw, coated and burnished paper, with time and a wipe |
+| A practice sheet for the pen | Ruled in millimetres for the nib, to print or keep |
+| Departments: sheets over each other | Up to five departments |
+
+### Tips
+- Photograph products on white.
+- Keep the sheet and light colours pale, dark words sit on them.
+- The numbers of dots are examples. Change them to your school's.
+- Print the practice sheet at 100 percent, with no fitting to the page.
+- The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Fonts
+Parastoo for headings and Noto Sans Arabic for reading, both included. One setting puts headings in the reading font.
+
+### Support
+From the theme's page in the Zid theme store.

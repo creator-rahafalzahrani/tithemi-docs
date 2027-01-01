@@ -1,3 +1,18 @@
+# Image credits: قِرطاس / Qirtas 2.0.0
+
+The pictures were made with AI (Canva image generation) for this theme on 1 January 2027. They show no real shop or product.
+
+- `assets/images/fibres.webp`: paper fibres against the light, used as a texture
+- `tools/preview/photos/`: twelve sample products, for the sample shop only
+
+The light, the ink, the coloured sheets and the practice sheet are drawn in the browser by the theme.
+
+Fonts: Parastoo and Noto Sans Arabic, with their licences in `assets/fonts/`.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: ليقة / Liqa + قِرطاس / Qirtas demos
 
 All demo photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). They are used only in the static demo stores, screenshots and demo products, not inside the theme files. Each photo is used once across both themes of this slot, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes in tithemi-docs (none reused). No visible faces and no brand logos (pens with printed brand names or crests were swapped out).
