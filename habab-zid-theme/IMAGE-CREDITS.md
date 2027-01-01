@@ -1,3 +1,18 @@
+# Image credits: حَبَب / Habab 2.0.0
+
+The pictures were made with AI (Canva image generation) for this theme on 1 and 2 January 2027. They show no real shop or product.
+
+- `assets/images/bottle.webp` and `stopper.webp`: the bottle on the first screen, cut out of its background
+- `tools/preview/photos/`: the sample products, for the sample shop only
+
+The bubbles, the froth and everything else that moves are drawn in the browser by the theme.
+
+Fonts: Alan Sans and Readex Pro, under the SIL Open Font License. The licences are in `assets/fonts/`.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: رَوبة / Rawba + حَبَب / Habab demos
 
 The Rawba hero scene and the nine Habab miniatures are original 3D renders made for these themes (Blender/Cycles, sources in each theme repo under tools/scene). The moon inside the Rawba jar uses a real moon photo as its texture (first row).

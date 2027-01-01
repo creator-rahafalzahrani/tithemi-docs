@@ -1,38 +1,69 @@
-# حَبَب (Habab): ثيم زد لمتاجر الكومبوتشا والكفير
+# حَبَب (Habab): ثيم زد لعِدد التخمير
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/habab-zid-theme/store/) · ![QR](qr.png) · الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**حَبَب** (الفقاعات اللي تطفو على وجه الشراب) ثيم بعالم ثلاثي الأبعاد مصغّر: معمل تخمير صغير على خلفية نعناعية، تركواز غامق، توتي وليموني، وعناوين بخط Tanha المدوّر. مبني على **Vitrin** (growth-theme) من زد، ومخصص لمتاجر عِدد التخمير والقوارير والنكهات.
+المتجر كله مشروب يفور. اضغط مطوّل ورجّ القارورة، تنط السدادة، ويتغير لون المشروب في كل الصفحات.
 
-### التثبيت
-1. ارفعي ملف `habab-zid-theme.zip` من حساب شركاء زد (أو اختاري **حبب** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: الواجهة، محطة الفوران، المنتجات، الخطوات المصغّرة، ليش نخمّر. المشاهد المصغّرة تجي مع الثيم، وتقدرين تبدلين أي مشهد بصورتك.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. في **رجّ القارورة** اكتب كلمة وحدة قصيرة، وأضف مشروباتك وألوانها. الألوان الفاتحة أوضح لأن الكلام غامق.
+4. في **منتجات في فقاعات** اختر لين 9 منتجات.
+5. في **متى تجهز القارورة؟** جرّب الأيام في مطبخك أول، وبعدها غيّر الأرقام.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| حبب: الواجهة | مشهد المعمل المصغّر، عنوان كبير، زرين، وبطاقة عائمة فيها مستوى الفوران | العنوان، الوصف، الزرين، البطاقة، صورة بدل المشهد |
-| حبب: محطة الفوران (الأداة) | العميل يختار النكهة وقوة الفوران وعدد القوارير وحرارة المكان، ويطلع له كم يوم برّا الثلاجة، وكم فاكهة ومشروب، وتنبيه الضغط، والمشهد يتغير مع النكهة | النكهات (الاسم، اللي تضيفه، غرام لكل قارورة، أيام إضافية)، صورة لكل نكهة، التنبيهات، البدايات |
-| حبب: الخطوات المصغّرة | أربع خطوات مرقمة بمشاهد مصغّرة | الخطوات (الاسم والشرح)، صورة لكل خطوة |
-| حبب: ليش نخمّر | صورة ونص قصير وأرقام | الصورة، العنوان، النص، الأرقام، الزر |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| رجّ القارورة | ضغط مطوّل، سدادة تنط، ومشروب جديد. لين 6 مشروبات |
+| منتجات في فقاعات | لين 9 منتجات بأحجام مختلفة |
+| متى تجهز القارورة؟ | يوم دخول الثلاجة على حسب الحرارة والإضافة، وملف للتقويم |
+| من حلو لحامض | كلمتين تتبادل الحجم مع الأيام |
+| الأقسام: فقاعات تندفع | أقسام المتجر، وتندفع باليد |
 
-- الحساب: ٢٠° أو أقل ٥ أيام، ٢١ إلى ٢٢ أربعة، ٢٣ إلى ٢٥ ثلاثة، ٢٦ إلى ٢٨ يومين، ٢٩ وأكثر يوم. الهادي ينقص يوم والقوي يزيد يوم، مع أيام النكهة الإضافية، والنتيجة بين يوم و٧ أيام. كل قارورة ٥٠٠ مل فيها ٤٥٠ مل مشروب. أرقام تقريبية، والضغط يُفحص كل يوم.
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام حبب.
+### نصايح
+- صوّر المنتج مربع وعلى خلفية ملوّنة، وخله في النص لأن الأطراف تنقص في الفقاعة.
+- لا تشيل تنبيه السلامة: القارورة اللي تطوّل وهي مسكّرة ممكن تنفجر.
+- الأيام تقدير. الذوق والفحص كل يوم أهم.
+- لو تبيع مشروب جاهز، تأكد من نسبة الكحول ومن الأنظمة عندك.
+- صور المتجر التجريبي مولّدة بالذكاء الاصطناعي، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
 
-### الخط والألوان
-- العناوين **Tanha** (مرفق مع الثيم، ورخصته معه) والنص **Almarai**.
-- الألوان: نعناعي #C8F0DE، تركواز غامق #12464C، توتي #D63A60، ليموني #F6C544، وردي #F9BFCB.
-
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الخطوط
+Alan Sans للعناوين وReadex Pro للقراءة، ومرفقين مع الثيم. وفيه خيار يخلي العناوين بخط القراءة.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Habab** (1.0.0, the bubbles that rise in a drink) is a 3D miniature-world Zid theme (Vitrin, growth-theme) for kombucha and kefir kits: a small brewing room on mint, deep teal, raspberry and lemon, with rounded Tanha headlines.
-Sections: **Miniature hero**, **Fizz station** (flavour, fizz level, bottles, room temperature -> days out of the fridge as growing bubbles, fruit and drink to prepare, a pressure reminder; the scene changes with the flavour), **Miniature steps** (four numbered scenes), **Why we brew** (photo, text, facts). Every scene can be replaced with a merchant image, and merchant text is escaped.
-Days are approximate; check the pressure daily. Fonts: Tanha (bundled with its licence) and Almarai. The miniatures are original 3D renders; product photos are from Unsplash, see IMAGE-CREDITS.md.
+The whole shop is a fizzy drink. Hold the button, shake the bottle, the stopper flies, and another drink fills every page.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. In **Shake the bottle**, write one short word and add your drinks with their colours. Light colours read best under dark words.
+4. In **Products in bubbles**, pick up to 9 products.
+5. In **When is the bottle ready?**, try the days in your own kitchen first, then change the numbers.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Shake the bottle | Hold, pop, and a new drink. Up to 6 drinks |
+| Products in bubbles | Up to 9 products in different sizes |
+| When is the bottle ready? | The day for the fridge, from the heat and what was added, with a calendar file |
+| From sweet to sour | Two words that trade sizes as days pass |
+| Departments: bubbles to push | The shop's departments, pushed by hand |
+
+### Tips
+- Photograph products square, on a coloured ground, and keep them in the middle: a bubble trims the corners.
+- Keep the safety note. A bottle left closed for too long can burst.
+- The days are an estimate. Tasting and checking every day matter more.
+- If you sell ready drinks, check their alcohol and your local rules.
+- The pictures in the sample shop were made with AI, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Fonts
+Alan Sans for headings and Readex Pro for reading, both included. One setting puts headings in the reading font.
+
+### Support
+From the theme's page in the Zid theme store.
