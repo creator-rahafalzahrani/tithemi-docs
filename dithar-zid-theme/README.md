@@ -1,39 +1,67 @@
-# دِثار (Dithar): ثيم زد لمتاجر المفارش والبطانيات
+# دِثار (Dithar): ثيم زد للمفارش والبطانيات
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/dithar-zid-theme/store/) | ![QR](qr.png) | الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**دِثار** (الغطا اللي تلتف فيه) ثيم هادي يعرض المفرش مثل جهاز مصنوع بعناية: فضي وأبيض، عناوين شعرية رفيعة، ومواصفات بأرقام كبيرة. مبني على **Vitrin** (growth-theme) من زد.
+المتجر كله من خلال كاميرا حرارية. المكيف يسحب الحرارة، والمفرش يرجّعها.
 
-### التثبيت
-1. ارفعي ملف `dithar-zid-theme.zip` من حساب شركاء زد (أو اختاري **دثار** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: الواجهة، مقاسك ووزنك، المنتجات، النسجات، جدول الأوزان. ارفعي صورك في كل خانة صورة.
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. في **ألوان الكاميرا** ستة ألوان من البارد للحار. خل الثلاثة الأولى غامقة والثلاثة الأخيرة فاتحة، عشان الكلام يبقى واضح.
+4. في **كلمة دافية** اكتب كلمة وحدة قصيرة، من حرفين إلى خمسة.
+5. اكتب وزن كل مفرش في زد، لأن ميزان الوزن في صفحة المنتج ياخذه من هناك.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| دثار: الواجهة | عنوان بسطرين، صورة منتج مقصوصة، وأربع مواصفات حولها | السطرين، الوصف، الزرين، الصورة، المواصفات |
-| دثار: مقاسك ووزنك (الأداة) | العميل يحدد المكان وعرض السرير وارتفاعه (أو كم شخص على الكنبة) وحرارة المكيف، ويطلع له المقاس الجاهز والوزن المناسب وثقل المفرش | مقاساتك الجاهزة، عروض الأسرّة، الأوزان الثلاثة، صورة لكل مكان، النصوص |
-| دثار: النسجات | ثلاث صور قريبة مرقمة | الاسم والشرح، صورة لكل نسجة |
-| دثار: جدول الأوزان | مقارنة خفيف ومتوسط وثقيل | الأعمدة، الأرقام، الصفوف |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| كلمة دافية | كلمة كبيرة تبرد مع المكيف وتدفى تحت المفرش |
+| مفارش من خلال الكاميرا | لين 7 منتجات جنب بعض، والصورة تتحول لحرارية |
+| حط يدك على القماش | 3 أقمشة، وكل قماش يحفظ أثر اليد لعدد ثواني تحدده |
+| خريطة الليلة | حرارة الغرفة ووزن المفرش، والنتيجة كيف بتنام |
+| الأقسام طبقات | لين 6 أقسام، وسماكة كل طبقة من عندك |
 
-- الحساب: طرف السرير = عرض السرير + ارتفاعه، بطول ١٣٠ سم. السرير كامل = نفس العرض، والطول ٢٠٠ + نصف الارتفاع. الكنبة ١٣٠×١٧٠ لشخص و١٥٠×٢٠٠ لشخصين. الأداة تختار أصغر مقاس من قائمتك يكفي (بفرق ٥ سم)، وإذا ما فيه تقول "تفصيل على مقاسك".
-- الوزن: ٢٠° وأقل ثقيل، ٢١ إلى ٢٣ متوسط، ٢٤ وفوق خفيف. هذا اقتراح، وتقدرين تغيرين أرقام الأوزان من الإعدادات.
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام دثار.
+### نصايح
+- صوّر المفارش طولي وبإضاءة واضحة. الجزء الفاتح من الصورة يطلع حار والغامق يطلع بارد.
+- ألوان الكاميرا تأثير بصري وما تقيس حرارة القماش. لا تكتبها كأنها قياس.
+- أوزان خريطة الليلة تقدير منا. غيّر التنبيه اللي تحتها إذا عندك معلومة أدق.
+- صور المتجر التجريبي من Unsplash، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
 
-### الخط والألوان
-- العناوين **Shabnam Thin** (مرفق مع الثيم، رخصة OFL) والنص **Readex Pro**.
-- الألوان: فضي #E9ECEF، ضبابي #F4F5F7، حبر #111214، رمادي #7C838B، أزرق فولاذي #3E5C76.
-
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الخط
+Beiruti للعناوين والقراءة، ومرفق مع الثيم. وتقدر تختار خط قراءة ثاني.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Dithar** (1.0.0, the cover you wrap yourself in) is a product-tech minimal Zid theme (Vitrin, growth-theme) for throws and blankets: silver and white, one product at a time, hairline headlines and large quiet specs.
-Sections: **Hero** (two-line headline, product cut-out, four specs), **Size and weight finder** (place, bed width and height or people on the sofa, AC temperature -> nearest ready size from the merchant's list or made to measure, weight per square metre, total weight), **Weaves** (three close-ups), **Weight comparison**. Merchant text is escaped.
-Sizes and weights are suggestions and editable. Fonts: Shabnam Thin (bundled, OFL) and Readex Pro. Photos are from Unsplash, see IMAGE-CREDITS.md.
+The whole shop is seen through a heat camera. The AC takes the heat away, and a blanket gives it back.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. **Camera colours** holds six colours from cold to hot. Keep the first three dark and the last three light, so that words stay easy to read.
+4. In **A warm word**, write one short word of 2 to 5 letters.
+5. Type the weight of each blanket in Zid. The scale on the product page reads it from there.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| A warm word | One giant word that cools with the AC and warms under a blanket |
+| Blankets through the camera | Up to 7 products side by side, and photos that turn into heat |
+| Hand on the cloth | 3 cloths, each keeps the print of a hand for the seconds you set |
+| The map of the night | Temperature of the room, weight of the blanket, and how you will sleep |
+| Departments in layers | Up to 6 departments, each as thick as you like |
+
+### Tips
+- Take tall, well lit photos. Light parts look hot and dark parts look cold.
+- The camera colours are an effect and measure nothing. Do not present them as a measurement.
+- The weights on the map are our estimate. Change the note under it if you know better.
+- The photos in the sample shop are from Unsplash, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Font
+Beiruti for headings and reading, included. Another reading font can be picked.
+
+### Support
+From the theme's page in the Zid theme store.

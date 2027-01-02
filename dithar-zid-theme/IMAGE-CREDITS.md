@@ -1,3 +1,38 @@
+# Image credits: دِثار / Dithar 2.0.0
+
+All photos are from Unsplash, under the Unsplash License. We took the warm tones out of them, so that the only warm colours in the shop are heat.
+
+`assets/images/` holds three cloths that come with the theme. `tools/preview/photos/` is for the sample shop only.
+
+| Picture | Photographer | What it shows | Source |
+|---|---|---|---|
+| knit (in the theme) | engin akyurt | white knit textile | https://unsplash.com/photos/1595026525047-dfa997df8a4a |
+| wool (in the theme) | Francesco Cavallini | gray and black chevron textile | https://unsplash.com/photos/1597408702421-951a121ffc86 |
+| linen cloth (in the theme) | Susan Wilkinson | blue and white knit textile | https://unsplash.com/photos/1608158222851-af032106bca9 |
+| room-1 | Aleksandra Dementeva | bedroom with neutral pillows | https://unsplash.com/photos/1766245456897-5c86726d084d |
+| room-2 | Slaapwijsheid.nl | bed with white comforter | https://unsplash.com/photos/1688384452551-5cacc39946e0 |
+| room-3 | Isa A. Ozalp | living room with a white couch and pillows | https://unsplash.com/photos/1677868761434-f15b2faa73d0 |
+| six | Jordan Bigelow | white and blue knit textile | https://unsplash.com/photos/1600369672770-985fd30004eb |
+| linen | Alexander Andrews | pile of folded gray towels | https://unsplash.com/photos/1515451078722-6236ea8186d4 |
+| waffle | Sohail Asim | cream textured towel draped over a basket | https://unsplash.com/photos/1766727923658-ae4d4d837239 |
+| fringe | Sergey Sokolov | stack of folded blankets | https://unsplash.com/photos/1637819976869-928427bd7380 |
+| rib | Anna Evans | two knitted blankets | https://unsplash.com/photos/1731404247714-f19f610b32d4 |
+| chunky | Bearaby | pile of blankets on a couch | https://unsplash.com/photos/1674475762498-75310193b4f4 |
+| chair | Costa Live | armchair with a white blanket | https://unsplash.com/photos/1757969704802-4d0050f038d7 |
+| lace | Elena Kloppenburg | white wicker chair with throw | https://unsplash.com/photos/1605189549971-305d135c8269 |
+| forest | Jordan Bigelow | green and white striped textile | https://unsplash.com/photos/1600369672890-ac00f1907858 |
+| night | Bearaby | close up of purple knit | https://unsplash.com/photos/1674475763281-fc60b75bf1de |
+| rolled | Stefan Vibes | rolled blankets on a white ladder shelf | https://unsplash.com/photos/1790009678713-d6aaed2c57fc |
+| chevron | David Dvoracek | person holding black and white textile | https://unsplash.com/photos/1590925862651-2112d98d9ae0 |
+
+The heat, the hand and the map are drawn in the browser by the theme.
+
+Font: Beiruti, under the SIL Open Font License. The licence is in `assets/fonts/`.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: نَمارِق / Namariq + دِثار / Dithar demos
 
 All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used once across both themes, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes (none reused). No visible faces and no brand logos (one book title and one maker's label were softened).
