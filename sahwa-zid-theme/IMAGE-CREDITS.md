@@ -1,3 +1,35 @@
+# Image credits: صَهوة / Sahwa 2.0.0
+
+All photos are from Unsplash, under the Unsplash License, shown in black and white. Brand names that could be read were softened. They are in `tools/preview/photos/`, for the sample shop only: no photo ships with the theme. The road photos show a kind of road, not a named one.
+
+| Picture | Photographer | What it shows | Source |
+|---|---|---|---|
+| ride | Gijs Coolen | black and gray motorcycle on road | https://unsplash.com/photos/1588756681780-9d5859fc2ca0 |
+| bags | Adrien Fu | grayscale motorcycle parked beside building | https://unsplash.com/photos/1617636609648-e559637c3b60 |
+| road-1 | SALEH | A long, empty desert highway towards mountains | https://unsplash.com/photos/1768255134636-9b3719b3c336 |
+| road-2 | Faqih Abdul | a highway with a mountain in the background | https://unsplash.com/photos/1692631373968-7cac57d67bf5 |
+| road-3 | Faqih Abdul | a winding road in a mountainous area | https://unsplash.com/photos/1692631373900-e3989cd90285 |
+| leather-side | Haberdoedas | A black leather saddlebag on a motorcycle | https://unsplash.com/photos/1747174474508-4fa5e6a93d22 |
+| tail-bag | LouisMoto | a motorcycle with a bag on it | https://unsplash.com/photos/1651559587449-20674f04a533 |
+| roll-top | Rendy Risman | A black roll-top backpack hanging | https://unsplash.com/photos/1794843620084-978d1c21e5a8 |
+| tank-bag | qui nguyen | A black motorcycle tank bag with a bungee cord | https://unsplash.com/photos/1792838701039-7974cde7297a |
+| canvas-bag | Taylor Beach | gray leather backpack on white concrete floor | https://unsplash.com/photos/1604712941007-2627cfd759fd |
+| light-pack | Andy Vult | black leather backpack on wall | https://unsplash.com/photos/1541267732407-8f72c182cf11 |
+| bedroll | Rendy Risman | A black backpack with grey straps | https://unsplash.com/photos/1794843620039-d1523e1afacd |
+| hard-cases | Earl McKenzie | Motorcycle with saddlebags on cracked asphalt road | https://unsplash.com/photos/1784832772770-963d71161913 |
+| zip-bag | Invisible | Close-up of a black duffel bag zipper | https://unsplash.com/photos/1772506715023-7e1586e2f4aa |
+| wrench | Recha Oktaviani | silver steel tool on white surface | https://unsplash.com/photos/1611288870280-4a322b8ec7ec |
+| jacket | Lea Øchel | black leather zip-up jacket on white textile | https://unsplash.com/photos/1551028719-00167b16eac5 |
+| flap-pack | Rendy Risman | A black backpack hanging from a metal bar | https://unsplash.com/photos/1794843620223-d7479b92a9c7 |
+
+The road of the first screen, the winding road, the arrows, the tyre, the asphalt and the worn paint are drawn by our own code.
+
+Font: Fustat, under the SIL Open Font License. The licence is in `assets/fonts/`.
+
+---
+
+Version 1 (the old demo page):
+
 # Image credits: عِنان / Inan + صَهوة / Sahwa demos
 
 All photos are from Unsplash under the Unsplash License (free for commercial use, no attribution required; credited anyway). Each photo is used once across both themes, and every id was checked against the IMAGE-CREDITS of all earlier TITHEMI themes (none reused). No visible faces. Brand lettering on bikes and gear was covered or softened where it was readable.

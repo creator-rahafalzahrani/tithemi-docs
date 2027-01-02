@@ -1,39 +1,67 @@
-# صَهوة (Sahwa): ثيم زد لمتاجر شنط الدراجات النارية وعدة السفر
+# صَهوة (Sahwa): ثيم زد لشنط الدراجات وعدة السفر
 
-[المتجر التجريبي](https://creator-rahafalzahrani.github.io/tithemi-docs/sahwa-zid-theme/store/) | ![QR](qr.png) | الإصدار 1.0.0
+الإصدار 2.0.0
 
 ## بالعربي
 
-**صَهوة** (ظهر الفرس، مكان الفارس) ثيم معماري أبيض وأسود: صور عريضة، زوايا حادة، وأرقام بحجم العناوين. مبني على **Vitrin** (growth-theme) من زد.
+كل شي في المتجر مدهون على الأسفلت: كلام طويل مثل كتابة الطرق، وخطوط وأسهم ومواقف.
 
-### التثبيت
-1. ارفعي ملف `sahwa-zid-theme.zip` من حساب شركاء زد (أو اختاري **صهوة** من متجر الثيمات) وفعّليه.
-2. من **تخصيص المتجر > الصفحة الرئيسية** أضيفي الأقسام بالترتيب: الواجهة، حاسبة الرحلة، المنتجات، أنواع الشنط، الطرق. ارفعي صورك في كل خانة صورة (الثيم يحوّلها أبيض وأسود لحاله).
+### التركيب
+1. فعّل الثيم من متجر ثيمات زد.
+2. افتح **تخصيص الثيم**. كل نص ولون يتغير من هناك.
+3. في **دهان الطريق والخط** ستة ألوان. خل الأسفلت والأزرق غامقين والأبيض والأصفر فاتحين، عشان الكلام يبقى واضح.
+4. في **امش فوق الكلام** اكتب من كلمة إلى خمس كلمات قصيرة. الأولى هي الأقرب للزائر.
+5. اكتب السعة في اسم الشنطة أو في خياراتها، مثل «٢٢ لتر». صفحة المنتج تاخذها من هناك وتقول تكفي كم ليلة.
 
-### الأقسام
-| القسم | وش يسوي | أهم الإعدادات |
-|---|---|---|
-| صهوة: الواجهة | صورة عريضة، عنوان كبير، وأربع أرقام | العنوان، الوصف، الزرين، الصورة، الأرقام |
-| صهوة: حاسبة الرحلة (الأداة) | العميل يختار المشوار والخزان والصرفية والليالي ومين معه، ويطلع له وقفات البنزين والساعات والشنط اللي تكفيه | المشاوير، شنط متجرك وسعتها، متوسط السرعة، أقصى مسافة في اليوم |
-| صهوة: أنواع الشنط | قائمة بالأنواع وسعتها باللتر، وصورة طولية | الاسم، اللترات، الشرح، الرابط، الصورة |
-| صهوة: الطرق | ثلاث طرق بصور ومسافات كبيرة | الاسم، الكيلومترات، الشرح، صورة لكل طريق |
+### أقسام الصفحة الرئيسية
+| القسم | وش يسوي |
+|---|---|
+| امش فوق الكلام | طريق عليه كلامك. الزائر يمسك الزر ويمشي فوقه |
+| مخطط الرحلة | المسافة والخزان والليالي، والنتيجة وين يعبّي ووين يرتاح وكم لتر يحتاج |
+| مواقف المنتجات | لين 6 منتجات في مواقف مايلة، وصورة عريضة فوقها |
+| وزّن الشنطتين | لين 10 أغراض بأوزانها، والطريق يميل للجهة الأثقل |
+| الأقسام مسارات | لين 6 أقسام، كل قسم له مسار وسهم |
 
-- الحساب: الوقفة تنحسب وباقي في الخزان ثلثه، يعني المدى = الخزان ÷ الصرفية × ١٠٠ × ⅔. الساعات = المسافة ÷ متوسط السرعة، وراحة كل ساعتين. حجم الأغراض = ٥ لتر عدة + لكل راكب ١٢ لتر و٦ لتر لكل ليلة (لين ٥ ليالي). الحاسبة تختار أقل عدد شنط من قائمتك يكفي.
-- المسافات تقريبية، وحجم الأغراض تقدير. كلها تتعدل من الإعدادات أو تتغير بالمؤشر.
-- النصوص اللي يكتبها التاجر محمية (escaped) في كل أقسام صهوة.
+### نصايح
+- صور المنتجات الطولية أو المربعة أحلى، لأن الموقف المايل يقص من الزاويتين. خل المنتج في النص.
+- أرقام المخطط تقريبية. غيّر التنبيه اللي تحته إذا عندك معلومة أدق.
+- أوزان الأغراض أمثلة، وكل دراجة لها حد مكتوب في كتيّبها.
+- صور المتجر التجريبي من Unsplash، شوف [IMAGE-CREDITS.md](IMAGE-CREDITS.md). حط صور منتجاتك.
 
-### الخط والألوان
-- العناوين **Nahid** (مرفق مع الثيم، الرخصة في `assets/fonts/Nahid-LICENSE.txt`) والنص **IBM Plex Sans Arabic**.
-- الألوان: أسود #0D0D0D، أبيض، خرساني #E6E6E4.
-
-### منتجات تجريبية
-ملف `products.csv` فيه ١٢ منتج (منها تخفيض ونافد) وصورها. مصادر الصور في [IMAGE-CREDITS.md](IMAGE-CREDITS.md).
+### الخط
+Fustat للعناوين والقراءة، ومرفق مع الثيم. وتقدر تختار خط قراءة ثاني.
 
 ### الدعم
-واتساب TITHEMI (الرابط في صفحة الثيم على زد).
+من صفحة الثيم في متجر زد.
 
 ## English
 
-**Sahwa** (1.0.0, the back of the steed where the rider sits) is an architectural monochrome Zid theme (Vitrin, growth-theme) for motorcycle bags and touring gear: wide black and white photos, square corners and very large numbers.
-Sections: **Hero** (wide photo, headline, four numbers), **Trip planner** (route or distance, tank, fuel use, nights, riders -> fuel stops, range, hours, rests, luggage volume and which of the merchant's bags are enough), **Bag types** (by litres), **Roads** (three trips). Merchant text is escaped.
-Distances and luggage volumes are estimates and editable. Fonts: Nahid (bundled) and IBM Plex Sans Arabic. Photos are from Unsplash, see IMAGE-CREDITS.md.
+Everything in the shop is painted on the road: tall letters, lane lines, arrows and bays.
+
+### Install
+1. Activate the theme from the Zid theme store.
+2. Open **Customise theme**. Every word and colour can be changed there.
+3. **Road paint and letters** holds six colours. Keep the asphalt and the blue dark, and the white and yellow light, so that words stay easy to read.
+4. In **Ride over the words**, write one to five short words. The first one lies nearest.
+5. Write the litres in the name of a bag or in its options, such as "22 litres". The product page reads them and says how many nights the bag holds.
+
+### Home sections
+| Section | What it does |
+|---|---|
+| Ride over the words | A road with your words on it. Shoppers hold the button and ride over them |
+| Trip planner | Distance, tank and nights in; fuel stops, rests and litres of bag out |
+| Products in parking bays | Up to 6 products in slanted bays, and a wide photo above them |
+| Load both sides | Up to 10 things with their weight, and a road that leans to the heavier side |
+| Departments as lanes | Up to 6 departments, each with a lane and an arrow |
+
+### Tips
+- Square or tall product photos look best. A slanted bay cuts two corners, so keep the product in the middle.
+- The planner's numbers are a rule of thumb. Change the note under it if you know better.
+- The weights are examples, and every bike has its own limit in its manual.
+- The photos in the sample shop are from Unsplash, see [IMAGE-CREDITS.md](IMAGE-CREDITS.md). Use photos of your own products.
+
+### Font
+Fustat for headings and reading, included. Another reading font can be picked.
+
+### Support
+From the theme's page in the Zid theme store.
